@@ -1,0 +1,14 @@
+name: Reproduce stored LILocBench results
+on: [push, pull_request]
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - run: docker build -f docker/Dockerfile.cpu -t lilocbench-cpu:20261126 .
+      - run: docker run --rm --network none -v "$PWD:$PWD" -w "$PWD" lilocbench-cpu:20261126 sh repro/test.sh
+      - run: docker run --rm --network none -v "$PWD:$PWD" -w "$PWD" lilocbench-cpu:20261126 python repro/verify.py
+      - run: docker run --rm --network none -v "$PWD:$PWD" -w "$PWD" lilocbench-cpu:20261126 python repro/verify_older.py
+      - run: docker run --rm --network none -v "$PWD:$PWD" -w "$PWD" lilocbench-cpu:20261126 python repro/smoke.py
