@@ -1,0 +1,26 @@
+[
+  {
+    "role": "fixed",
+    "segment": "camera_front-00000",
+    "camera": "camera_front",
+    "object_id": 1,
+    "front_fixed": true,
+    "frames": [
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "role": "side_movable",
+    "segment": "camera_left-00592",
+    "camera": "camera_left",
+    "object_id": 3,
+    "front_fixed": false,
+    "frames": [
+      0,
+      1,
+      2
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "image_slots": 599,
+  "scheduled": 376,
+  "source_pose_fields": [
+    "scan_index",
+    "timestamp",
+    "x",
+    "y",
+    "yaw_rad",
+    "has_estimate",
+    "uncertain",
+    "pending",
+    "match_accepted"
+  ],
+  "uses_query_gt": false,
+  "source_estimates": "causal raw A estimates; valid for B because absent RGB-D forces identical raw inputs; full B replay will verify identity",
+  "objects_sha256": "d646bd65857acaa4991607d9220c262aab97467bcd9f064ea826ca9d66a7bf38",
+  "baseline_csv_sha256": "ec649057c57ed6fa06aeaf241b74b3f6a391d98715dc9f83a632e7800e24c867"
+}

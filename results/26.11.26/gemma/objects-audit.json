@@ -1,0 +1,8 @@
+{
+  "final_canonical_hypotheses": 3290,
+  "reliable_positions": 938,
+  "reliable_fixed": 523,
+  "label_conflicts": 259,
+  "initial_precanonical_audit": "build-audit.json",
+  "normalization": "same object_class and fixed 0.6 m seed merge as Qwen"
+}

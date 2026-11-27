@@ -1,0 +1,8 @@
+{
+  "file": "detections.jsonl.gz",
+  "sha256": "6280fbe14b3b8fc706e3d665226ff4e77eb2dce77fde1ed3e01d67e63afeead6",
+  "format": "one native saved inference/event per line; gzip JSONL",
+  "masks": "full-resolution SAM PNG caches retained locally at paths recorded in detections",
+  "images": "raw RGB and HTTP cache retained locally",
+  "shared_between_classifiers": true
+}

@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "configurations": 44,
+  "intact_replay_caches": 43,
+  "immutable_qwen_publication": "693c8b0b8f3ba7ec9d145128c51d29a913e3164d",
+  "all_22_qwen_pose_records_match_published_commit": true,
+  "N": 6748,
+  "identical_evaluation_mask_sha256": "e3634627fefbe98c0c2dbd45674198fe7079827fffb6587f08482173a3af5dad",
+  "identical_raw_scans_and_wheel_odometry": true,
+  "first_pose_unknown": true,
+  "causal_positive_semantic_checks_in_intact_caches": 36813,
+  "objects_sidecars_verified": true,
+  "unchanged_geometry_replays_identical": [
+    "original-baseline-front_1hz/poses.csv",
+    "original-adaptive_lidar-front_1hz/poses.csv",
+    "empty-baseline-front_1hz/poses.csv",
+    "empty-adaptive_lidar-front_1hz/poses.csv"
+  ],
+  "thresholds_changed": false,
+  "classification_frames": 6565,
+  "classification_valid_frames": 6247
+}

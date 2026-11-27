@@ -1,0 +1,27 @@
+{
+  "attempts": [
+    {
+      "parallel_requests": 8,
+      "stage": "load_only",
+      "new_generations": 0,
+      "outcome": "native llama-server segmentation fault; stopped container"
+    },
+    {
+      "parallel_requests": 4,
+      "stage": "load_only",
+      "new_generations": 0,
+      "outcome": "full GPU load succeeded; runner now receives context via IPC, not command-line flags; verification adapted to native /props"
+    }
+  ],
+  "per_request_sampling_and_context_unchanged": true,
+  "successful_execution": {
+    "native_parallel": 4,
+    "native_total_ctx": 32768,
+    "per_request_ctx": 8192,
+    "generation_performed": false,
+    "full_gpu": true,
+    "model_digest": "6be2e2ba6843b9255820e2de2cbbe75cfdef0294ac7a531572e654d6e0eefe7d"
+  },
+  "classification_preserved_on_resume": true,
+  "tracking_resume_reason": "GPU container has no git executable; host ancestry was verified and worker now checks published/classification audit linkage."
+}

@@ -1,0 +1,33 @@
+{
+  "python": "3.11.13 | packaged by conda-forge | (main, Jun  4 2025, 14:48:23) [GCC 13.3.0]",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "transformers": "4.46.0",
+  "gpu_name": "NVIDIA GeForce RTX 5090",
+  "gpu_capability": [
+    12,
+    0
+  ],
+  "compiled_arches": [
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "sm_100",
+    "sm_120",
+    "compute_120"
+  ],
+  "parameter_devices": {
+    "cuda:0": 916
+  },
+  "parameter_dtypes": {
+    "torch.float16": 916
+  },
+  "parameter_count": 776465408,
+  "gpu_verified": true,
+  "sam_parameter_dtype": "torch.float32",
+  "sam_checkpoint_sha256": "6d1aa6f30de5c92224f8172114de081d104bbd23dd9dc5c58996f0cad5dc4d38",
+  "florence_weights_sha256": "4f38ce741c6b71188fe2b3419a55e11917a8a7b321ae2e63c61da0191b0ebad7",
+  "model_load_s": 2.341679045930505,
+  "warmup_s": 0.9607923680450767
+}

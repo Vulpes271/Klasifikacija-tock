@@ -1,0 +1,2 @@
+Verified fixtures and calibration materialized
+{'phase': 'new', 'map': 'corrected_tracking', 'method': 'adaptive_lidar', 'camera_mode': 'none', 'scans': 120, 'wall_s': 3.0415233310777694, 'query_gt_used': False, 'initial_pose_provided': False, 'no_resets': True, 'map_sha256': 'ae602dac5d22117742beca8a214276b63a9bc980f98d7e089428c9e4e3434a3a', 'objects_sha256': 'a1dc661fa5fd03a4738f13c966973d38ab76d687b52482a539f236eda46f5e3a', 'motion_sha256': '3cb3e20e63265064d14162337de283bfb6f6f557e30fdf95a7d6b4d37e8d41b8'}

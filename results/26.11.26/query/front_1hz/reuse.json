@@ -1,0 +1,7 @@
+{
+  "source": "results/25.11.26/fixed-observations.json",
+  "sha256": "5146d64eae90699066116ab37000fbdb13aba5e85db8f1c385efc18267402ae7",
+  "original_inference_measured": true,
+  "source_masks": "results/25.11.26/mask_cache",
+  "source_detections": "results/21.11.26/03_online_scan/detections"
+}

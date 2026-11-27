@@ -1,0 +1,1007 @@
+{
+  "files": [
+    {
+      "path": "results/26.11.26/.gitignore",
+      "bytes": 66,
+      "sha256": "4f7bbd63cbb614a262d0f087c3acbf2b236d15b4eb7b16fef06b1fe5ca639de5",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/README.md",
+      "bytes": 4618,
+      "sha256": "250273a74b0830853d118ab668d912d34c360f5f2f3ad2be68b6151a8436dc8d",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/adaptive.py",
+      "bytes": 6248,
+      "sha256": "5b2509fef75db807ec0301f3fd517222134cc0a87c29d52cc3de17866aaa158e",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/camera_runner.py",
+      "bytes": 337,
+      "sha256": "9242a3735f6fcffc11986e3ea3a2e38feaf8e9b6c0c2adcb4a22b36777db60aa",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/common.py",
+      "bytes": 1234,
+      "sha256": "9e1a503b5dc450e40d9a1ed99865d20542bdeb81bb8c976cb15ff389b2504217",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/compare.py",
+      "bytes": 4450,
+      "sha256": "8470f0a80c80edaf3e53004d7a9b0774160c60e69e403893b9f2e115cffb8325",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/evaluation-mask.csv",
+      "bytes": 468661,
+      "sha256": "e3634627fefbe98c0c2dbd45674198fe7079827fffb6587f08482173a3af5dad",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/evaluation-mask.png",
+      "bytes": 623610,
+      "sha256": "a0290d328d49e1c7286a712f138e73298a99611d792acd207ceadc4bf2f708cb",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/export_query.py",
+      "bytes": 970,
+      "sha256": "91a83e1dfccc524b16f8dcbae08a04f49dca4be37464202d8f298be6f2e96207",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/finish_phase1.py",
+      "bytes": 730,
+      "sha256": "b17e5271c4e367a4b05f3f6475a59dd16876e43a70d81b4fa955759fce53b67e",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/README.md",
+      "bytes": 8554,
+      "sha256": "b9e07764f2c8e39c4e5dc2d0d0d75c9d189151741823db7f4dbd39392c9ab08b",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/build-audit.json",
+      "bytes": 561,
+      "sha256": "f69252a0edce1b4ae6a87bd2b3f4cc2873a0e22ec9796222ebb8bcdd5948d1b3",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/classification-audit.json",
+      "bytes": 515,
+      "sha256": "629eec3171d0aba10522a971ae03c1ed62c6d2b6e4725d7ee461e98e8f01a2ce",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/classification-inputs.json",
+      "bytes": 3005993,
+      "sha256": "4f2fb6ffd920544774ab0d3cbb905a973acddd3c030429ec08eab84d443e5b7d",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/classifications.csv",
+      "bytes": 3599546,
+      "sha256": "299f0491f414be65e86c35a0db9d865c76c3f225f1afc2e74e5f3ddb677098bc",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/map-build-audit.json",
+      "bytes": 701,
+      "sha256": "f7fb7e3f3c2d9b34bdd3c86641c128ff29001810f12ddd8bbf014dba9021df71",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/map-objects.png",
+      "bytes": 567136,
+      "sha256": "5ae7c63dfe7e36c5725882195134ada958a807a6936cb97f4ff3713124ec2478",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/mapping-mask-hashes.json",
+      "bytes": 12478305,
+      "sha256": "b75fe4d9beb958a07246638e68fc99e1776eec08bc0249cdbb0c829bce1c5244",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/mapping-observations.csv",
+      "bytes": 11451661,
+      "sha256": "1f3ff759e9953e20f62a06fa52253d3668364043422ac82e2e0822b49c6c8f83",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/empty/map.png",
+      "bytes": 16335,
+      "sha256": "e365ce35c99bed56568a497440de7a0845aa3ee7d7d6b6bf18612b16199eb5e7",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/empty/map.yaml",
+      "bytes": 113,
+      "sha256": "7860568df1dc9fb61b8dd47849878cf6a7d4b14ddaf81fea1b1892e15ac1775c",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/empty/objects.json",
+      "bytes": 18,
+      "sha256": "db67a83c78350564771d15ee667143876a9ad95083a9084faba6f6ae9d7160a2",
+      "symlink": "../../objects.json"
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/empty/occupancy.npy",
+      "bytes": 1000128,
+      "sha256": "0d61a43c8fa365492e1dd17d3ddb71d79342d27b06c8403329b8d877a272d291",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/empty/overview.png",
+      "bytes": 245829,
+      "sha256": "540990bf1017e6450e2b1f2cbdf954d33f227ec744e36525f2273e1aae117846",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/front/map.png",
+      "bytes": 14403,
+      "sha256": "b93b9f37864f0646eaeaacd3c0dc39b67c3733ee6e005abc81a8cc01c06d93be",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/front/map.yaml",
+      "bytes": 113,
+      "sha256": "7860568df1dc9fb61b8dd47849878cf6a7d4b14ddaf81fea1b1892e15ac1775c",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/front/objects.json",
+      "bytes": 18,
+      "sha256": "db67a83c78350564771d15ee667143876a9ad95083a9084faba6f6ae9d7160a2",
+      "symlink": "../../objects.json"
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/front/occupancy.npy",
+      "bytes": 1000128,
+      "sha256": "6dcd903589b762ff06e12dbdc461dff2814d9e3d977ce1d44a47797ff98a982b",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/original/map.png",
+      "bytes": 14416,
+      "sha256": "950b8b61a4487a31b6c7d48cf414b503e30f94b9d0f9764880611d20afedbaa4",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/original/map.yaml",
+      "bytes": 113,
+      "sha256": "7860568df1dc9fb61b8dd47849878cf6a7d4b14ddaf81fea1b1892e15ac1775c",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/original/objects.json",
+      "bytes": 18,
+      "sha256": "db67a83c78350564771d15ee667143876a9ad95083a9084faba6f6ae9d7160a2",
+      "symlink": "../../objects.json"
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/original/occupancy.npy",
+      "bytes": 1000128,
+      "sha256": "2b199c2982fce8582686681867547e6916a9b8246b7fe3ce5d91f970fcb1e2c3",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/original/overview.png",
+      "bytes": 245630,
+      "sha256": "0b9f62b837687f4f720f1c76e4e4afe0f7e4c3fffadd97c3d863b5d2ddbc2f3c",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/three/map.png",
+      "bytes": 14359,
+      "sha256": "94b2842d3d91b4b4dc51ddd4f3b7d8b379f1f46f297e5f5cca4ec2d6d4d753cf",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/three/map.yaml",
+      "bytes": 113,
+      "sha256": "7860568df1dc9fb61b8dd47849878cf6a7d4b14ddaf81fea1b1892e15ac1775c",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/three/objects.json",
+      "bytes": 18,
+      "sha256": "db67a83c78350564771d15ee667143876a9ad95083a9084faba6f6ae9d7160a2",
+      "symlink": "../../objects.json"
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/three/occupancy.npy",
+      "bytes": 1000128,
+      "sha256": "f39dc6a4bd23edc08d839ef12e356fd582b4b89429e4eb4e4ab7b148d761f1a4",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/tracked/map.png",
+      "bytes": 14699,
+      "sha256": "9054ffc90508ca2aea86004eda9ff2957b8c24aed82e140e954b18daecd289f3",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/tracked/map.yaml",
+      "bytes": 113,
+      "sha256": "7860568df1dc9fb61b8dd47849878cf6a7d4b14ddaf81fea1b1892e15ac1775c",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/tracked/objects.json",
+      "bytes": 18,
+      "sha256": "db67a83c78350564771d15ee667143876a9ad95083a9084faba6f6ae9d7160a2",
+      "symlink": "../../objects.json"
+    },
+    {
+      "path": "results/26.11.26/gemma/maps/tracked/occupancy.npy",
+      "bytes": 1000128,
+      "sha256": "2b9694822971a5dd12b457b42e1888cb295b1c5c684d317051c7357d91a0d109",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/maps.png",
+      "bytes": 274473,
+      "sha256": "6e0b8595cc7cbe1a1703c649b0b36d38e3e1d31cf6b20fa26ac9e3668eec652d",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/objects-audit.json",
+      "bytes": 248,
+      "sha256": "6794dcfe292c6d5f374a108153990711908ab9148974edfc8c9ac7576c708c4f",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/objects.json",
+      "bytes": 2460639,
+      "sha256": "d849eaccdf3aad8debf6bb0176ed18cdee526d0d14d7f7eca20a40556a7537a8",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/poses-errors.csv.gz",
+      "bytes": 11250826,
+      "sha256": "e98654ffd719f07e1af6bd9b132aff402d51a6e6532d77f4fa3a8e9033d49822",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/progress.json",
+      "bytes": 120,
+      "sha256": "db6f401e8922ab45913272d1ad7f5f5f58a86e310d6b5bd17c30d0d8e791ebc7",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/projection-summary.json",
+      "bytes": 453,
+      "sha256": "5a72d0002300a875f1f8c04f43298b3ecd6cd7800e55a2071bc99ea13d46fe17",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/protocol.json",
+      "bytes": 1014,
+      "sha256": "a5fea6537b31c9bc6f673d1f0db1e00ae57ac79a2ebe29645255a2eac5265319",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/ray-build-audit.json",
+      "bytes": 211,
+      "sha256": "f07c2d14e5ebc0229d045ca23749e485e934ea54b06e4f8a39aad44cf7a439a1",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/reuse-audit.json",
+      "bytes": 609,
+      "sha256": "14e0df55ec5caeea7297161545e0abc00ea36b3bdcc41250ecc12ec479cfd8f0",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/runtime-startup.json",
+      "bytes": 961,
+      "sha256": "7c65e9b4512103dadb525eaf5319ba48a29cdf627dda5430efbf8846e75027bc",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/summary.csv",
+      "bytes": 4085,
+      "sha256": "d8facd00b7a4e2818435582ad0e40152ce5ef79154ebe27520b018711d575cda",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/empty-adaptive_lidar-front_1hz.png",
+      "bytes": 314227,
+      "sha256": "6bb9bbb8c621894649e199056e5c6b3e3b8967f0b775c2fec47a7a650e773311",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/empty-adaptive_objects-front_1hz.png",
+      "bytes": 319313,
+      "sha256": "449186441e61c54fae2dc2fc76032353313777f8ef684e89d20ac20301cf1559",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/empty-adaptive_objects_bonus-front_1hz.png",
+      "bytes": 315086,
+      "sha256": "07bd025747355c409594ac993a3646cb28604595fc58a9be7148b44bfb0c0035",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/empty-baseline-front_1hz.png",
+      "bytes": 319767,
+      "sha256": "b7d2d05e9ff40e67212c27488e6ad0ec4fa919e490ba42c5200e8bd053e3d65d",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/front-adaptive_lidar-front_1hz.png",
+      "bytes": 314335,
+      "sha256": "da5a6ab1e05940f559fd7cb07caeaee53eeb49a0a6877020b9fd671ae2235afa",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/front-adaptive_objects-front_1hz.png",
+      "bytes": 322517,
+      "sha256": "1480790f1f78176c8e0ec6974ea093d2ab9408969cfbca1f5a72d5a4f47abfc2",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/front-adaptive_objects_bonus-front_1hz.png",
+      "bytes": 333348,
+      "sha256": "b2118ad56d980d5631ee9a1a668250a7523b8b92025dc9150ffb4234817e69b7",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/front-baseline-front_1hz.png",
+      "bytes": 326389,
+      "sha256": "a8520a07e8c7b84e6d7677c447a9152b5198e19115849922ab5b45c4b4bef766",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/original-adaptive_lidar-front_1hz.png",
+      "bytes": 320147,
+      "sha256": "1e2eecc147e831910151337a9fdce84f88e427d41b6d7a6fdf2ab16464bec7e8",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/original-adaptive_objects-front_1hz.png",
+      "bytes": 334639,
+      "sha256": "ec60b2d11d38c4f91dddf801365ec315db56b3c6e899f4f31e516af4fbfd6c14",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/original-adaptive_objects_bonus-front_1hz.png",
+      "bytes": 315948,
+      "sha256": "d10fe8854ceabf0b6d7c7095753d1919712c1a5d7d918aa6396ef6a6d8cad806",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/original-baseline-front_1hz.png",
+      "bytes": 339092,
+      "sha256": "e99100cb9ce5e6f3d29bb8a09a2e0c419e028e16b62a74a856f4d1fee81881d8",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/three-adaptive_lidar-front_1hz.png",
+      "bytes": 327091,
+      "sha256": "f9d1093f85199ac3f6e7f495c518b33add23d4d7b8d72cc5bf79de3223a761af",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/three-adaptive_objects-front_1hz.png",
+      "bytes": 348025,
+      "sha256": "198defac1e9cace9870d5083e162c625485627be3cee17c61c8b7a706d419e0b",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/three-adaptive_objects_bonus-front_1hz.png",
+      "bytes": 326703,
+      "sha256": "178b4d1a053e677f0b04fd11f4081296e056ce1818b448eff934d65732ed64c6",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/three-adaptive_objects_bonus-three_1hz.png",
+      "bytes": 330888,
+      "sha256": "a288b4e3924b3db9a752caf3467bb33435838158fd7088a38648ccf714313bae",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/three-adaptive_objects_bonus-three_5hz.png",
+      "bytes": 328239,
+      "sha256": "4ee1ba5a7f26172f20589f3a08c31180aa514572a768965b9dfb3116bd796829",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/three-baseline-front_1hz.png",
+      "bytes": 324592,
+      "sha256": "b6f6757839dfcd001d44ccc55c033c484c6ac252a7f2c7c473a5886d65229a3b",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/tracked-adaptive_lidar-front_1hz.png",
+      "bytes": 322711,
+      "sha256": "b3ee8363b156a2cad206867cab52315d5e72a9b281cd18ef0cc1d24ef9d70272",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/tracked-adaptive_objects-front_1hz.png",
+      "bytes": 328462,
+      "sha256": "8e8fe45536d4408c9e159e3e0906a7d652a0811f5bb94079755a0b5bbbc7a4ed",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/tracked-adaptive_objects_bonus-front_1hz.png",
+      "bytes": 327215,
+      "sha256": "2e31166c8b53ae6f37739ee1c00ce81caa03b691a9a162cdd2bda890ba8654a1",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories/tracked-baseline-front_1hz.png",
+      "bytes": 348678,
+      "sha256": "db95992936ab97198bf751bb8277575b6200e8e79130f685dc94545c7ba2db15",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/trajectories.png",
+      "bytes": 1605327,
+      "sha256": "9bbc3ba1e8195f07a99e60aae4096cf8aef8ab2af8fbb57eba58625e4d6e234f",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma/validation.json",
+      "bytes": 2864,
+      "sha256": "42f6a8b9c482cdc1abd2df3b0ed13e1f00510f5946e52f58e2fd7d43fc14d13d",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma_build.py",
+      "bytes": 9457,
+      "sha256": "2a8bbb076b74a48977ffacdf6bd5e8e79fb1b304c285885ef4028db6127b6132",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma_classify.py",
+      "bytes": 7387,
+      "sha256": "7f28581c4e81859fa9a7bdd2982aee809788cb404341388c520c9326436ed876",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/gemma_runner.py",
+      "bytes": 5650,
+      "sha256": "03f46fcbc20d4ea3261a43a59374c8ff1e81902443662fc8f57d532b6ae1eec7",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/phase1-publication.json",
+      "bytes": 195,
+      "sha256": "881d426c6f2ea0978bae092f79f4f25c9a8ba96488ae0487b3abac450b94f973",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/phase2-progress.json",
+      "bytes": 84,
+      "sha256": "c3521eb9f23c30191000c4e5507ffa3e8061a981e88150bf0789705c02054678",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/phase2.py",
+      "bytes": 2677,
+      "sha256": "a43f2903510669e82ac5543d73edf81a8035c757fed139a857dc73767efe0e71",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/prefetch_rgb.py",
+      "bytes": 3382,
+      "sha256": "13afd110615c6a10223249e827a1203d7e3645d2b2c72eee7e1bb483efbb5424",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/prepare.py",
+      "bytes": 4212,
+      "sha256": "a80492931196c09497ca654e8d0af76c7958b305bcd80bb5c199370fe2b51d62",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/protocol.json",
+      "bytes": 8460,
+      "sha256": "6e6fc24d478419ca297e57935abef2e14e8c3e54a1711691d29c3711a12d06b8",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/publication.py",
+      "bytes": 974,
+      "sha256": "24c7778e7dc03e01d3e33546d3f45df6de4b78339107a91ad7f2713ad787ef64",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/query/archive.json",
+      "bytes": 372,
+      "sha256": "f80fbd831e98ade3de509fff66a4d250d7e4a570ac625252d1982ace6b7e01f4",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/query/detections.jsonl.gz",
+      "bytes": 1410810,
+      "sha256": "6280fbe14b3b8fc706e3d665226ff4e77eb2dce77fde1ed3e01d67e63afeead6",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/query/environment.json",
+      "bytes": 567,
+      "sha256": "ee0e77c829a52e3f906992ea18654a5fd225e5d20e4ebfd29fda1ccf3840e1a0",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/query/front_1hz/fixed-observations.json",
+      "bytes": 193800,
+      "sha256": "5146d64eae90699066116ab37000fbdb13aba5e85db8f1c385efc18267402ae7",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/query/front_1hz/reuse.json",
+      "bytes": 296,
+      "sha256": "ef7a284b0afacb7e139f3e6050355ae54a736b8250703b6104452334b850a0b5",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/query/three_1hz/fixed-observations.json",
+      "bytes": 449847,
+      "sha256": "3356a108b3aabf7402e1160a41a9806f52f4a94e6c6811c652deb87ea8d3d6d6",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/query/three_1hz/image-events.csv",
+      "bytes": 50788,
+      "sha256": "4fced902f6fa908b562120946dcc8b14d1c52e6485694afc9d5c4a25c9703fda",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/query/three_1hz/runtime.json",
+      "bytes": 307,
+      "sha256": "0916b3ebe43b323c91767e4cb8d5cd6a0799a692266746d1218f5362b08bc9a1",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/query/three_1hz/smoke.json",
+      "bytes": 79,
+      "sha256": "fb9f91706f4537cc495677fdef69ca3873d6f31f877515af539e8d9445635be7",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/query/three_5hz/fixed-observations.json",
+      "bytes": 947160,
+      "sha256": "22ea03797af48d61d1aea98d764939b7c8bf1efb8a153b443f2b8320e9dc5973",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/query/three_5hz/image-events.csv",
+      "bytes": 178553,
+      "sha256": "27aa4f7068411aa5216d8a57bb1189e93115bdc5e663b8458a51a8b30263a963",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/query/three_5hz/runtime.json",
+      "bytes": 308,
+      "sha256": "3bbde09d1abee6ce5dcf43fcb3ea66ccf53542f8dc7364a89f79c56145ef50c8",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/query/three_5hz/smoke.json",
+      "bytes": 79,
+      "sha256": "fb9f91706f4537cc495677fdef69ca3873d6f31f877515af539e8d9445635be7",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/query/validation.json",
+      "bytes": 397,
+      "sha256": "e1d1d62e02e7489884bfc647c0d5d9c29611af03d3bd5ce261efb08718a12c35",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/query_worker.py",
+      "bytes": 10655,
+      "sha256": "ed000860e2d855c464052a3f2101391fa7e5a96d83a81f7106f5ac6f637b13d3",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/README.md",
+      "bytes": 8191,
+      "sha256": "47facb9bc7ea3539409a4a15cc4335137d8d8e670ebe9b30cb49f878f1d82061",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/frozen-publication.json",
+      "bytes": 345,
+      "sha256": "37c0583832e7fa7a2b4d78d6b0f5b06706b4f8fbacbc980a48b0ee4ffdcf7934",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/map-objects.png",
+      "bytes": 566003,
+      "sha256": "c0cc4410ebbb0d5282949004e6aae5a4c3706fa0c9a348ec3037f6739127be46",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/empty/map.png",
+      "bytes": 16335,
+      "sha256": "e365ce35c99bed56568a497440de7a0845aa3ee7d7d6b6bf18612b16199eb5e7",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/empty/map.yaml",
+      "bytes": 113,
+      "sha256": "7860568df1dc9fb61b8dd47849878cf6a7d4b14ddaf81fea1b1892e15ac1775c",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/empty/objects.json",
+      "bytes": 18,
+      "sha256": "db67a83c78350564771d15ee667143876a9ad95083a9084faba6f6ae9d7160a2",
+      "symlink": "../../objects.json"
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/empty/occupancy.npy",
+      "bytes": 1000128,
+      "sha256": "0d61a43c8fa365492e1dd17d3ddb71d79342d27b06c8403329b8d877a272d291",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/empty/overview.png",
+      "bytes": 245829,
+      "sha256": "540990bf1017e6450e2b1f2cbdf954d33f227ec744e36525f2273e1aae117846",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/front/map.png",
+      "bytes": 14385,
+      "sha256": "ed0bca3fb075abf347b1b0eb9bb90efb7b5d5e0c12fbf43cad762cb3c34d7640",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/front/map.yaml",
+      "bytes": 113,
+      "sha256": "7860568df1dc9fb61b8dd47849878cf6a7d4b14ddaf81fea1b1892e15ac1775c",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/front/objects.json",
+      "bytes": 18,
+      "sha256": "db67a83c78350564771d15ee667143876a9ad95083a9084faba6f6ae9d7160a2",
+      "symlink": "../../objects.json"
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/front/occupancy.npy",
+      "bytes": 1000128,
+      "sha256": "a5cbdab871d4a48d12608c8b5879ede04a0f7a7e34f9425ed2db228e257f8ee5",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/front/overview.png",
+      "bytes": 245382,
+      "sha256": "a9764dbeaef10f5d2a13dcc8904b489cbdd18a3e8719863b5a6637dac3c4fcb1",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/original/map.png",
+      "bytes": 14416,
+      "sha256": "950b8b61a4487a31b6c7d48cf414b503e30f94b9d0f9764880611d20afedbaa4",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/original/map.yaml",
+      "bytes": 113,
+      "sha256": "7860568df1dc9fb61b8dd47849878cf6a7d4b14ddaf81fea1b1892e15ac1775c",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/original/objects.json",
+      "bytes": 18,
+      "sha256": "db67a83c78350564771d15ee667143876a9ad95083a9084faba6f6ae9d7160a2",
+      "symlink": "../../objects.json"
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/original/occupancy.npy",
+      "bytes": 1000128,
+      "sha256": "2b199c2982fce8582686681867547e6916a9b8246b7fe3ce5d91f970fcb1e2c3",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/original/overview.png",
+      "bytes": 245630,
+      "sha256": "0b9f62b837687f4f720f1c76e4e4afe0f7e4c3fffadd97c3d863b5d2ddbc2f3c",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/three/map.png",
+      "bytes": 14373,
+      "sha256": "5240d13fcb33821c5c9313be1df0059e8d37dc402108efc4f19ae361351aa3c9",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/three/map.yaml",
+      "bytes": 113,
+      "sha256": "7860568df1dc9fb61b8dd47849878cf6a7d4b14ddaf81fea1b1892e15ac1775c",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/three/objects.json",
+      "bytes": 18,
+      "sha256": "db67a83c78350564771d15ee667143876a9ad95083a9084faba6f6ae9d7160a2",
+      "symlink": "../../objects.json"
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/three/occupancy.npy",
+      "bytes": 1000128,
+      "sha256": "13993728a9dfae9082203431a4173234d49e72fd3a0934b5dff11ac63061db8b",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/three/overview.png",
+      "bytes": 245361,
+      "sha256": "a44ac522cfa6a05a68492563a6079cd8dacf32537c7257b64e713fba9ad27244",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/tracked/map.png",
+      "bytes": 14849,
+      "sha256": "01f4b8be3f1bf519af8daa835eea33d05bca122ac1467cd2f9708d2dba3faae1",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/tracked/map.yaml",
+      "bytes": 113,
+      "sha256": "7860568df1dc9fb61b8dd47849878cf6a7d4b14ddaf81fea1b1892e15ac1775c",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/tracked/objects.json",
+      "bytes": 18,
+      "sha256": "db67a83c78350564771d15ee667143876a9ad95083a9084faba6f6ae9d7160a2",
+      "symlink": "../../objects.json"
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/tracked/occupancy.npy",
+      "bytes": 1000128,
+      "sha256": "e2f5a99cbda75f84d9c31bab4681b5787623749d5f58b8fd487e6b44b0aceb49",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps/tracked/overview.png",
+      "bytes": 253719,
+      "sha256": "d73edb6a6126e7650f5b3efaaf1d0f4b460bc1dfe4202df0fef869da5be0cb07",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/maps.png",
+      "bytes": 275718,
+      "sha256": "19300bd587cc305ccf63f578c09c3bb9e0a4e7ed15565a00cc6206496f91d5eb",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/objects.json",
+      "bytes": 2658124,
+      "sha256": "01e24b3479a1223d84f92bf042072103265ba910979948b647f7a048c80bd653",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/poses-errors.csv.gz",
+      "bytes": 11233507,
+      "sha256": "8b75bdae7d6934eeab5c3ab03a2cd6138c1d873547a6e9ca26877563b4edb746",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/summary.csv",
+      "bytes": 4095,
+      "sha256": "a9e34bd55775ec56f6bcb1aeafdf9571d088f62c4b4e1dfb81d2afc5ac9346d2",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/empty-adaptive_lidar-front_1hz.png",
+      "bytes": 314180,
+      "sha256": "263f987368559add64e14b77db23cccfa72b92029407f7dd3f907508db64010a",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/empty-adaptive_objects-front_1hz.png",
+      "bytes": 312941,
+      "sha256": "512ea944bd3fcec7061953cf5e6ffe9d75c8c8e2ac921446186e6ef6b97863b3",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/empty-adaptive_objects_bonus-front_1hz.png",
+      "bytes": 314195,
+      "sha256": "a5ae757343ccf0b95d20fb77031a30618887940329abb13f128319ee1e11ff10",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/empty-baseline-front_1hz.png",
+      "bytes": 319518,
+      "sha256": "ff6fd93060221c4f7af15535a4df72659aa90ba851278c47c072c7ea73213aa9",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/front-adaptive_lidar-front_1hz.png",
+      "bytes": 311609,
+      "sha256": "f5f7dd822feec85c33cb92f9b6f6ec4e3b58368784d8f8cd1db2f55f25369037",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/front-adaptive_objects-front_1hz.png",
+      "bytes": 325558,
+      "sha256": "13be2d5e3158f873b388bcb4256787cb60d00ae32e7d5b354c2b94c6aecd40dd",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/front-adaptive_objects_bonus-front_1hz.png",
+      "bytes": 314704,
+      "sha256": "bf6aef307643349f865d7e1805260afe30c7d0af8d94741611a2b6d2bdbd8b5a",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/front-baseline-front_1hz.png",
+      "bytes": 328779,
+      "sha256": "dada84ed8c55e1fbcd0364fba8574d1ba658b485757f5a6b2d6ef6f0d2a949ac",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/original-adaptive_lidar-front_1hz.png",
+      "bytes": 319824,
+      "sha256": "7b93b401a380f6794ba15bb6476e227195e838a5eaf95606d1e0f99bb731b07a",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/original-adaptive_objects-front_1hz.png",
+      "bytes": 337832,
+      "sha256": "cf41b657d4c1cf805f7172427e4daf66bbc2616d993c5cf582bf29aa2193d397",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/original-adaptive_objects_bonus-front_1hz.png",
+      "bytes": 323615,
+      "sha256": "ded7d0214231b229f3fc0f3dad2f9b784ba84ac2024063d82846a5662ef5066a",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/original-baseline-front_1hz.png",
+      "bytes": 339017,
+      "sha256": "13e89e58ba41794a728b756287ec211a1135f03a2a495e09198ffd8d00d3bfd7",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/three-adaptive_lidar-front_1hz.png",
+      "bytes": 329119,
+      "sha256": "8537fa9aaecb85877a5266fd8f34c79060bdb9d792f7ef509c4fd9804bf43e3c",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/three-adaptive_objects-front_1hz.png",
+      "bytes": 325605,
+      "sha256": "9153fff37c75da56f0cad2683fefeb3f5df8227dc292dd42ceb205956e5ddf79",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/three-adaptive_objects_bonus-front_1hz.png",
+      "bytes": 321738,
+      "sha256": "112a72221a36ddddec1596fd2e5849c3f3f3b0c472f0d7031e044281ed276be0",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/three-adaptive_objects_bonus-three_1hz.png",
+      "bytes": 319477,
+      "sha256": "7bc7f66e0d785a52bcb9de42e139cdcd27f7662db3536c190a758e5c756226f1",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/three-adaptive_objects_bonus-three_5hz.png",
+      "bytes": 328564,
+      "sha256": "f88383fa268b5218f60a80c2dd54eb9ef849985416291649a8f4037a843f2254",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/three-baseline-front_1hz.png",
+      "bytes": 324707,
+      "sha256": "6361eb76f2c8d3ef8ccde9067b0cdcce6dab3d51d24b579171cb9098c6118ac2",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/tracked-adaptive_lidar-front_1hz.png",
+      "bytes": 331392,
+      "sha256": "d36ba447413c8974aa2dd163a18d20dbe59d01d3765823876694df46f5ac9451",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/tracked-adaptive_objects-front_1hz.png",
+      "bytes": 337505,
+      "sha256": "04c383eeb641195dfd89fb49ec9f9d0da257afe76a44d1812280e578bee64ceb",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/tracked-adaptive_objects_bonus-front_1hz.png",
+      "bytes": 327140,
+      "sha256": "c0fcbfd4a3b19a250c8f19f867b21c800185ee7c488e02fd9f27920b1c227db5",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories/tracked-baseline-front_1hz.png",
+      "bytes": 333879,
+      "sha256": "bea6c88f58333140516cf4070a9a3d3b87d7a5f2bb033e064966cf9cd2688654",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/trajectories.png",
+      "bytes": 1589459,
+      "sha256": "2b7620770bec2a48d7e3942cc10a8b154e15407d3f244e7c04cbb5bebdc8b387",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen/validation.json",
+      "bytes": 1378,
+      "sha256": "9313bd0f203e8195149002ae9a4ef3a408167560b38e93700f440dfb6fdae708",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/qwen-gemma.csv",
+      "bytes": 4125,
+      "sha256": "e812bf0e8ff54d9d8b0e485655f92da2b463bde760a9373170a195049942a8aa",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/report.py",
+      "bytes": 17572,
+      "sha256": "efbc4ba9371f277369b7ac51918336cef34edfaecfa8ee2b72c6efe585fd3122",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/reuse_gemma.py",
+      "bytes": 1155,
+      "sha256": "ad1216cdf6dd3758f17d56a230b9bfe3d1c73b07804fe2250fada2f7931ba0b2",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/run.py",
+      "bytes": 5349,
+      "sha256": "2bf2bbf2d371e7fda5979747dcfd5e9876e929ea060029ff94e8fb9489c4da9c",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/runtime-sources.json",
+      "bytes": 631,
+      "sha256": "2ecf9d815ea7e4018fa4442fbd48f203d3beca2240b1e9dd85598b05bb44c2bf",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/technical-correction.json",
+      "bytes": 5194,
+      "sha256": "ffa35f9700ca0cf59b01659b05147c91d6c26428be064d918239a2e604cde999",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/test_bonus.py",
+      "bytes": 2633,
+      "sha256": "d6ab2069cc54e737145f31bc892e7b1189f3872d51495284a66dffaa4dde2f74",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/validate.py",
+      "bytes": 4472,
+      "sha256": "09ffe009132faf98b5be5dfc77c6959495b6512dd82482abb6545e9e2ef73fd7",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/validate_query.py",
+      "bytes": 1572,
+      "sha256": "45f86f563b8d80434452a5cb371a3111a311e126725cab93b9ad808891cf9e21",
+      "symlink": null
+    },
+    {
+      "path": "results/26.11.26/validation.json",
+      "bytes": 844,
+      "sha256": "b153bfb67a606883419a8bb893c3899f42119855384cc9ab7a74e7db58546495",
+      "symlink": null
+    }
+  ],
+  "raw_and_cache_local": true
+}

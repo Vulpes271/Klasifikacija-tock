@@ -1,0 +1,38 @@
+[
+  {
+    "check": "regressions",
+    "image": "lilocbench-cpu:20261126",
+    "returncode": 0,
+    "wall_s": 7.309300678083673
+  },
+  {
+    "check": "metrics-26",
+    "image": "lilocbench-cpu:20261126",
+    "returncode": 0,
+    "wall_s": 2.273341210093349
+  },
+  {
+    "check": "metrics-older",
+    "image": "lilocbench-cpu:20261126",
+    "returncode": 0,
+    "wall_s": 8.201697361888364
+  },
+  {
+    "check": "main-smoke",
+    "image": "lilocbench-cpu:20261126",
+    "returncode": 0,
+    "wall_s": 4.151168281910941
+  },
+  {
+    "check": "primary-smoke",
+    "image": "lilocbench-cpu:20261126",
+    "returncode": 0,
+    "wall_s": 3.9197158680763096
+  },
+  {
+    "check": "figures",
+    "image": "lilocbench-florence:20261126",
+    "returncode": 0,
+    "wall_s": 15.993111280025914
+  }
+]

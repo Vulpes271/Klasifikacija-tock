@@ -1,0 +1,49 @@
+report,classifier,map,method,cameras,n,N,protocol,command
+2026-11-26,qwen,original,baseline,front_1hz,4496,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map original --method baseline --camera front_1hz
+2026-11-26,qwen,original,adaptive_lidar,front_1hz,3970,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map original --method adaptive_lidar --camera front_1hz
+2026-11-26,qwen,original,adaptive_objects,front_1hz,1447,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map original --method adaptive_objects --camera front_1hz
+2026-11-26,qwen,original,adaptive_objects_bonus,front_1hz,3703,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map original --method adaptive_objects_bonus --camera front_1hz
+2026-11-26,qwen,front,baseline,front_1hz,4694,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map front --method baseline --camera front_1hz
+2026-11-26,qwen,front,adaptive_lidar,front_1hz,4760,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map front --method adaptive_lidar --camera front_1hz
+2026-11-26,qwen,front,adaptive_objects,front_1hz,3279,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map front --method adaptive_objects --camera front_1hz
+2026-11-26,qwen,front,adaptive_objects_bonus,front_1hz,5187,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map front --method adaptive_objects_bonus --camera front_1hz
+2026-11-26,qwen,three,baseline,front_1hz,4984,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map three --method baseline --camera front_1hz
+2026-11-26,qwen,three,adaptive_lidar,front_1hz,3216,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map three --method adaptive_lidar --camera front_1hz
+2026-11-26,qwen,three,adaptive_objects,front_1hz,3121,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map three --method adaptive_objects --camera front_1hz
+2026-11-26,qwen,three,adaptive_objects_bonus,front_1hz,4197,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map three --method adaptive_objects_bonus --camera front_1hz
+2026-11-26,qwen,three,adaptive_objects_bonus,three_1hz,4403,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map three --method adaptive_objects_bonus --camera three_1hz
+2026-11-26,qwen,three,adaptive_objects_bonus,three_5hz,3481,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map three --method adaptive_objects_bonus --camera three_5hz
+2026-11-26,qwen,tracked,baseline,front_1hz,4597,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map tracked --method baseline --camera front_1hz
+2026-11-26,qwen,tracked,adaptive_lidar,front_1hz,2625,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map tracked --method adaptive_lidar --camera front_1hz
+2026-11-26,qwen,tracked,adaptive_objects,front_1hz,2874,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map tracked --method adaptive_objects --camera front_1hz
+2026-11-26,qwen,tracked,adaptive_objects_bonus,front_1hz,4127,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map tracked --method adaptive_objects_bonus --camera front_1hz
+2026-11-26,qwen,empty,baseline,front_1hz,5308,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map empty --method baseline --camera front_1hz
+2026-11-26,qwen,empty,adaptive_lidar,front_1hz,5283,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map empty --method adaptive_lidar --camera front_1hz
+2026-11-26,qwen,empty,adaptive_objects,front_1hz,5325,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map empty --method adaptive_objects --camera front_1hz
+2026-11-26,qwen,empty,adaptive_objects_bonus,front_1hz,5546,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier qwen --map empty --method adaptive_objects_bonus --camera front_1hz
+2026-11-26,gemma,original,baseline,front_1hz,4496,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map original --method baseline --camera front_1hz
+2026-11-26,gemma,original,adaptive_lidar,front_1hz,3970,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map original --method adaptive_lidar --camera front_1hz
+2026-11-26,gemma,original,adaptive_objects,front_1hz,2271,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map original --method adaptive_objects --camera front_1hz
+2026-11-26,gemma,original,adaptive_objects_bonus,front_1hz,4678,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map original --method adaptive_objects_bonus --camera front_1hz
+2026-11-26,gemma,front,baseline,front_1hz,5373,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map front --method baseline --camera front_1hz
+2026-11-26,gemma,front,adaptive_lidar,front_1hz,5405,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map front --method adaptive_lidar --camera front_1hz
+2026-11-26,gemma,front,adaptive_objects,front_1hz,3735,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map front --method adaptive_objects --camera front_1hz
+2026-11-26,gemma,front,adaptive_objects_bonus,front_1hz,5108,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map front --method adaptive_objects_bonus --camera front_1hz
+2026-11-26,gemma,three,baseline,front_1hz,4881,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map three --method baseline --camera front_1hz
+2026-11-26,gemma,three,adaptive_lidar,front_1hz,4960,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map three --method adaptive_lidar --camera front_1hz
+2026-11-26,gemma,three,adaptive_objects,front_1hz,1353,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map three --method adaptive_objects --camera front_1hz
+2026-11-26,gemma,three,adaptive_objects_bonus,front_1hz,5090,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map three --method adaptive_objects_bonus --camera front_1hz
+2026-11-26,gemma,three,adaptive_objects_bonus,three_1hz,4487,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map three --method adaptive_objects_bonus --camera three_1hz
+2026-11-26,gemma,three,adaptive_objects_bonus,three_5hz,4845,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map three --method adaptive_objects_bonus --camera three_5hz
+2026-11-26,gemma,tracked,baseline,front_1hz,4116,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map tracked --method baseline --camera front_1hz
+2026-11-26,gemma,tracked,adaptive_lidar,front_1hz,4334,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map tracked --method adaptive_lidar --camera front_1hz
+2026-11-26,gemma,tracked,adaptive_objects,front_1hz,3889,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map tracked --method adaptive_objects --camera front_1hz
+2026-11-26,gemma,tracked,adaptive_objects_bonus,front_1hz,3842,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map tracked --method adaptive_objects_bonus --camera front_1hz
+2026-11-26,gemma,empty,baseline,front_1hz,5308,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map empty --method baseline --camera front_1hz
+2026-11-26,gemma,empty,adaptive_lidar,front_1hz,5283,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map empty --method adaptive_lidar --camera front_1hz
+2026-11-26,gemma,empty,adaptive_objects,front_1hz,4506,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map empty --method adaptive_objects --camera front_1hz
+2026-11-26,gemma,empty,adaptive_objects_bonus,front_1hz,5283,6748,results/26.11.26/protocol.json,python3 repro/replay.py --classifier gemma --map empty --method adaptive_objects_bonus --camera front_1hz
+2026-11-26/front-primary,gemma,front,adaptive_lidar,none,5405,6748,results/26.11.26/05_front_primary_gemma/protocol.json,python3 repro/replay_primary.py --variant front
+2026-11-26/front-primary,gemma,three,adaptive_lidar,none,4960,6748,results/26.11.26/05_front_primary_gemma/protocol.json,python3 repro/replay_primary.py --variant three
+2026-11-26/front-primary,gemma,corrected,adaptive_lidar,none,3941,6748,results/26.11.26/05_front_primary_gemma/protocol.json,python3 repro/replay_primary.py --variant corrected
+2026-11-26/front-primary,gemma,corrected_tracking,adaptive_lidar,none,5332,6748,results/26.11.26/05_front_primary_gemma/protocol.json,python3 repro/replay_primary.py --variant corrected_tracking

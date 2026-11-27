@@ -1,0 +1,13 @@
+{
+  "source_sequence": "lt_changes_0",
+  "same_lidar_integrator": true,
+  "map_sha256": {
+    "front": "6dcd903589b762ff06e12dbdc461dff2814d9e3d977ce1d44a47797ff98a982b",
+    "three": "f39dc6a4bd23edc08d839ef12e356fd582b4b89429e4eb4e4ab7b148d761f1a4",
+    "corrected": "73e34d8bf3c7981c9473f2bcb833137ffcf721a0791a41f221719c80ee54a1c0",
+    "corrected_tracking": "ae602dac5d22117742beca8a214276b63a9bc980f98d7e089428c9e4e3434a3a"
+  },
+  "new_gemma_calls": 0,
+  "new_florence_calls": 0,
+  "mask_propagation_only_new_inference": true
+}

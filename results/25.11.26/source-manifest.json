@@ -1,0 +1,41 @@
+{
+  "recorded_utc": "2026-11-25T09:08:37.372685+00:00",
+  "frozen_before_valid_runs": true,
+  "technical_correction": "technical-correction.json",
+  "sha256": {
+    "fixed_masks.py": "4feeb237f43fff79968f0a67afe7c3591b9aac946f89e7ecf07bfbf070637017",
+    "run.py": "7010e42ab6c984cce1fa2882268d976d0872d200e24230fc5c7c84ea0bab38d2",
+    "test_adaptive.py": "0a4ac96052e8c83426e621564e14a484a155013b2b9b4a5b259105252f44b020",
+    "map_figures.py": "0ba2d7598f5273f9a080a9526df38230897857f73496c17bc8db2d2968afecaa",
+    "common.py": "c2b6e4434d4e6ef9b4364852cb806d8c3c25af2390bd7fbbe49c770d56661c55",
+    "evidence.py": "a012cf5550cb8f317fa6da8575cbccd676f483413d1ac8ad1227342fb5097ae8",
+    "validate.py": "d763ca4a8307f19380dbdf6f08940bdfd4b0e7bf401bae00163a08810b541c09",
+    "prepare.py": "ac8c4ccf51778d552404a276e8e86bea78a2c03a3f19085fe4e8fe0b6019ce31",
+    "test_metrics.py": "3c12c4452ff9d175700f91ffd89872683efec97e3062aa8f4a226cd2cf020dea",
+    "report.py": "3d48dd88e007ffa540110ce4d17cd3f38b202c5f5d678f1cfda8c0a70f30d0f5",
+    "adaptive.py": "4010c727bf81a15337fd3443818688017168bcf5bf4e9a650cf144574a593028"
+  },
+  "frozen_runtime_sha256": {
+    "common.py": "c2b6e4434d4e6ef9b4364852cb806d8c3c25af2390bd7fbbe49c770d56661c55",
+    "prepare.py": "ac8c4ccf51778d552404a276e8e86bea78a2c03a3f19085fe4e8fe0b6019ce31",
+    "adaptive.py": "4010c727bf81a15337fd3443818688017168bcf5bf4e9a650cf144574a593028",
+    "run.py": "7010e42ab6c984cce1fa2882268d976d0872d200e24230fc5c7c84ea0bab38d2",
+    "fixed_masks.py": "4feeb237f43fff79968f0a67afe7c3591b9aac946f89e7ecf07bfbf070637017",
+    "evidence.py": "a012cf5550cb8f317fa6da8575cbccd676f483413d1ac8ad1227342fb5097ae8"
+  },
+  "publication_sha256": {
+    "fixed_masks.py": "4feeb237f43fff79968f0a67afe7c3591b9aac946f89e7ecf07bfbf070637017",
+    "run.py": "7010e42ab6c984cce1fa2882268d976d0872d200e24230fc5c7c84ea0bab38d2",
+    "test_adaptive.py": "0a4ac96052e8c83426e621564e14a484a155013b2b9b4a5b259105252f44b020",
+    "map_figures.py": "0ba2d7598f5273f9a080a9526df38230897857f73496c17bc8db2d2968afecaa",
+    "common.py": "c2b6e4434d4e6ef9b4364852cb806d8c3c25af2390bd7fbbe49c770d56661c55",
+    "evidence.py": "a012cf5550cb8f317fa6da8575cbccd676f483413d1ac8ad1227342fb5097ae8",
+    "validate.py": "d763ca4a8307f19380dbdf6f08940bdfd4b0e7bf401bae00163a08810b541c09",
+    "prepare.py": "ac8c4ccf51778d552404a276e8e86bea78a2c03a3f19085fe4e8fe0b6019ce31",
+    "test_metrics.py": "3c12c4452ff9d175700f91ffd89872683efec97e3062aa8f4a226cd2cf020dea",
+    "report.py": "cb87ded030b45e42a173727ffc05165e6013a745216c90cf3aad1b8d158f6ea1",
+    "adaptive.py": "4010c727bf81a15337fd3443818688017168bcf5bf4e9a650cf144574a593028"
+  },
+  "publication_recorded_utc": "2026-11-25T09:31:16.352059+00:00",
+  "note": "Runtime sources unchanged after freeze. Publication hashes also include posthoc reporting and validation."
+}

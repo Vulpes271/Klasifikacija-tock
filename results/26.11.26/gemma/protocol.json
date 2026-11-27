@@ -1,0 +1,28 @@
+{
+  "map_source": "results/26.11.26/gemma/maps/tracked",
+  "roi": [
+    5.0,
+    -10.8,
+    13.8,
+    -5.0
+  ],
+  "mapping": "lt_changes_0",
+  "classifier": "gemma",
+  "object_geometry": {
+    "min_sam_score": 0.8,
+    "min_cluster_hits": 3,
+    "adjacent_range_gap_m": 0.15,
+    "max_cluster_range_span_m": 0.4,
+    "max_cluster_world_radius_m": 0.5,
+    "merge_radius_m": 0.6,
+    "minimum_localized_frames": 3,
+    "min_time_span_s": 0.5,
+    "maximum_center_spread_m": 0.8
+  },
+  "labels": "pure stored source labels only; fixed+movable conflict => uncertain; >=3 votes of one class needed; uncertain evidence counted explicitly",
+  "input_sha256": {
+    "results/26.11.26/cache/gemma/projection.npz": "7bbdf3f38954b0a69b8fde287fc432e4837a11539eb65333c7578f00f036bb21",
+    "results/26.11.26/evaluation-mask.csv": "e3634627fefbe98c0c2dbd45674198fe7079827fffb6587f08482173a3af5dad",
+    "results/26.11.26/gemma/classification-audit.json": "629eec3171d0aba10522a971ae03c1ed62c6d2b6e4725d7ee461e98e8f01a2ce"
+  }
+}

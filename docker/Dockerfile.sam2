@@ -1,0 +1,6 @@
+FROM lilocbench-florence:20261126
+ARG SAM2_REVISION=2b90b9f5ceec907a1c18123530e92e794ad901a4
+ENV SAM2_BUILD_CUDA=0
+COPY requirements-sam-extra.lock /opt/requirements-sam-extra.lock
+RUN pip install --no-cache-dir -r /opt/requirements-sam-extra.lock
+RUN pip install --no-cache-dir --no-deps --no-build-isolation "https://github.com/facebookresearch/sam2/archive/${SAM2_REVISION}.zip"

@@ -1,0 +1,26 @@
+Verified fixtures and calibration materialized
+{
+  "passed": true,
+  "frozen_files": 477,
+  "configurations": 48,
+  "comparison_rows": 22,
+  "scans_per_configuration": 8982,
+  "N": 6748,
+  "front_primary_counts": [
+    5405,
+    4960,
+    3941,
+    5332
+  ],
+  "corridor_errors_over_1m": [
+    155,
+    537,
+    1301,
+    46
+  ],
+  "thresholds": "position < 10 cm AND abs(wrapped yaw) < 4 degrees",
+  "missing": "failure",
+  "reference": "frozen raw GT, no alignment",
+  "inference_runs": 0
+}
+Figures: /tmp/Klasifikacija-tock-verify/verification/figures

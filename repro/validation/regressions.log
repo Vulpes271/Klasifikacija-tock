@@ -1,0 +1,139 @@
+Verified fixtures and calibration materialized
+test_box_anaphora_requires_explicit_unique_caption_reference (test_box_segmentation.BoxFilteringTests.test_box_anaphora_requires_explicit_unique_caption_reference) ... ok
+test_caption_evidence_required (test_box_segmentation.BoxFilteringTests.test_caption_evidence_required) ... ok
+test_disagreeing_boxes_and_containment_are_not_merged (test_box_segmentation.BoxFilteringTests.test_disagreeing_boxes_and_containment_are_not_merged) ... ok
+test_duplicate_box_preserves_disagreeing_classes_and_ids (test_box_segmentation.BoxFilteringTests.test_duplicate_box_preserves_disagreeing_classes_and_ids) ... ok
+test_logo_relationship_needs_description_and_unique_parent (test_box_segmentation.BoxFilteringTests.test_logo_relationship_needs_description_and_unique_parent) ... ok
+test_no_drifting_chain (test_box_segmentation.BoxFilteringTests.test_no_drifting_chain) ... ok
+test_wall_and_box_remain_separate_even_with_identical_boxes (test_box_segmentation.BoxFilteringTests.test_wall_and_box_remain_separate_even_with_identical_boxes) ... ok
+test_ambiguous_scan_breaks_consecutive_confirmation (test_confirmed_relocalization.ConfirmationTests.test_ambiguous_scan_breaks_consecutive_confirmation) ... ok
+test_distant_proposal_keeps_uncertain_old_prediction_until_confirmation (test_confirmed_relocalization.ConfirmationTests.test_distant_proposal_keeps_uncertain_old_prediction_until_confirmation) ... ok
+test_initialization_requires_five_consecutive_odometry_linked_scans (test_confirmed_relocalization.ConfirmationTests.test_initialization_requires_five_consecutive_odometry_linked_scans) ... ok
+test_unmapped_outlier_and_boundary_jump_do_not_enter_primary_metrics (test_confirmed_relocalization.ConfirmationTests.test_unmapped_outlier_and_boundary_jump_do_not_enter_primary_metrics) ... ok
+test_missing_mapping_gt_is_identical_invalid_geometry (test_filtered_map.FilteredMapTests.test_missing_mapping_gt_is_identical_invalid_geometry) ... ok
+test_one_update_per_cell_per_scan_and_endpoint_wins (test_filtered_map.FilteredMapTests.test_one_update_per_cell_per_scan_and_endpoint_wins) ... ok
+test_paired_std_uses_differences_not_difference_of_stds (test_filtered_map.FilteredMapTests.test_paired_std_uses_differences_not_difference_of_stds) ... ok
+test_removed_ray_never_updates_endpoint_or_space_behind (test_filtered_map.FilteredMapTests.test_removed_ray_never_updates_endpoint_or_space_behind) ... ok
+test_unknown_evidence_does_not_become_free (test_filtered_map.FilteredMapTests.test_unknown_evidence_does_not_become_free) ... ok
+test_protected_masks_stay_green_or_gray_inside_movable_overlay (test_filtered_map.GalleryColorsTests.test_protected_masks_stay_green_or_gray_inside_movable_overlay) ... ok
+test_conservative_budget_and_actual_counts_are_distinct (test_llm_checks.LLMChecksTests.test_conservative_budget_and_actual_counts_are_distinct) ... ok
+test_ids_json_and_generation_finish (test_llm_checks.LLMChecksTests.test_ids_json_and_generation_finish) ... ok
+test_reuse_checks_signature_and_never_overwrites (test_llm_checks.LLMChecksTests.test_reuse_checks_signature_and_never_overwrites) ... ok
+test_shared_validator_requires_reason_and_preserves_partial_classes (test_llm_checks.LLMChecksTests.test_shared_validator_requires_reason_and_preserves_partial_classes) ... ok
+test_signature_rejects_changed_fields_and_reports_legacy_unknowns (test_llm_checks.LLMChecksTests.test_signature_rejects_changed_fields_and_reports_legacy_unknowns) ... ok
+test_early_occupied_cell_is_penalized_with_a_bound (test_localization_ablations.AblationTests.test_early_occupied_cell_is_penalized_with_a_bound) ... ok
+test_recovered_local_tracking_cancels_remote_without_an_advantage (test_localization_ablations.AblationTests.test_recovered_local_tracking_cancels_remote_without_an_advantage) ... ok
+test_relocalization_episodes_require_stability_and_are_censored (test_localization_ablations.AblationTests.test_relocalization_episodes_require_stability_and_are_censored) ... ok
+test_remote_needs_old_confirmation_and_consecutive_advantage (test_localization_ablations.AblationTests.test_remote_needs_old_confirmation_and_consecutive_advantage) ... ok
+test_same_odometry_moves_both_hypotheses (test_localization_ablations.AblationTests.test_same_odometry_moves_both_hypotheses) ... ok
+test_unknown_neutral_endpoint_tolerance_and_real_sensor_origin (test_localization_ablations.AblationTests.test_unknown_neutral_endpoint_tolerance_and_real_sensor_origin) ... ok
+test_common_border_is_assigned_once_and_invalid_gt_is_excluded (test_localization_comparison.ComparisonTests.test_common_border_is_assigned_once_and_invalid_gt_is_excluded) ... ok
+test_delta_signs_distinguish_success_increase_from_error_increase (test_localization_comparison.ComparisonTests.test_delta_signs_distinguish_success_increase_from_error_increase) ... ok
+test_exact_cached_rgb_reuse_requires_no_network (test_localization_comparison.ComparisonTests.test_exact_cached_rgb_reuse_requires_no_network) ... ok
+test_separate_threshold_deltas_are_not_joint_success (test_localization_full.FullLocalizationTests.test_separate_threshold_deltas_are_not_joint_success) ... ok
+test_shared_cells_use_valid_gt_not_estimates_or_nonvisited_areas (test_localization_full.FullLocalizationTests.test_shared_cells_use_valid_gt_not_estimates_or_nonvisited_areas) ... ok
+test_interpolation_does_not_extrapolate_or_bridge_gt_gaps (test_localization_pilot.LocalizationPilotTests.test_interpolation_does_not_extrapolate_or_bridge_gt_gaps) ... ok
+test_missing_pose_is_failure_not_removed_from_denominator (test_localization_pilot.LocalizationPilotTests.test_missing_pose_is_failure_not_removed_from_denominator) ... ok
+test_official_optical_axes_and_fov_preserve_invalid_rays (test_localization_pilot.LocalizationPilotTests.test_official_optical_axes_and_fov_preserve_invalid_rays) ... ok
+test_wheel_odometry_compensates_lateral_camera_motion (test_localization_pilot.LocalizationPilotTests.test_wheel_odometry_compensates_lateral_camera_motion) ... ok
+test_classifier_swap_preserves_original_masks_groups_and_classes (test_localization_qwen_gemma.ClassifierSwapTests.test_classifier_swap_preserves_original_masks_groups_and_classes) ... ok
+test_gap_distances_exclude_missing_gt_edges_and_failing_endpoints (test_localization_reverse.ReverseTests.test_gap_distances_exclude_missing_gt_edges_and_failing_endpoints) ... ok
+test_geometry_free_unknown_occupied_and_match_are_disjoint (test_localization_reverse.ReverseTests.test_geometry_free_unknown_occupied_and_match_are_disjoint) ... ok
+test_missing_estimate_fails_gap_and_prevents_recovery (test_localization_reverse.ReverseTests.test_missing_estimate_fails_gap_and_prevents_recovery) ... ok
+test_natural_and_artificial_gaps_are_independent (test_localization_reverse.ReverseTests.test_natural_and_artificial_gaps_are_independent) ... ok
+test_nearest_valid_requires_time_window_and_stable_tie (test_localization_reverse.ReverseTests.test_nearest_valid_requires_time_window_and_stable_tie) ... ok
+test_observed_ambiguous_cell_is_not_unobserved (test_localization_reverse.ReverseTests.test_observed_ambiguous_cell_is_not_unobserved) ... ok
+test_odometry_is_composed_in_anchor_frame (test_localization_reverse.ReverseTests.test_odometry_is_composed_in_anchor_frame) ... ok
+test_overlap_unique_and_missing_or_conflicting_camera_vetoes (test_localization_reverse.ReverseTests.test_overlap_unique_and_missing_or_conflicting_camera_vetoes) ... ok
+test_protected_region_vetoes_movable_mask_overlap (test_localization_reverse.ReverseTests.test_protected_region_vetoes_movable_mask_overlap) ... ok
+test_off_grid_originals_replace_slots_without_dropping_original_times (test_localization_rgb_rate.SamplingRateTests.test_off_grid_originals_replace_slots_without_dropping_original_times) ... ok
+test_room_and_corridor_have_no_double_count_at_door_boundary (test_localization_rgb_rate.SamplingRateTests.test_room_and_corridor_have_no_double_count_at_door_boundary) ... ok
+test_alternative_reuses_native_without_calling_florence (test_pipeline.PipelineTests.test_alternative_reuses_native_without_calling_florence) ... ok
+test_changed_image_and_native_signature_are_rejected (test_pipeline.PipelineTests.test_changed_image_and_native_signature_are_rejected) ... ok
+test_complete_native_resume_never_imports_torch (test_pipeline.PipelineTests.test_complete_native_resume_never_imports_torch) ... Florence: vsi podpisi ustrezajo; 0 novih inferenc.
+ok
+test_context_skip_and_configuration_mismatch_preserve_original (test_pipeline.PipelineTests.test_context_skip_and_configuration_mismatch_preserve_original) ... LLM: image-f9378b0b860b5186 / skipped
+{"images": 1, "expected_llm_positions": 1, "missing_positions": 0, "positions": 1, "api_response_received": 0, "schema_valid_response": 0, "api_error": 0, "schema_or_finish_error": 0, "skipped": 1, "quality_evaluated": false, "accuracy": null}
+ok
+test_default_and_exact_evidence_prompt (test_pipeline.PipelineTests.test_default_and_exact_evidence_prompt) ... ok
+test_florence_eos_uses_tokenizer_when_outer_generation_config_is_empty (test_pipeline.PipelineTests.test_florence_eos_uses_tokenizer_when_outer_generation_config_is_empty) ... ok
+test_full_caption_regions_export_and_separate_review (test_pipeline.PipelineTests.test_full_caption_regions_export_and_separate_review) ... {"images": 1, "expected_llm_positions": 1, "missing_positions": 1, "positions": 0, "api_response_received": 0, "schema_valid_response": 0, "api_error": 0, "schema_or_finish_error": 0, "skipped": 0, "quality_evaluated": false, "accuracy": null}
+ok
+test_llm_resume_checks_signature_without_generation (test_pipeline.PipelineTests.test_llm_resume_checks_signature_without_generation) ... LLM: image-f9378b0b860b5186 / response_received
+LLM: vsi podpisi ustrezajo; 0 novih inferenc.
+{"images": 1, "expected_llm_positions": 1, "missing_positions": 0, "positions": 1, "api_response_received": 1, "schema_valid_response": 1, "api_error": 0, "schema_or_finish_error": 0, "skipped": 0, "quality_evaluated": false, "accuracy": null}
+ok
+test_extract_small_chunks_without_one_network_request_per_read (test_remote_zip.RemoteZipTest.test_extract_small_chunks_without_one_network_request_per_read) ... ok
+test_equivalent_parameter_order_preserves_other_metadata (test_reverse_gpu_recovery.LostGpuRecoveryTests.test_equivalent_parameter_order_preserves_other_metadata) ... ok
+test_healthy_device_does_not_bypass_model_context_verification (test_reverse_gpu_recovery.LostGpuRecoveryTests.test_healthy_device_does_not_bypass_model_context_verification) ... ok
+test_only_confirmed_nvml_loss_qualifies (test_reverse_gpu_recovery.LostGpuRecoveryTests.test_only_confirmed_nvml_loss_qualifies) ... ok
+test_other_device_errors_do_not_trigger_recovery (test_reverse_gpu_recovery.LostGpuRecoveryTests.test_other_device_errors_do_not_trigger_recovery) ... ok
+test_other_model_failures_do_not_restart_service (test_reverse_gpu_recovery.LostGpuRecoveryTests.test_other_model_failures_do_not_restart_service) ... ok
+test_parameter_value_or_weight_change_is_not_normalized (test_reverse_gpu_recovery.LostGpuRecoveryTests.test_parameter_value_or_weight_change_is_not_normalized) ... ok
+test_likelihood_uses_map_frame_and_extrinsic_points (test_reverse_short.ShortReverseTests.test_likelihood_uses_map_frame_and_extrinsic_points) ... ok
+test_missing_estimate_and_strict_thresholds (test_reverse_short.ShortReverseTests.test_missing_estimate_and_strict_thresholds) ... ok
+test_relative_wheel_motion_in_previous_robot_frame (test_reverse_short.ShortReverseTests.test_relative_wheel_motion_in_previous_robot_frame) ... ok
+test_zero_mode_does_not_read_measurements (test_reverse_short.ShortReverseTests.test_zero_mode_does_not_read_measurements) ... ok
+test_native_sam_retry_archives_partial_and_preserves_accepted_masks (test_reverse_supervisor.SupervisorTests.test_native_sam_retry_archives_partial_and_preserves_accepted_masks) ... ok
+test_same_native_failure_stops_after_three_retries (test_reverse_supervisor.SupervisorTests.test_same_native_failure_stops_after_three_retries) ... ok
+test_semantic_failure_is_not_retried (test_reverse_supervisor.SupervisorTests.test_semantic_failure_is_not_retried) ... ok
+test_adapters_blind_gate_and_separate_repetitions (test_review_viewer.ReviewTests.test_adapters_blind_gate_and_separate_repetitions) ... ok
+test_additive_v1_migration_and_changed_reference (test_review_viewer.ReviewTests.test_additive_v1_migration_and_changed_reference) ... ok
+test_bf16_extension_preserves_namespace_ratings_and_mapping_with_backup (test_review_viewer.ReviewTests.test_bf16_extension_preserves_namespace_ratings_and_mapping_with_backup) ... ok
+test_completion_filter_and_mismatched_input (test_review_viewer.ReviewTests.test_completion_filter_and_mismatched_input) ... ok
+test_exact_groups_preserve_conflicts_and_apply_atomically (test_review_viewer.ReviewTests.test_exact_groups_preserve_conflicts_and_apply_atomically) ... ok
+test_groups_require_literal_class_and_reason_and_same_input (test_review_viewer.ReviewTests.test_groups_require_literal_class_and_reason_and_same_input) ... ok
+test_http_and_exports (test_review_viewer.ReviewTests.test_http_and_exports) ... ok
+test_invalid_and_missing_answers_do_not_receive_computed_matches (test_review_viewer.ReviewTests.test_invalid_and_missing_answers_do_not_receive_computed_matches) ... ok
+test_modes_filter_wrap_resume_and_atomic_reference_failure (test_review_viewer.ReviewTests.test_modes_filter_wrap_resume_and_atomic_reference_failure) ... ok
+test_save_reload_edit_and_source_preservation (test_review_viewer.ReviewTests.test_save_reload_edit_and_source_preservation) ... ok
+test_shortcuts_execute_in_javascript (test_review_viewer.ReviewTests.test_shortcuts_execute_in_javascript) ... ok
+test_whole_response_warning_preserves_partial_class_and_manual_rating (test_review_viewer.ReviewTests.test_whole_response_warning_preserves_partial_class_and_manual_rating) ... ok
+test_all_hits_normalize_and_free_penalty_is_bounded (test_scan_to_map.ScanToMapTests.test_all_hits_normalize_and_free_penalty_is_bounded) ... ok
+test_route_denominator_excludes_room_extras (test_scan_to_map.ScanToMapTests.test_route_denominator_excludes_room_extras) ... ok
+test_se2_coordinates_and_yaw (test_scan_to_map.ScanToMapTests.test_se2_coordinates_and_yaw) ... ok
+test_spatial_modes_and_stable_ties (test_scan_to_map.ScanToMapTests.test_spatial_modes_and_stable_ties) ... ok
+test_unknown_gets_no_support_even_beside_occupied (test_scan_to_map.ScanToMapTests.test_unknown_gets_no_support_even_beside_occupied) ... ok
+test_ambiguity_predicts_then_long_loss_relocalizes (test_sequential_scan_to_map.TrackingTests.test_ambiguity_predicts_then_long_loss_relocalizes) ... ok
+test_missing_estimate_fails_but_is_excluded_from_error_percentiles (test_sequential_scan_to_map.TrackingTests.test_missing_estimate_fails_but_is_excluded_from_error_percentiles) ... ok
+test_rejected_initialization_has_no_estimate_and_retry_is_throttled (test_sequential_scan_to_map.TrackingTests.test_rejected_initialization_has_no_estimate_and_retry_is_throttled) ... ok
+test_robot_frame_odometry_composition (test_sequential_scan_to_map.TrackingTests.test_robot_frame_odometry_composition) ... ok
+test_zero_prediction_does_not_read_measured_values (test_sequential_scan_to_map.TrackingTests.test_zero_prediction_does_not_read_measured_values) ... ok
+test_beams_and_simultaneous_cameras_count_as_one_epoch (test_temporal_cells.TemporalCellTests.test_beams_and_simultaneous_cameras_count_as_one_epoch) ... ok
+test_explicit_fixed_is_distinct_from_uncertain_and_overlaps (test_temporal_cells.TemporalCellTests.test_explicit_fixed_is_distinct_from_uncertain_and_overlaps) ... ok
+test_missing_unknown_and_invalid_world_endpoints_do_not_vote (test_temporal_cells.TemporalCellTests.test_missing_unknown_and_invalid_world_endpoints_do_not_vote) ... ok
+test_one_camera_even_over_many_scans_is_insufficient (test_temporal_cells.TemporalCellTests.test_one_camera_even_over_many_scans_is_insufficient) ... ok
+test_one_late_fixed_observation_protects_confirmed_cell (test_temporal_cells.TemporalCellTests.test_one_late_fixed_observation_protects_confirmed_cell) ... ok
+test_time_separated_epochs_and_two_views_are_required (test_temporal_cells.TemporalCellTests.test_time_separated_epochs_and_two_views_are_required) ... ok
+
+----------------------------------------------------------------------
+Ran 99 tests in 5.262s
+
+OK
+test_evidence_causality_episode_reset_and_no_double_count (test_adaptive.AdaptiveTests.test_evidence_causality_episode_reset_and_no_double_count) ... ok
+test_one_fixed_object_does_not_claim_known_area (test_adaptive.AdaptiveTests.test_one_fixed_object_does_not_claim_known_area) ... ok
+test_weak_match_prefers_odometry_then_recovers_after_five (test_adaptive.AdaptiveTests.test_weak_match_prefers_odometry_then_recovers_after_five) ... ok
+test_wheel_motion_matches_frozen_baseline_hash (test_adaptive.AdaptiveTests.test_wheel_motion_matches_frozen_baseline_hash) ... ok
+test_missing_estimate_fails_joint_denominator (test_metrics.MetricTests.test_missing_estimate_fails_joint_denominator) ... ok
+test_relative_drift_does_not_count_entry_pose_bias (test_metrics.MetricTests.test_relative_drift_does_not_count_entry_pose_bias) ... ok
+test_stability_uses_joint_strict_errors_and_confirmation_end (test_metrics.MetricTests.test_stability_uses_joint_strict_errors_and_confirmation_end) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.005s
+
+OK
+test_lidar_recovers_without_fixed_objects_after_five (test_bonus.BonusTests.test_lidar_recovers_without_fixed_objects_after_five) ... ok
+test_semantic_bonus_requires_accepted_strong_fit (test_bonus.BonusTests.test_semantic_bonus_requires_accepted_strong_fit) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK
+test_foreground_group_keeps_wall_behind (test_rules.Rules.test_foreground_group_keeps_wall_behind) ... ok
+test_front_fixed_wins_over_confirmed_side (test_rules.Rules.test_front_fixed_wins_over_confirmed_side) ... ok
+test_real_second_position_required_and_no_early_removal (test_rules.Rules.test_real_second_position_required_and_no_early_removal) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

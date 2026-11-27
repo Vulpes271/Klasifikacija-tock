@@ -1,0 +1,22 @@
+{
+  "results/21.11.26/protocol.json": {
+    "source_sha256": "0ff48c9c4f62260dbf3ea001dc84d3c86c71e500e859cebff419d4eac60e0544",
+    "packaged_sha256": "0ff48c9c4f62260dbf3ea001dc84d3c86c71e500e859cebff419d4eac60e0544",
+    "source": "local working tree; absent from f338c86"
+  },
+  "results/21.11.26/gpu.py": {
+    "source_sha256": "bf94ec0a73924e9c98fdbd57cb2716ba849051fd44ad4af30608ea5354bf1a49",
+    "packaged_sha256": "bf94ec0a73924e9c98fdbd57cb2716ba849051fd44ad4af30608ea5354bf1a49",
+    "source": "local working tree; absent from f338c86"
+  },
+  "results/21.11.26/pilot.py": {
+    "source_sha256": "b1ce0cbb93b32f821d8b797fde88ac9d317e0eb6b8ba2fc94ab8cb6120ed5b2c",
+    "packaged_sha256": "b1ce0cbb93b32f821d8b797fde88ac9d317e0eb6b8ba2fc94ab8cb6120ed5b2c",
+    "source": "local working tree; absent from f338c86"
+  },
+  "results/21.11.26/fetch_rgb.py": {
+    "source_sha256": "6e961ce94ef13197537c29a233906d4ff1cb0d189d1f76500be31763cf4ef04b",
+    "packaged_sha256": "6e961ce94ef13197537c29a233906d4ff1cb0d189d1f76500be31763cf4ef04b",
+    "source": "local working tree; absent from f338c86"
+  }
+}

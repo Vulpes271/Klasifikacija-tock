@@ -1,0 +1,19 @@
+{
+  "classifier": "gemma",
+  "wall_s": 125.6616756489966,
+  "tracked_extra_hits": 5302,
+  "tracking_predictions_recomputed": true,
+  "raw_sequences_unchanged": true,
+  "map_sha256": {
+    "original": "2b199c2982fce8582686681867547e6916a9b8246b7fe3ce5d91f970fcb1e2c3",
+    "front": "6dcd903589b762ff06e12dbdc461dff2814d9e3d977ce1d44a47797ff98a982b",
+    "three": "f39dc6a4bd23edc08d839ef12e356fd582b4b89429e4eb4e4ab7b148d761f1a4",
+    "tracked": "2b9694822971a5dd12b457b42e1888cb295b1c5c684d317051c7357d91a0d109",
+    "empty": "0d61a43c8fa365492e1dd17d3ddb71d79342d27b06c8403329b8d877a272d291"
+  },
+  "unchanged_geometry_maps": [
+    "original",
+    "empty"
+  ],
+  "shared_sidecar_across_maps": true
+}

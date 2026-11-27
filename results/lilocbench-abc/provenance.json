@@ -1,0 +1,78 @@
+{
+  "sha256": {
+    "configs/lilocbench-abc.json": "94d1ef54ae2ed939367030f75fc01673947adc16d7d90129b978f5367b898318",
+    "llm_object_classifier/localization_comparison.py": "8bb2eb0655d77943a51f614d4a525cfbb439a28be73ac16b88defa5820745ec7",
+    "llm_object_classifier/amcl_replay.py": "9f161be49954ccbde65f674ac8111e91f69eb3098f62a495351d10634b899097",
+    "llm_object_classifier/amcl_seed.c": "b4496efc13341ce1b87081e012132671fa187dd1eab4517e7d2bbd12e3acb28b",
+    "data/lilocbench-pilot/map/map_office.yaml": "6e61ed85520c2e4638684734c738daf63c17de830a535cd8458cee14cd1fb11e",
+    "data/lilocbench-pilot/map/map_office.png": "8a9ff6aa0d954e7743ed7dd1801d9df2a44a4d023cfda8de6ef12daa39cd57bf",
+    "data/lilocbench-pilot/static_0/camera_front/color/images/1733376795.937082291.png": "a6fbf652317bb9ca8260c839f73f44ffe739b7fa298d68fc212326b5296d820b",
+    "results models/lilocbench/images/view-000044.png": "489e488bc42b78bb660261a3748449f0aed626f482651aacf69983508e342425",
+    "results/lilocbench-pilot/replay/scans.npz": "1a314d2a8e5136b72eba31072d7420cc420542650a6ebc3c2b4bf9d8ef0ef3f1",
+    "results/lilocbench-pilot/replay/input.json": "e3b5c815b375c58d0a57d1994ad91b347be4a65d60470cea17d522d743a3c359",
+    "results/lilocbench-pilot/replay/amcl.yaml": "c0cdc5e3c277eddeca88be293cd1b627c5dd4d40c9eace7e04e99f942e53792c",
+    "results/lilocbench-pilot/A/poses.json": "b4c20a0e90941a39e86b998d3df8840f01a0458a7fcb713b1321f34150db39be",
+    "results/lilocbench-pilot/B/poses.json": "7b0e140a82faa6420d9f413a06e5621efa2df6674acd5fe2bbc50cca76b9dd4e",
+    "data/lilocbench-pilot/static_0/transformations.yaml": "7db89381845e8ba684297873175f190fb4772642be2ad009f95197521f98fcef",
+    "data/lilocbench-pilot/static_0/laser_scan_front/laser_specs.yaml": "7003381ced778c5e0eaf5506e75f2d63405f2614aa92a0189c13da68fd504d89",
+    "configs/lilocbench-pilot.json": "edcb42b201ca1dc0ccd5851f25d8ac40f12c21cc7ae2dc35c8c062fe996724f5",
+    "data/lilocbench-pilot/reference-code/evaluate.py": "8518a76aaad3799cffb66bdf22de55e543177330950e800624f774add1c4a13f",
+    "data/lilocbench-pilot/static_0/gt_poses.txt": "ff98cb1e423793a45bba7a3c95472a3e8daf6d0c54906b53c048cfd8d787acf6",
+    "data/lilocbench-pilot/static_0/laser_scan_front/ranges.txt": "9118b6e7cc0806146d15f773a25f9d8979dc717208753f965426553dd030f7e7",
+    "data/lilocbench-pilot/static_0/dingo_velocity_controller/odom.txt": "58c1a1cec5c6f5c0d3d0a43e9b46c05b64970ff1c101d78ea051e1653db0b012"
+  },
+  "selection_record": {
+    "selected_before_reference_run": true,
+    "recorded_utc": "2026-11-06T14:04:39.175728+00:00",
+    "B_C_preexisting": true,
+    "basis": "Only GT trajectories and the two downloaded static RGBs versus stored changed RGBs; no static_0 AMCL result inspected.",
+    "configuration": {
+      "data": "data/lilocbench-pilot",
+      "pilot_config": "configs/lilocbench-pilot.json",
+      "changed_results": "results/lilocbench-pilot",
+      "output": "results/lilocbench-abc",
+      "reference": {
+        "sequence": "static_0",
+        "start": 1733376760.0,
+        "end": 1733376800.0
+      },
+      "changed": {
+        "sequence": "lt_changes_0",
+        "start": 1733414028.0,
+        "end": 1733414058.0
+      },
+      "sections": [
+        {
+          "name": "corridor",
+          "label": "Skupni del hodnika",
+          "bounds_xyxy": [
+            -0.8,
+            -4.4,
+            1.1,
+            -3.4
+          ]
+        },
+        {
+          "name": "office_entry",
+          "label": "Vhodni del pisarne",
+          "bounds_xyxy": [
+            -0.8,
+            -7.8,
+            1.1,
+            -4.4
+          ]
+        }
+      ],
+      "plot_bounds_xyxy": [
+        -1.7,
+        -8.4,
+        2.0,
+        -2.8
+      ],
+      "rgb_reference_timestamp": 1733376795.9370823,
+      "rgb_changed_frame": "view-000044",
+      "selected_objects": "Large Rabe-Bike cardboard box and the two smaller boxes in front of the same closed door: absent in selected static_0 RGB, present in lt_changes_0 view-000044.",
+      "comparability": "A is an approximate spatial reference: static_0 travels farther east inside the office and spends different times in each area. Evaluate only the predeclared common corridor and office-entry rectangles; C-A is descriptive, not a paired causal filter effect. B/C reuse the previously selected unchanged 30-second pilot."
+    }
+  }
+}

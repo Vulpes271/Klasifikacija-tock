@@ -1,0 +1,11 @@
+{
+  "recorded": "runtime hashes recorded during first phase; parameter protocol frozen before evaluation",
+  "sha256": {
+    "adaptive.py": "5b2509fef75db807ec0301f3fd517222134cc0a87c29d52cc3de17866aaa158e",
+    "common.py": "9e1a503b5dc450e40d9a1ed99865d20542bdeb81bb8c976cb15ff389b2504217",
+    "run.py": "2bf2bbf2d371e7fda5979747dcfd5e9876e929ea060029ff94e8fb9489c4da9c",
+    "query_worker.py": "ed000860e2d855c464052a3f2101391fa7e5a96d83a81f7106f5ac6f637b13d3"
+  },
+  "prior_invalid_controller_sha256": "ac57891d025bdbec18043c41c489b4be1dbdea82789e1c64710cbea45fa52c88",
+  "technical_correction": "technical-correction.json"
+}

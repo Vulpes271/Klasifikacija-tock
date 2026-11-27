@@ -1,0 +1,10 @@
+{
+  "classifier": "gemma",
+  "same_masks": true,
+  "front_removed": 126507,
+  "three_removed": 279667,
+  "temporal_removed": 41610,
+  "conflict_removed": 556270,
+  "tracking_clips": 369,
+  "new_qwen_calls": 0
+}

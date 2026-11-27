@@ -1,0 +1,19 @@
+{
+  "mapping_scans": 12180,
+  "valid_geometry_beams": 9783803,
+  "rgb_frames": 4060,
+  "mask_valid_scans": 5653,
+  "mask_coverage_percent": 46.41215106732348,
+  "removed_hits": 238993,
+  "finite_hits": 9784946,
+  "removed_hits_percent": 2.442455993114321,
+  "changed_cells": 248,
+  "changed_observed_cells": 24,
+  "occupied_to_unknown": 73,
+  "occupied_to_free": 10,
+  "map_sha256": {
+    "original": "0d61a43c8fa365492e1dd17d3ddb71d79342d27b06c8403329b8d877a272d291",
+    "filtered": "98c68bd75cee01dede2398b69fe53e3a94449cffb5314af9d66c20d1cb4d1fb2"
+  },
+  "log_odds_changed_cells": 1230
+}

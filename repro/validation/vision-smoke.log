@@ -1,0 +1,18 @@
+/opt/conda/lib/python3.11/site-packages/torchvision/transforms/functional.py:154: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:203.)
+  img = torch.from_numpy(pic.transpose((2, 0, 1))).contiguous()
+{
+  "passed": true,
+  "device": "NVIDIA GeForce RTX 5090",
+  "torch": "2.7.1+cu128",
+  "caption": "</s><s>The image shows a modern kitchen with white cabinets and a blue tiled floor. The kitchen has a white countertop with a sink and a coffee maker on it. There is a white oven and a gas stove on the left side of the countertop. On the right side, there is a window with a view of the outside. In the center of the kitchen, there are two black bar stools and a table fan. The floor is made of blue tiles with a speckled pattern. The walls are painted white and there are a few items hanging on the wall.</s>",
+  "sam_shape": [
+    1,
+    480,
+    640
+  ],
+  "sam_scores": [
+    0.2021484375
+  ],
+  "wall_s": 2.1421624531503767,
+  "benchmark_inferences": 0
+}

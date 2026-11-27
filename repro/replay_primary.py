@@ -1,0 +1,6 @@
+"""Repeat Gemma front-priority controls/corrections on frozen maps in separate outputs."""
+from pathlib import Path
+import argparse,importlib.util,sys,shutil
+from materialize import ROOT,materialize
+p=argparse.ArgumentParser();p.add_argument('--variant',choices=['front','three','corrected','corrected_tracking'],default='corrected_tracking');p.add_argument('--all',action='store_true');p.add_argument('--limit',type=int);p.add_argument('--output',type=Path,default=ROOT/'reproduction/front-primary');a=p.parse_args();materialize();source=ROOT/'results/26.11.26';primary=source/'05_front_primary_gemma';dest=a.output.resolve();assert not dest.is_relative_to(source);dest.mkdir(parents=True,exist_ok=True);shutil.copyfile(primary/'protocol.json',dest/'protocol.json');shutil.copytree(primary/'new/maps',dest/'new/maps',dirs_exist_ok=True);shutil.copyfile(primary/'objects.json',dest/'objects.json');sys.path[:0]=[str(source),str(ROOT)];spec=importlib.util.spec_from_file_location('primary_replay',source/'run.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);m.D=dest
+for name in (['front','three','corrected','corrected_tracking'] if a.all else [a.variant]):print(m.execute('new',name,'adaptive_lidar','none',a.limit),flush=True)

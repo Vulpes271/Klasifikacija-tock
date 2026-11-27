@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "benchmark_generations": 0,
+  "smoke_generations": 2,
+  "results": [
+    {
+      "model": "qwen3.5:27b-q4_K_M",
+      "digest": "64ae5b1d651fb2709d5928ccb8dcfb4bb2cc9c2c8001ac34497e36a6cf905b59",
+      "passed": true,
+      "classification": "fixed",
+      "loaded_gpu_bytes": 17089775533,
+      "loaded_bytes": 17089775533,
+      "prompt_tokens": 48,
+      "output_tokens": 7,
+      "total_duration_ns": 45651138210
+    },
+    {
+      "model": "gemma3:27b-it-q4_K_M",
+      "digest": "6be2e2ba6843b9255820e2de2cbbe75cfdef0294ac7a531572e654d6e0eefe7d",
+      "passed": true,
+      "classification": "fixed",
+      "loaded_gpu_bytes": 17912823807,
+      "loaded_bytes": 17912823807,
+      "prompt_tokens": 47,
+      "output_tokens": 7,
+      "total_duration_ns": 18354634361
+    }
+  ]
+}

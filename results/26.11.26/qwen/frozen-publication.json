@@ -1,0 +1,6 @@
+{
+  "commit": "693c8b0b8f3ba7ec9d145128c51d29a913e3164d",
+  "summary_sha256": "a9e34bd55775ec56f6bcb1aeafdf9571d088f62c4b4e1dfb81d2afc5ac9346d2",
+  "poses_sha256": "8b75bdae7d6934eeab5c3ab03a2cd6138c1d873547a6e9ca26877563b4edb746",
+  "source": "immutable first publication; mutable intermediate replays are not used for the paired comparison"
+}

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "measured_images": 40,
+  "samples_front": 10,
+  "samples_three": 10,
+  "measured_grounding_calls": 120,
+  "maximum_camera_skew_s": 0.04416537284851074,
+  "fresh_inference_both_modes": true,
+  "model_loads_each": 1,
+  "warmup_cycles": 1,
+  "summary_recomputed_from_csv": true,
+  "three_camera_total_measured_directly": true,
+  "new_qwen_calls": 0,
+  "existing_box_segmentation_tests_passed": 7
+}

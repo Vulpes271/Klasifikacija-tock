@@ -1,0 +1,35 @@
+[
+  {
+    "image": "job-0236.png",
+    "job": 236,
+    "scan_index": 3545,
+    "source_timestamp": 1733376937.235851,
+    "available_at": 1733376937.5132225,
+    "scan_timestamp": 1733376937.5364964,
+    "candidate_hits": 0,
+    "removed_hits": 0,
+    "reason": "missing registered RGB-D"
+  },
+  {
+    "image": "job-0252.png",
+    "job": 252,
+    "scan_index": 3785,
+    "source_timestamp": 1733376953.2028039,
+    "available_at": 1733376953.4852755,
+    "scan_timestamp": 1733376953.5368547,
+    "candidate_hits": 132,
+    "removed_hits": 0,
+    "reason": "missing registered RGB-D"
+  },
+  {
+    "image": "job-0269.png",
+    "job": 269,
+    "scan_index": 4040,
+    "source_timestamp": 1733376970.2193162,
+    "available_at": 1733376970.492481,
+    "scan_timestamp": 1733376970.5366015,
+    "candidate_hits": 51,
+    "removed_hits": 0,
+    "reason": "missing registered RGB-D"
+  }
+]

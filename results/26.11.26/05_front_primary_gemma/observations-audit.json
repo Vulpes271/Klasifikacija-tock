@@ -1,0 +1,13 @@
+{
+  "records": 6246,
+  "objects": 9152,
+  "front_fixed_objects": 3714,
+  "repeat_confirmed": 539,
+  "fixed_front_surface_points": 36812,
+  "registered_rgbd_found": false,
+  "new_gemma_calls": 0,
+  "new_qwen_calls": 0,
+  "new_florence_calls": 0,
+  "new_sam_image_calls": 0,
+  "wall_s": 39.03165974188596
+}

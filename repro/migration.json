@@ -1,0 +1,18 @@
+{
+  "archived_json_restored_to_original_bytes": [
+    "results/21.11.26/00_florence_sam_timing/protocol.json",
+    "results/21.11.26/04_object_map_localization/maps/tracked/objects.json",
+    "results/21.11.26/04_object_map_localization/objects.json",
+    "results/25.11.26/maps/empty/objects.json",
+    "results/25.11.26/objects.json",
+    "results/26.11.26/05_front_primary_gemma/new/maps/corrected/objects.json",
+    "results/26.11.26/05_front_primary_gemma/new/objects.json",
+    "results/26.11.26/05_front_primary_gemma/objects.json",
+    "results/26.11.26/gemma/maps/empty/objects.json",
+    "results/26.11.26/gemma/objects.json",
+    "results/26.11.26/qwen/maps/empty/objects.json",
+    "results/26.11.26/qwen/objects.json",
+    "results/26.11.26/runtime-sources.json"
+  ],
+  "note": "Portable image names are configured in configs and runnable scripts. Historical runtime-source hashes and protocol image names describe the original measurements; they are not used to resolve images for fresh jobs. Old Git publication lookup was replaced with packaged canonical CSV files and SHA256 checks."
+}

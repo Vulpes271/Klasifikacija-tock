@@ -1,0 +1,12 @@
+{
+  "reason": "Implementation error: deltas(odom,False) disables odometry; helper parameter means enabled, not zero_motion.",
+  "invalid_driving_configs": 10,
+  "invalid_global_configs": 15,
+  "invalid_wall_sum_s": 6809.961574597983,
+  "invalid_motion_sha256": "8ef2bb9827e4571359fb34e0a3b7e402ae127ebd1f75a0ecdbd43edb9f5468e4",
+  "correct_motion_sha256": "3cb3e20e63265064d14162337de283bfb6f6f557e30fdf95a7d6b4d37e8d41b8",
+  "invalid_results_excluded": true,
+  "models_repeated": false,
+  "thresholds_changed": false,
+  "correction": "Use enabled=True and assert exact baseline motion hash before every new run"
+}

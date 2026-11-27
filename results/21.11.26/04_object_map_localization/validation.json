@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "same_map_scan_motion": true,
+  "full_pose_and_confidence_identity": true,
+  "selection_uses_only_causal_estimated_pose_and_odometry": true,
+  "query_gt_only_in_evaluation": true,
+  "same_478_reference_poses": true,
+  "no_removed_points_without_rgbd": true,
+  "no_old_mask_transferred_to_new_rgb": true,
+  "objects_map_sha256": "d646bd65857acaa4991607d9220c262aab97467bcd9f064ea826ca9d66a7bf38",
+  "occupancy_sha256": "e2f5a99cbda75f84d9c31bab4681b5787623749d5f58b8fd487e6b44b0aceb49"
+}

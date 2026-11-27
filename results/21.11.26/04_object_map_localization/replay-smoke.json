@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "scans": 120,
+  "same_raw_inputs_under_missing_depth": true,
+  "same_sequential_estimates": true
+}

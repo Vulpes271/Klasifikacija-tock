@@ -1,0 +1,198 @@
+{
+  "roi": [
+    5.0,
+    -10.8,
+    13.8,
+    -5.0
+  ],
+  "seed": 42,
+  "map_source": "lt_changes_0",
+  "outside_roi": "existing additive removals",
+  "old_removals_preserved": true,
+  "filter": {
+    "minimum_movable_epochs": 3,
+    "minimum_cameras": 2,
+    "epoch_gap_s": 0.5,
+    "conflict": "M >= 2F + 1"
+  },
+  "tracking": {
+    "model": "SAM 2.1 Hiera Small VideoPredictor",
+    "max_segment_s": 0.6,
+    "min_seed_sam_score": 0.8,
+    "min_pixels": 80,
+    "min_adjacent_iou": 0.25,
+    "min_area_ratio": 0.5,
+    "max_area_ratio": 2.0,
+    "min_object_score_logit": 0.0,
+    "identity_iou": 0.35,
+    "identity_max_gap_s": 1.0,
+    "independent_votes_from_propagation": 0
+  },
+  "depth": {
+    "min_cluster_hits": 3,
+    "max_adjacent_range_gap_m": 0.15,
+    "max_cluster_spread_m": 0.4,
+    "nearest_cluster_only": true,
+    "mask_edge_erosion_px": 2
+  },
+  "online": {
+    "camera": "camera_front",
+    "request_period_s": 1.0,
+    "maximum_age_s": 0.6,
+    "single_worker": true,
+    "availability": "image timestamp + measured detection wall time; skip images while busy",
+    "uncertainty": "invalid/truncated output or no depth cluster => raw scan",
+    "scope": "whole recording; fixed periodic image schedule, independent of GT and evaluation ROI",
+    "map_frozen": "step 2"
+  },
+  "evaluation": {
+    "N_room": 478,
+    "position_m": 0.1,
+    "yaw_deg": 4.0,
+    "geometry_tolerance_m": 0.1,
+    "missing": "failure",
+    "mask": "docs/lilocbench-relocalization/scan-coverage.csv"
+  },
+  "scan_sha256": "a198298de610bd1a0db940ea734ce97617b5bdf9f5aa3b08e45e69de3d09f4a3",
+  "mapping_sha256": "aa9e22d278a7067fa0c65a9bf5a0025839b65d636492b274a4eeeab19132a1a4",
+  "evidence_sha256": "c6cec920a1b5a14ffe9f3ee0bed15db4dd7b514d7ad6f4c88e4c25d4d421d4d7",
+  "coverage_sha256": "24928fac634a1f5b1d569ec75a8288fb10dae772de4d52dc2267d93d86c5bf1b",
+  "localizer": {
+    "base_config": "configs/lilocbench-scan-to-map.json",
+    "source_commit": "ba62e13edc2d02090e2da5e0e5e46054a143973c",
+    "output": "docs/lilocbench-tracking",
+    "cache": "data/lilocbench-tracking",
+    "variants": [
+      "three",
+      "empty"
+    ],
+    "modes": [
+      "wheel_odometry",
+      "zero_motion"
+    ],
+    "workers": 4,
+    "smoke_scans": 120,
+    "global_retry_s": 3.0,
+    "lost_after_s": 3.0,
+    "global_acceptance": {
+      "minimum_valid_hits": 100,
+      "minimum_match_fraction": 0.45,
+      "minimum_known_fraction": 0.7,
+      "minimum_score": 0.35,
+      "minimum_distinct_margin": 0.03
+    },
+    "local": {
+      "xy_radius_m": 0.24,
+      "xy_step_m": 0.08,
+      "yaw_radius_deg": 6.0,
+      "yaw_step_deg": 2.0,
+      "coarse_beams": 192,
+      "fine_beams": 256,
+      "keep": 3,
+      "fine_xy_radius_m": 0.04,
+      "fine_xy_step_m": 0.02,
+      "fine_yaw_radius_deg": 1.0,
+      "fine_yaw_step_deg": 0.5,
+      "alternative_separation_m": 0.12,
+      "alternative_separation_deg": 3.0,
+      "minimum_valid_hits": 100,
+      "minimum_match_fraction": 0.4,
+      "minimum_known_fraction": 0.6,
+      "minimum_score": 0.25,
+      "minimum_distinct_margin": 0.01
+    }
+  },
+  "matcher": {
+    "source_commit": "86f7c5759579e3fdc0772ae355f37adb74a26ae9",
+    "maps": "results/lilocbench-reverse/maps",
+    "raw": "data/lilocbench-filtered-map/static_0",
+    "calibration": "data/lilocbench-pilot/static_0/transformations.yaml",
+    "output": "docs/lilocbench-scan-to-map",
+    "cache": "data/lilocbench-scan-to-map",
+    "variants": [
+      "original",
+      "front",
+      "three",
+      "empty"
+    ],
+    "map": {
+      "resolution": 0.05,
+      "origin": [
+        -25.0,
+        -25.0,
+        0.0
+      ],
+      "width": 1000,
+      "height": 1000
+    },
+    "allowed_xyxy": [
+      -13.0,
+      -14.0,
+      18.0,
+      15.0
+    ],
+    "room_xyxy": [
+      5.0,
+      -10.8,
+      13.8,
+      -5.0
+    ],
+    "route_samples": 80,
+    "add_room_if_fewer_than": 12,
+    "additional_room_samples": 20,
+    "coarse": {
+      "xy_step_m": 0.5,
+      "yaw_step_deg": 6.0,
+      "sigma_m": 0.35,
+      "beams": 96,
+      "keep": 48,
+      "separation_m": 0.6,
+      "separation_deg": 18.0
+    },
+    "middle": {
+      "xy_radius_m": 0.5,
+      "xy_step_m": 0.1,
+      "yaw_radius_deg": 6.0,
+      "yaw_step_deg": 1.0,
+      "sigma_m": 0.16,
+      "beams": 192,
+      "keep": 16,
+      "separation_m": 0.5,
+      "separation_deg": 15.0
+    },
+    "fine": {
+      "xy_radius_m": 0.1,
+      "xy_step_m": 0.025,
+      "yaw_radius_deg": 1.0,
+      "yaw_step_deg": 0.25,
+      "sigma_m": 0.1
+    },
+    "free_penalty": 0.15,
+    "free_penalty_saturation_m": 0.3,
+    "match_tolerance_m": 0.1,
+    "alternative_separation_m": 0.5,
+    "alternative_separation_deg": 15.0,
+    "acceptance": {
+      "minimum_valid_hits": 100,
+      "minimum_match_fraction": 0.35,
+      "minimum_known_fraction": 0.6,
+      "minimum_score": 0.2,
+      "minimum_distinct_margin": 0.01
+    },
+    "success": {
+      "position_m": 0.1,
+      "yaw_deg": 4.0
+    },
+    "seed": 42,
+    "backend": "numpy-scipy-cpu",
+    "initialization": "Fixed rectangle from the earlier whole-map display; all its positions and all orientations. No map, including control mapping, restricts this common prior."
+  },
+  "confirmation": {
+    "consecutive_scans": 5,
+    "minimum_span_s": 0.2,
+    "distant_position_m": 1.0,
+    "distant_yaw_deg": 15.0,
+    "maximum_odometry_residual_m": 0.12,
+    "maximum_odometry_residual_deg": 4.0
+  }
+}

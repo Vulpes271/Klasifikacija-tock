@@ -1,0 +1,16 @@
+{
+  "wall_s": 104.7047068187967,
+  "status_sha256": {
+    "camera_front": "e9792f3cf0c3d0dcd5d2714d25a4f3d8cfbf590f146a48512499489fdb21e25c",
+    "camera_left": "6e39d91919dd2edc3190c1fb98730d0d56b9417ee8c24a156835abefe8cb2a5f",
+    "camera_right": "dfb2d8bd257a1e2384d4e5067bb53fddfeecd9ee8274785275006cce4904ada5"
+  },
+  "masks_verified": 69587,
+  "observations": 69587,
+  "object_hypotheses": 4012,
+  "reliable_positions": 1158,
+  "reliable_movable": 211,
+  "label_conflicts": 300,
+  "cached_projection_visibilities_verified": 6246,
+  "new_model_calls": 0
+}

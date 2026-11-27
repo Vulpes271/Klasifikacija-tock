@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "baseline_reused_after_hash_and_settings_checks": true,
+  "B_full_replay_scans": 8982,
+  "no_reset_at_room": true,
+  "same_map_scan_motion_hashes": true,
+  "missing_depth_forces_identical_inputs": true
+}

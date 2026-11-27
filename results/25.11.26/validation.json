@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "new_driving_configurations": 10,
+  "reused_driving_configurations": 5,
+  "global_configurations": 15,
+  "global_episodes": 150,
+  "identical_random_starts": true,
+  "global_first_pose_unknown": true,
+  "same_scan_order_and_odometry": true,
+  "objects_sidecar_loaded": true,
+  "positive_object_matches_causal_and_unique": true,
+  "same_7550_478_1426_masks": true,
+  "AMCL_not_ranked_when_GT_initialized": true,
+  "trajectory_color_scale_cm": [
+    0,
+    30
+  ],
+  "thresholds_retuned": false
+}

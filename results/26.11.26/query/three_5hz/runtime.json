@@ -1,0 +1,12 @@
+{
+  "wall_s": 643.2111565989908,
+  "slots": 2994,
+  "processed_groups": 1245,
+  "fresh_groups_this_run": 1245,
+  "target_hz": 5,
+  "actual_group_hz": 2.079398527122034,
+  "median_latency_s": 0.3506599322427064,
+  "p95_latency_s": 0.5441578926052898,
+  "all_cameras_sequential": true,
+  "new_qwen_calls": 0
+}

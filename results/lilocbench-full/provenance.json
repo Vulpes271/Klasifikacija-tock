@@ -1,0 +1,31 @@
+{
+  "sha256": {
+    "configs/lilocbench-full.json": "891f476928dccd53bdb774507db24fd3c938265984bcf400a5f9d863a812b8cf",
+    "configs/lilocbench-pilot.json": "edcb42b201ca1dc0ccd5851f25d8ac40f12c21cc7ae2dc35c8c062fe996724f5",
+    "configs/pipeline.json": "ba8a8b0af8b241b853665cccdab0a90d510fc1ebb5a25d787e0824207be2e9da",
+    "llm_object_classifier/localization_full.py": "c23e1e7f1e9825f35acbae605ad2730267dc971300d10686e79e227b235bacfa",
+    "llm_object_classifier/amcl_replay.py": "9f161be49954ccbde65f674ac8111e91f69eb3098f62a495351d10634b899097",
+    "llm_object_classifier/amcl_seed.c": "b4496efc13341ce1b87081e012132671fa187dd1eab4517e7d2bbd12e3acb28b",
+    "data/lilocbench-full/rgb-plan.json": "732fbe0befa1f54917de76a52207795a15571b3cefa230b0a0c8a8516c93a9ee",
+    "data/lilocbench-full/mask-status.json": "71f2fe549c74d0031b5c893a7acb13919e7ef9f52eb683d9bda9e0bcab0a2f65",
+    "results/lilocbench-full/protocol.json": "ad13e4be1f36cdfef38038aa4092b70f02ed4b539946fcc9910257d02b1471a8",
+    "data/lilocbench-pilot/map/map_office.png": "8a9ff6aa0d954e7743ed7dd1801d9df2a44a4d023cfda8de6ef12daa39cd57bf",
+    "data/lilocbench-pilot/map/map_office.yaml": "6e61ed85520c2e4638684734c738daf63c17de830a535cd8458cee14cd1fb11e",
+    "data/lilocbench-pilot/static_0/gt_poses.txt": "ff98cb1e423793a45bba7a3c95472a3e8daf6d0c54906b53c048cfd8d787acf6",
+    "data/lilocbench-pilot/static_0/laser_scan_front/ranges.txt": "9118b6e7cc0806146d15f773a25f9d8979dc717208753f965426553dd030f7e7",
+    "data/lilocbench-pilot/static_0/dingo_velocity_controller/odom.txt": "58c1a1cec5c6f5c0d3d0a43e9b46c05b64970ff1c101d78ea051e1653db0b012",
+    "data/lilocbench-pilot/static_0/transformations.yaml": "7db89381845e8ba684297873175f190fb4772642be2ad009f95197521f98fcef",
+    "data/lilocbench-pilot/lt_changes_0/gt_poses.txt": "32c1f451eced24dbd4891771c113aaf2dccfb9d67abf54036c3a2b0f42bcb461",
+    "data/lilocbench-pilot/lt_changes_0/laser_scan_front/ranges.txt": "6ef87f39772d1846efc1e6a375828bf8bece3dbffeb6b3877d96b592743afdeb",
+    "data/lilocbench-pilot/lt_changes_0/dingo_velocity_controller/odom.txt": "58345c806b6da4992df08306ca364be54c1c04407fec638a26bb19bb28d53de5",
+    "data/lilocbench-pilot/lt_changes_0/transformations.yaml": "bdcbf7255bc1a04b8987210361462f21f7ccd9b199818257dcff165d05b8209e",
+    "results/lilocbench-full/A/poses.json": "e4c73488f8941b25b56603804c6e3be768b1e73d6c1be36e0ead2ee45f370f2d",
+    "results/lilocbench-full/A/runtime.json": "f4f533648a4367d4896cf091fd32ebdeeee0004010bbc3f0aad5764546971f21",
+    "results/lilocbench-full/B/poses.json": "2c328f87acebfd34d435eb4edcb7eac3caee97ca72cef5ce6084eaf6ac4afae7",
+    "results/lilocbench-full/B/runtime.json": "f9a5a91fd4df80b96ef35b15cacacc6804d1850fc3004bc580b677ccdd8c44f3",
+    "results/lilocbench-full/C/poses.json": "0a620827500e8675db5c903ad3ee2e288970794cf72dd7524d9009b5748ce129",
+    "results/lilocbench-full/C/runtime.json": "f9a5a91fd4df80b96ef35b15cacacc6804d1850fc3004bc580b677ccdd8c44f3"
+  },
+  "seed": 42,
+  "local_inference_run": "data/lilocbench-full/inference/run.json"
+}

@@ -1,0 +1,12 @@
+{
+  "first_corridor_error_scan": 570,
+  "first_corridor_elapsed_s": 37.999881982803345,
+  "first_corridor_error_m": 7.232804828983833,
+  "actual_error_onset_scan": 388,
+  "actual_error_onset_elapsed_s": 25.866917371749878,
+  "actual_error_onset_in_common_mask": false,
+  "actual_error_onset_state": "confirmed_global",
+  "front_first_corridor_error_scan": 2456,
+  "query_scans_filtered": false,
+  "same_beam_front_fixed_violation_in_old_three": 0
+}

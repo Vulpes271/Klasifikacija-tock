@@ -1,0 +1,22 @@
+[
+  {
+    "map": "original",
+    "method": "baseline",
+    "source_csv_sha256": "f9bc4d8168398ab7c350b24704a28cc97d870df75dbff9b4ab6ee2384f3d2407"
+  },
+  {
+    "map": "original",
+    "method": "adaptive_lidar",
+    "source_csv_sha256": "78d805efdb5ebca1d5cdf060c7d537a441f94df55f9ca5364023768a477f2d1d"
+  },
+  {
+    "map": "empty",
+    "method": "baseline",
+    "source_csv_sha256": "13e87d03b72837c01348f0c245cc7b764033417bdb55ed9374d36346768b26b4"
+  },
+  {
+    "map": "empty",
+    "method": "adaptive_lidar",
+    "source_csv_sha256": "faa395d35236039b61210e09e8daebf6bcb17c068696d156a28e5732c0e40b2f"
+  }
+]

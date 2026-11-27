@@ -1,0 +1,6 @@
+{
+  "local_registered_rgbd_available": false,
+  "local_depth_image_folders": [],
+  "new_downloads": 0,
+  "policy": "keep candidates; no inferred LiDAR-depth substitute"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "map": "original",
+    "path": "results/lilocbench-reverse/replays/reverse-original/natural/seed-42/standard/input.json",
+    "initial_pose_supplied": true,
+    "initial_pose": [
+      9.970774649374196,
+      -3.639702371696872,
+      0.02564931033365152
+    ]
+  },
+  {
+    "map": "front",
+    "path": "results/lilocbench-reverse/replays/reverse-front/natural/seed-42/standard/input.json",
+    "initial_pose_supplied": true,
+    "initial_pose": [
+      9.970774649374196,
+      -3.639702371696872,
+      0.02564931033365152
+    ]
+  },
+  {
+    "map": "three",
+    "path": "results/lilocbench-reverse/replays/reverse-three/natural/seed-42/standard/input.json",
+    "initial_pose_supplied": true,
+    "initial_pose": [
+      9.970774649374196,
+      -3.639702371696872,
+      0.02564931033365152
+    ]
+  },
+  {
+    "map": "empty",
+    "path": "results/lilocbench-reverse/replays/reverse-empty/natural/seed-42/standard/input.json",
+    "initial_pose_supplied": true,
+    "initial_pose": [
+      9.970774649374196,
+      -3.639702371696872,
+      0.02564931033365152
+    ]
+  }
+]

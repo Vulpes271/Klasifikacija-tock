@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "same_6748_pose_mask": true,
+  "corridor_poses": 3722,
+  "same_full_8982_scan_order": true,
+  "same_motion_sha256": "3cb3e20e63265064d14162337de283bfb6f6f557e30fdf95a7d6b4d37e8d41b8",
+  "same_localizer": "adaptive_lidar",
+  "no_online_semantic_bonus": true,
+  "initial_pose_unknown": true,
+  "no_room_resets": true,
+  "front_fixed_guards_never_removed": true,
+  "side_propagations_with_real_prior_confirmation": 1244,
+  "propagations_as_independent_votes": 0,
+  "registered_rgbd_unavailable_repeat_fallback_used": true,
+  "control_success_counts_match_published": true,
+  "new_configurations": 2,
+  "thresholds_tuned": false
+}

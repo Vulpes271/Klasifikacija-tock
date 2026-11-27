@@ -1,0 +1,13 @@
+{
+  "scans": 6540,
+  "new_removed": 2642,
+  "front_blocked_unique": 163283,
+  "front_direct_blocked": 3436,
+  "front_spatial_only_blocked": 159847,
+  "confirmed_side_blocked": 39921,
+  "side_unconfirmed_held": 4328,
+  "front_priority_restores_old_side_vetoed_front_hits": 87,
+  "registered_rgbd_used": false,
+  "propagations_as_independent_votes": 0,
+  "wall_s": 13.664451339980587
+}

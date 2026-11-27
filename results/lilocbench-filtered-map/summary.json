@@ -1,0 +1,80 @@
+{
+  "map": {
+    "mapping_scans": 12180,
+    "valid_geometry_beams": 9783803,
+    "rgb_frames": 4060,
+    "mask_valid_scans": 5653,
+    "mask_coverage_percent": 46.41215106732348,
+    "removed_hits": 238993,
+    "finite_hits": 9784946,
+    "removed_hits_percent": 2.442455993114321,
+    "changed_cells": 248,
+    "changed_observed_cells": 24,
+    "occupied_to_unknown": 73,
+    "occupied_to_free": 10,
+    "map_sha256": {
+      "original": "0d61a43c8fa365492e1dd17d3ddb71d79342d27b06c8403329b8d877a272d291",
+      "filtered": "98c68bd75cee01dede2398b69fe53e3a94449cffb5314af9d66c20d1cb4d1fb2"
+    },
+    "log_odds_changed_cells": 1230
+  },
+  "sequences": {
+    "static_0": {
+      "original_joint": {
+        "mean": 89.39839572192514,
+        "std": 0.5575131688684123
+      },
+      "filtered_joint": {
+        "mean": 89.35383244206773,
+        "std": 0.7206862017082125
+      },
+      "paired_difference_pp": {
+        "mean": -0.044563279857395346,
+        "std": 0.6616559145227703
+      }
+    },
+    "dynamics_0": {
+      "original_joint": {
+        "mean": 86.92243536280235,
+        "std": 1.7682778047637913
+      },
+      "filtered_joint": {
+        "mean": 88.21934945788156,
+        "std": 1.5715681556473158
+      },
+      "paired_difference_pp": {
+        "mean": 1.2969140950792295,
+        "std": 1.5718115763268021
+      }
+    },
+    "lt_changes_0": {
+      "original_joint": {
+        "mean": 62.19161310070401,
+        "std": 1.1617200021499552
+      },
+      "filtered_joint": {
+        "mean": 55.48362411998776,
+        "std": 10.830093859291553
+      },
+      "paired_difference_pp": {
+        "mean": -6.707988980716253,
+        "std": 11.22384575825729
+      }
+    },
+    "lt_changes_dynamics_0": {
+      "original_joint": {
+        "mean": 79.85211687537269,
+        "std": 1.3293484700733225
+      },
+      "filtered_joint": {
+        "mean": 78.60345855694695,
+        "std": 2.9444394915185965
+      },
+      "paired_difference_pp": {
+        "mean": -1.2486583184257583,
+        "std": 3.4721385293695555
+      }
+    }
+  },
+  "gallery": "/home/student/jakob/Klasifikacija-to-k/results/lilocbench-filtered-map/gallery/index.html"
+}

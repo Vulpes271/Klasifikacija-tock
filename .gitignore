@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+models/
+data/*
+!data/README.md
+reproduction/
+verification/
+.env
+*.part
+*.so

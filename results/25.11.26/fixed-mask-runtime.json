@@ -1,0 +1,8 @@
+{
+  "wall_s": 16.61407283716835,
+  "frames": 599,
+  "new_florence_calls": 0,
+  "new_qwen_calls": 0,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "torch": "2.7.1+cu128"
+}

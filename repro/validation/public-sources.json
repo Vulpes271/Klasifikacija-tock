@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "sources": [
+    {
+      "url": "https://www.ipb.uni-bonn.de/html/projects/localization_benchmark/data/data_files_zipped/mapping.zip",
+      "status": 200,
+      "size": "18271426492"
+    },
+    {
+      "url": "https://www.ipb.uni-bonn.de/html/projects/localization_benchmark/data/gt_poses_public/mapping/gt_poses.txt",
+      "status": 200,
+      "size": "2626926"
+    },
+    {
+      "url": "https://www.ipb.uni-bonn.de/html/projects/localization_benchmark/data/data_files_zipped/static_0.zip",
+      "status": 200,
+      "size": "13939251187"
+    },
+    {
+      "url": "https://www.ipb.uni-bonn.de/html/projects/localization_benchmark/data/gt_poses_public/static_0/gt_poses.txt",
+      "status": 200,
+      "size": "1940614"
+    },
+    {
+      "url": "https://www.ipb.uni-bonn.de/html/projects/localization_benchmark/data/data_files_zipped/dynamics_0.zip",
+      "status": 200,
+      "size": "3753768874"
+    },
+    {
+      "url": "https://www.ipb.uni-bonn.de/html/projects/localization_benchmark/data/gt_poses_public/dynamics_0/gt_poses.txt",
+      "status": 200,
+      "size": "518851"
+    },
+    {
+      "url": "https://www.ipb.uni-bonn.de/html/projects/localization_benchmark/data/data_files_zipped/lt_changes_0.zip",
+      "status": 200,
+      "size": "10008762359"
+    },
+    {
+      "url": "https://www.ipb.uni-bonn.de/html/projects/localization_benchmark/data/gt_poses_public/lt_changes_0/gt_poses.txt",
+      "status": 200,
+      "size": "1409530"
+    },
+    {
+      "url": "https://www.ipb.uni-bonn.de/html/projects/localization_benchmark/data/data_files_zipped/lt_changes_dynamics_0.zip",
+      "status": 200,
+      "size": "12940694854"
+    },
+    {
+      "url": "https://www.ipb.uni-bonn.de/html/projects/localization_benchmark/data/gt_poses_public/lt_changes_dynamics_0/gt_poses.txt",
+      "status": 200,
+      "size": "1814325"
+    },
+    {
+      "url": "https://registry.ollama.ai/v2/library/qwen3.5/manifests/27b-q4_K_M",
+      "sha256": "64ae5b1d651fb2709d5928ccb8dcfb4bb2cc9c2c8001ac34497e36a6cf905b59",
+      "manifest_matches": true
+    },
+    {
+      "url": "https://registry.ollama.ai/v2/library/gemma3/manifests/27b-it-q4_K_M",
+      "sha256": "6be2e2ba6843b9255820e2de2cbbe75cfdef0294ac7a531572e654d6e0eefe7d",
+      "manifest_matches": true
+    }
+  ]
+}

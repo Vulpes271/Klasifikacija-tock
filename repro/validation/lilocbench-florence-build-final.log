@@ -1,0 +1,18 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  13.31kB
+Step 1/4 : FROM pytorch/pytorch:2.7.1-cuda12.8-cudnn9-runtime@sha256:c16f4c749e2d9e96878875cdf6cc45cddda1d1a36fddd371dd6f2360f1b6e2a2
+ ---> c16f4c749e2d
+Step 2/4 : COPY requirements-vision.lock /opt/requirements-vision.lock
+ ---> Using cache
+ ---> 5bc3c59f4a6c
+Step 3/4 : RUN pip install --no-cache-dir -r /opt/requirements-vision.lock
+ ---> Using cache
+ ---> 731c7f565c07
+Step 4/4 : ENV PYTHONUNBUFFERED=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 MPLCONFIGDIR=/tmp/mpl
+ ---> Using cache
+ ---> adae3923f336
+Successfully built adae3923f336
+Successfully tagged lilocbench-florence:20261126

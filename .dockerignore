@@ -1,0 +1,6 @@
+# Images contain dependencies; source, models and data are mounted at runtime.
+*
+!docker/
+!docker/**
+!requirements*.txt
+!requirements*.lock

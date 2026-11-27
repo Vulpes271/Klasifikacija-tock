@@ -1,0 +1,15 @@
+Verified fixtures and calibration materialized
+{
+  "phase": "gemma",
+  "map": "three",
+  "method": "adaptive_objects_bonus",
+  "camera_mode": "front_1hz",
+  "scans": 120,
+  "wall_s": 3.010724700987339,
+  "query_gt_used": false,
+  "initial_pose_provided": false,
+  "no_resets": true,
+  "map_sha256": "f39dc6a4bd23edc08d839ef12e356fd582b4b89429e4eb4e4ab7b148d761f1a4",
+  "objects_sha256": "d849eaccdf3aad8debf6bb0176ed18cdee526d0d14d7f7eca20a40556a7537a8",
+  "motion_sha256": "3cb3e20e63265064d14162337de283bfb6f6f557e30fdf95a7d6b4d37e8d41b8"
+}

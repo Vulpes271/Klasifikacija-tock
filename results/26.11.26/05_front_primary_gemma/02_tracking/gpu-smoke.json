@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "wall_s": 0.9010359388776124,
+  "device": "NVIDIA GeForce RTX 5090",
+  "torch": "2.7.1+cu128",
+  "seed": 42,
+  "clips": 3
+}

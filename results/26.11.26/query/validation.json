@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "audits": [
+    {
+      "mode": "three_1hz",
+      "groups": 599,
+      "slots": 599,
+      "serial_cameras": true,
+      "availability_verified": true,
+      "no_future_masks": true
+    },
+    {
+      "mode": "three_5hz",
+      "groups": 1245,
+      "slots": 2994,
+      "serial_cameras": true,
+      "availability_verified": true,
+      "no_future_masks": true
+    }
+  ]
+}

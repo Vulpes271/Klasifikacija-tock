@@ -1,0 +1,10 @@
+{
+  "frames": 599,
+  "frames_with_objects": 221,
+  "frames_with_multiple_objects": 64,
+  "observations": 302,
+  "query_gt_used": false,
+  "new_florence_calls": 0,
+  "new_qwen_calls": 0,
+  "availability_includes_florence_sam_projection_and_scan_end": true
+}

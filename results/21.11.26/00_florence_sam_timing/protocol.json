@@ -1,0 +1,308 @@
+{
+  "sequence": "static_0",
+  "roi": [
+    5.0,
+    -10.8,
+    13.8,
+    -5.0
+  ],
+  "samples": [
+    {
+      "sample": 0,
+      "scan_index": 3540,
+      "scan_timestamp": 1733376937.2036135,
+      "frames": [
+        {
+          "camera": "camera_front",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_front/color/images/1733376937.235851049.png",
+          "timestamp": 1733376937.235851,
+          "image_sha256": "a05e88744bee1f75ec8a5b0f3c18f21ffdcd8fc04541700fda3272795a7e4012"
+        },
+        {
+          "camera": "camera_left",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_left/color/images/1733376937.204006672.png",
+          "timestamp": 1733376937.2040067,
+          "image_sha256": "cab584d04b9cfdb575d189b671958585768c07e15a80b068deed8e6b52a990f0"
+        },
+        {
+          "camera": "camera_right",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_right/color/images/1733376937.226637363.png",
+          "timestamp": 1733376937.2266374,
+          "image_sha256": "2386c72686bd9ace57e6f99045afc6aa9f42084f0de9f55f91a76779a1fa9a5a"
+        }
+      ]
+    },
+    {
+      "sample": 1,
+      "scan_index": 3600,
+      "scan_timestamp": 1733376941.2033548,
+      "frames": [
+        {
+          "camera": "camera_front",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_front/color/images/1733376941.189205885.png",
+          "timestamp": 1733376941.189206,
+          "image_sha256": "26a72bdd4e1a9abc728b2207105979682a6c0d3da0ce5827f76836a9ff757b81"
+        },
+        {
+          "camera": "camera_left",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_left/color/images/1733376941.207280159.png",
+          "timestamp": 1733376941.2072802,
+          "image_sha256": "d5648eb1dd266e046b1c6a37a28c29a32ae01e256a84e19f78336b93a75e8640"
+        },
+        {
+          "camera": "camera_right",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_right/color/images/1733376941.163126945.png",
+          "timestamp": 1733376941.163127,
+          "image_sha256": "739d34a07cafe30a517a367edf76b66819ae723bbee996b6b5d1d3b369e5da70"
+        }
+      ]
+    },
+    {
+      "sample": 2,
+      "scan_index": 3645,
+      "scan_timestamp": 1733376944.2036197,
+      "frames": [
+        {
+          "camera": "camera_front",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_front/color/images/1733376944.196658611.png",
+          "timestamp": 1733376944.1966586,
+          "image_sha256": "4dd519957cdeb5995b66cb274e3d547a9bffdf39253bc49c057edeefcfc2b84a"
+        },
+        {
+          "camera": "camera_left",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_left/color/images/1733376944.209701061.png",
+          "timestamp": 1733376944.209701,
+          "image_sha256": "5c41c0fb2c61abd933b9cf4718d431bdb340ee55495554de8a53bfd55dcb137e"
+        },
+        {
+          "camera": "camera_right",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_right/color/images/1733376944.165552139.png",
+          "timestamp": 1733376944.1655521,
+          "image_sha256": "591c4f136813212a022b5ea77a6f565c9f6b531461760dec1fcb13eff439c434"
+        }
+      ]
+    },
+    {
+      "sample": 3,
+      "scan_index": 3705,
+      "scan_timestamp": 1733376948.2036679,
+      "frames": [
+        {
+          "camera": "camera_front",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_front/color/images/1733376948.189842701.png",
+          "timestamp": 1733376948.1898427,
+          "image_sha256": "364b48be03b46d8507f04dfa133bde1304304ea2e2b195934ba871875d002b0d"
+        },
+        {
+          "camera": "camera_left",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_left/color/images/1733376948.212934256.png",
+          "timestamp": 1733376948.2129343,
+          "image_sha256": "58435ad342c652be89e06db9a02715124854b5c4e3c93901b117959dff92f3a5"
+        },
+        {
+          "camera": "camera_right",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_right/color/images/1733376948.168768883.png",
+          "timestamp": 1733376948.168769,
+          "image_sha256": "15966c6bf8909100d27787754a71936a96643afee8c957b19b498f2cd3f762e2"
+        }
+      ]
+    },
+    {
+      "sample": 4,
+      "scan_index": 3765,
+      "scan_timestamp": 1733376952.2031913,
+      "frames": [
+        {
+          "camera": "camera_front",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_front/color/images/1733376952.194066048.png",
+          "timestamp": 1733376952.194066,
+          "image_sha256": "c656d940140d43d3ffe24b92520596037fc7deabeec3b850d950bcc7002736cd"
+        },
+        {
+          "camera": "camera_left",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_left/color/images/1733376952.216144800.png",
+          "timestamp": 1733376952.2161448,
+          "image_sha256": "206c94c7a69b4019fe2af2ff2bee0c47c33c90990bf837f4883ab947c826acdb"
+        },
+        {
+          "camera": "camera_right",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_right/color/images/1733376952.171982288.png",
+          "timestamp": 1733376952.1719823,
+          "image_sha256": "49279840f3a8eca82834ecd74b3ac25d72da53166fa414ea05fd7aa5a47cd033"
+        }
+      ]
+    },
+    {
+      "sample": 5,
+      "scan_index": 3810,
+      "scan_timestamp": 1733376955.2035096,
+      "frames": [
+        {
+          "camera": "camera_front",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_front/color/images/1733376955.194821358.png",
+          "timestamp": 1733376955.1948214,
+          "image_sha256": "d7a097654cd2f31da70753fc4b054a072a05e5d4af1fc7f2343a907f4d548885"
+        },
+        {
+          "camera": "camera_left",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_left/color/images/1733376955.218604088.png",
+          "timestamp": 1733376955.218604,
+          "image_sha256": "6806dec6e3ac15adc0c6c3aa2a1eb08ed457ff38f1e97f1832436645000e8fbb"
+        },
+        {
+          "camera": "camera_right",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_right/color/images/1733376955.174445391.png",
+          "timestamp": 1733376955.1744454,
+          "image_sha256": "0023839508aee3e8f2408364ec7c69b8b35b40de615100f38d148a1239f8006a"
+        }
+      ]
+    },
+    {
+      "sample": 6,
+      "scan_index": 3870,
+      "scan_timestamp": 1733376959.2030523,
+      "frames": [
+        {
+          "camera": "camera_front",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_front/color/images/1733376959.219763041.png",
+          "timestamp": 1733376959.219763,
+          "image_sha256": "7690b25bf23b597bbe09cd7fbef5574c335782cbb0e5e0026d4843c8a9cd57fe"
+        },
+        {
+          "camera": "camera_left",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_left/color/images/1733376959.226450920.png",
+          "timestamp": 1733376959.226451,
+          "image_sha256": "520dc033f9416f9f8e89439f49398acdf6ab9a8f67e5ab55a6d12717667a3d0f"
+        },
+        {
+          "camera": "camera_right",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_right/color/images/1733376959.244392395.png",
+          "timestamp": 1733376959.2443924,
+          "image_sha256": "a4a7c36bd987effdd5b2690f71401cefb56982d9e1076956714cd1be8623e6f3"
+        }
+      ]
+    },
+    {
+      "sample": 7,
+      "scan_index": 3945,
+      "scan_timestamp": 1733376964.2037072,
+      "frames": [
+        {
+          "camera": "camera_front",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_front/color/images/1733376964.218586206.png",
+          "timestamp": 1733376964.2185862,
+          "image_sha256": "6e937bc0a2636262c41f3391fdce388550e2c018304a7779fb5708fec9b12ff9"
+        },
+        {
+          "camera": "camera_left",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_left/color/images/1733376964.232624769.png",
+          "timestamp": 1733376964.2326248,
+          "image_sha256": "c8425987455aa40dc53b6433d1bc7bfd966706afe64cd5e910a2890d9b61f5c0"
+        },
+        {
+          "camera": "camera_right",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_right/color/images/1733376964.248390198.png",
+          "timestamp": 1733376964.2483902,
+          "image_sha256": "55e15c014d9a699c4339d4bd79315f7571eacb6ab31b9b458220ed6b3dcda491"
+        }
+      ]
+    },
+    {
+      "sample": 8,
+      "scan_index": 3990,
+      "scan_timestamp": 1733376967.2033417,
+      "frames": [
+        {
+          "camera": "camera_front",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_front/color/images/1733376967.229897261.png",
+          "timestamp": 1733376967.2298973,
+          "image_sha256": "eec1f8408580532c35684ef0fbbf2f0229ce51ea52e2fb016f4f0f96dacdbb35"
+        },
+        {
+          "camera": "camera_left",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_left/color/images/1733376967.231422663.png",
+          "timestamp": 1733376967.2314227,
+          "image_sha256": "7b652a8be8aaa76b6cd987b11318697cd7fca320491610ca80703353ffd2257e"
+        },
+        {
+          "camera": "camera_right",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_right/color/images/1733376967.250798225.png",
+          "timestamp": 1733376967.2507982,
+          "image_sha256": "2ede209a12abe66f05804a9868712046fa4214c38b37922201421556d12139e6"
+        }
+      ]
+    },
+    {
+      "sample": 9,
+      "scan_index": 4050,
+      "scan_timestamp": 1733376971.2033668,
+      "frames": [
+        {
+          "camera": "camera_front",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_front/color/images/1733376971.220632792.png",
+          "timestamp": 1733376971.2206328,
+          "image_sha256": "a77d91281e0f9aca8e1884c61214b664e7403d7c78955deb9070b2991cce35ba"
+        },
+        {
+          "camera": "camera_left",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_left/color/images/1733376971.229842663.png",
+          "timestamp": 1733376971.2298427,
+          "image_sha256": "68f772176d9890da87b8c0994b8d8e8d67caa8c4ce6b576c67487be1678a3c32"
+        },
+        {
+          "camera": "camera_right",
+          "path": "results/21.11.26/00_florence_sam_timing/inputs/static_0/camera_right/color/images/1733376971.187292814.png",
+          "timestamp": 1733376971.1872928,
+          "image_sha256": "b8bd25c801def5748e74ddb9959c10a532e0c8beda542ec1f33abf96efcf9b70"
+        }
+      ]
+    }
+  ],
+  "maximum_camera_skew_s": 0.05,
+  "classes": [
+    "chair",
+    "table",
+    "box"
+  ],
+  "grounding_task": "<CAPTION_TO_PHRASE_GROUNDING>",
+  "grounding_calls_per_image": 3,
+  "prompt": "one independent phrase per class: a {class}",
+  "class_policy": "known movable classes, no Qwen",
+  "florence": {
+    "model": "microsoft/Florence-2-large",
+    "model_dir": "models/florence-2-large",
+    "revision": "21a599d414c4d928c9032694c424fb94458e3594",
+    "docker_image": "thud-florence:local",
+    "max_new_tokens": 2048,
+    "num_beams": 3,
+    "do_sample": false,
+    "precision": "FP16",
+    "attention": "eager"
+  },
+  "segmentation": {
+    "checkpoint": "models/sam2.1-hiera-small/sam2.1_hiera_small.pt",
+    "model_config": "configs/sam2.1/sam2.1_hiera_s.yaml",
+    "min_iou": 0.95,
+    "max_edge_fraction": 0.02,
+    "preview_model": "qwen35-27b-q4"
+  },
+  "sam_precision": "float32 (same as existing box segmentation)",
+  "seed": 42,
+  "mode_order": [
+    "front",
+    "three"
+  ],
+  "three_camera_execution": "sequential front,left,right on one GPU; no batching or concurrency",
+  "warmup": {
+    "path": "results/21.11.26/00_florence_sam_timing/inputs/warmup.png",
+    "image_sha256": "53066bea6371211a9a91039b3f11b654048b7974baafa786d89161e992d4446a",
+    "cycles": 1
+  },
+  "timing": "decoded RGB in RAM -> ground all phrases, parse/validate/filter boxes -> fresh SAM set_image and one predict per region -> full-resolution boolean masks on CPU; CUDA synchronized; excludes decode, load, warmup and file writes",
+  "source_sha256": {
+    "llm_object_classifier/grounding_common.py": "0f8a5fd9482534555172a38c87b118075c74a66dceb1048f47f5887999bbab21",
+    "llm_object_classifier/box_segmentation.py": "bd76e991ba7ff9356414c746b1ea9ba18420a11666a6fba5fe3528b056d9ef66",
+    "llm_object_classifier/gpu_runtime.py": "806539c7e8eb0a8b25663b942b6c027aefd639846e986bf8a7e7b27254c11bfa"
+  },
+  "measurement_sha256": "0b1a13ea0ef3cb2fcec0d54b23dddbf6e4ea8d4849507283bb41831758b7f351"
+}

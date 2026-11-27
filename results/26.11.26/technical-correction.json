@@ -1,0 +1,121 @@
+{
+  "reason": "An unintended accepted/pending gate changed the existing LiDAR strong-support counter. Bonus must only add optional semantic weight and remove semantic veto; restore identical LiDAR-only support counting. Rejected corrections still have weight zero.",
+  "thresholds_changed": false,
+  "vision_repeated": false,
+  "excluded_runs": [
+    {
+      "case": "three-adaptive_objects_bonus-three_1hz",
+      "metadata": {
+        "phase": "qwen",
+        "map": "three",
+        "method": "adaptive_objects_bonus",
+        "camera_mode": "three_1hz",
+        "scans": 8982,
+        "wall_s": 366.3232880779542,
+        "query_gt_used": false,
+        "initial_pose_provided": false,
+        "no_resets": true,
+        "map_sha256": "13993728a9dfae9082203431a4173234d49e72fd3a0934b5dff11ac63061db8b",
+        "objects_sha256": "01e24b3479a1223d84f92bf042072103265ba910979948b647f7a048c80bd653",
+        "motion_sha256": "3cb3e20e63265064d14162337de283bfb6f6f557e30fdf95a7d6b4d37e8d41b8"
+      }
+    },
+    {
+      "case": "three-adaptive_objects_bonus-front_1hz",
+      "metadata": {
+        "phase": "qwen",
+        "map": "three",
+        "method": "adaptive_objects_bonus",
+        "camera_mode": "front_1hz",
+        "scans": 8982,
+        "wall_s": 399.4235378780868,
+        "query_gt_used": false,
+        "initial_pose_provided": false,
+        "no_resets": true,
+        "map_sha256": "13993728a9dfae9082203431a4173234d49e72fd3a0934b5dff11ac63061db8b",
+        "objects_sha256": "01e24b3479a1223d84f92bf042072103265ba910979948b647f7a048c80bd653",
+        "motion_sha256": "3cb3e20e63265064d14162337de283bfb6f6f557e30fdf95a7d6b4d37e8d41b8"
+      }
+    },
+    {
+      "case": "front-adaptive_objects_bonus-front_1hz",
+      "metadata": {
+        "phase": "qwen",
+        "map": "front",
+        "method": "adaptive_objects_bonus",
+        "camera_mode": "front_1hz",
+        "scans": 8982,
+        "wall_s": 365.63725248887204,
+        "query_gt_used": false,
+        "initial_pose_provided": false,
+        "no_resets": true,
+        "map_sha256": "a5cbdab871d4a48d12608c8b5879ede04a0f7a7e34f9425ed2db228e257f8ee5",
+        "objects_sha256": "01e24b3479a1223d84f92bf042072103265ba910979948b647f7a048c80bd653",
+        "motion_sha256": "3cb3e20e63265064d14162337de283bfb6f6f557e30fdf95a7d6b4d37e8d41b8"
+      }
+    },
+    {
+      "case": "empty-adaptive_objects_bonus-front_1hz",
+      "metadata": {
+        "phase": "qwen",
+        "map": "empty",
+        "method": "adaptive_objects_bonus",
+        "camera_mode": "front_1hz",
+        "scans": 8982,
+        "wall_s": 118.1927094119601,
+        "query_gt_used": false,
+        "initial_pose_provided": false,
+        "no_resets": true,
+        "map_sha256": "0d61a43c8fa365492e1dd17d3ddb71d79342d27b06c8403329b8d877a272d291",
+        "objects_sha256": "01e24b3479a1223d84f92bf042072103265ba910979948b647f7a048c80bd653",
+        "motion_sha256": "3cb3e20e63265064d14162337de283bfb6f6f557e30fdf95a7d6b4d37e8d41b8"
+      }
+    },
+    {
+      "case": "original-adaptive_objects_bonus-front_1hz",
+      "metadata": {
+        "phase": "qwen",
+        "map": "original",
+        "method": "adaptive_objects_bonus",
+        "camera_mode": "front_1hz",
+        "scans": 8982,
+        "wall_s": 394.5626350110397,
+        "query_gt_used": false,
+        "initial_pose_provided": false,
+        "no_resets": true,
+        "map_sha256": "2b199c2982fce8582686681867547e6916a9b8246b7fe3ce5d91f970fcb1e2c3",
+        "objects_sha256": "01e24b3479a1223d84f92bf042072103265ba910979948b647f7a048c80bd653",
+        "motion_sha256": "3cb3e20e63265064d14162337de283bfb6f6f557e30fdf95a7d6b4d37e8d41b8"
+      }
+    },
+    {
+      "case": "tracked-adaptive_objects_bonus-front_1hz",
+      "metadata": {
+        "phase": "qwen",
+        "map": "tracked",
+        "method": "adaptive_objects_bonus",
+        "camera_mode": "front_1hz",
+        "scans": 8982,
+        "wall_s": 354.4209015471861,
+        "query_gt_used": false,
+        "initial_pose_provided": false,
+        "no_resets": true,
+        "map_sha256": "e2f5a99cbda75f84d9c31bab4681b5787623749d5f58b8fd487e6b44b0aceb49",
+        "objects_sha256": "01e24b3479a1223d84f92bf042072103265ba910979948b647f7a048c80bd653",
+        "motion_sha256": "3cb3e20e63265064d14162337de283bfb6f6f557e30fdf95a7d6b4d37e8d41b8"
+      }
+    }
+  ],
+  "invalid_controller_sha256": "ac57891d025bdbec18043c41c489b4be1dbdea82789e1c64710cbea45fa52c88",
+  "corrected_controller_sha256": "5b2509fef75db807ec0301f3fd517222134cc0a87c29d52cc3de17866aaa158e",
+  "valid_configuration_runs_once_after_correction": true,
+  "late_intermediate_overwrite": {
+    "case": "three-adaptive_objects_bonus-three_5hz",
+    "late_old_worker_wall_s": 385.5575997221749,
+    "valid_worker_wall_s": 255.21903830999509,
+    "late_output_quarantined": "results/26.11.26/local_cache/late-old-controller-three_5hz",
+    "published_baseline_commit": "693c8b0b8f3ba7ec9d145128c51d29a913e3164d",
+    "published_data_unchanged": true,
+    "repair": "Use immutable published Qwen summary and full per-pose CSV; do not repeat any replay or model inference. Rendering and comparison read the frozen publication, never mutable Qwen intermediates."
+  }
+}

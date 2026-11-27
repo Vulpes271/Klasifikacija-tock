@@ -1,0 +1,135 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  3.191GB
+Step 1/4 : FROM pytorch/pytorch:2.7.1-cuda12.8-cudnn9-runtime@sha256:c16f4c749e2d9e96878875cdf6cc45cddda1d1a36fddd371dd6f2360f1b6e2a2
+ ---> c16f4c749e2d
+Step 2/4 : COPY requirements-vision.lock /opt/requirements-vision.lock
+ ---> 5bc3c59f4a6c
+Step 3/4 : RUN pip install --no-cache-dir -r /opt/requirements-vision.lock
+ ---> Running in 1905b41c4818
+Collecting accelerate==0.34.2 (from -r /opt/requirements-vision.lock (line 1))
+  Downloading accelerate-0.34.2-py3-none-any.whl.metadata (19 kB)
+Collecting contourpy==1.3.3 (from -r /opt/requirements-vision.lock (line 2))
+  Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+Collecting cycler==0.12.1 (from -r /opt/requirements-vision.lock (line 3))
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting einops==0.8.1 (from -r /opt/requirements-vision.lock (line 4))
+  Downloading einops-0.8.1-py3-none-any.whl.metadata (13 kB)
+Collecting fonttools==4.69.1 (from -r /opt/requirements-vision.lock (line 5))
+  Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+Collecting huggingface-hub==0.26.2 (from -r /opt/requirements-vision.lock (line 6))
+  Downloading huggingface_hub-0.26.2-py3-none-any.whl.metadata (13 kB)
+Collecting kiwisolver==1.5.1 (from -r /opt/requirements-vision.lock (line 7))
+  Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+Collecting matplotlib==3.9.2 (from -r /opt/requirements-vision.lock (line 8))
+  Downloading matplotlib-3.9.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (11 kB)
+Collecting numpy==1.26.4 (from -r /opt/requirements-vision.lock (line 9))
+  Downloading numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+Collecting pillow==11.1.0 (from -r /opt/requirements-vision.lock (line 10))
+  Downloading pillow-11.1.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting pyparsing==3.3.3 (from -r /opt/requirements-vision.lock (line 11))
+  Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Collecting python-dateutil==4.0.0 (from -r /opt/requirements-vision.lock (line 12))
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting regex==2026.11.25 (from -r /opt/requirements-vision.lock (line 13))
+  Downloading regex-2026.11.25-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (40 kB)
+Collecting safetensors==0.8.0 (from -r /opt/requirements-vision.lock (line 14))
+  Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+Collecting scipy==1.14.1 (from -r /opt/requirements-vision.lock (line 15))
+  Downloading scipy-1.14.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (60 kB)
+Collecting timm==0.9.12 (from -r /opt/requirements-vision.lock (line 16))
+  Downloading timm-0.9.12-py3-none-any.whl.metadata (60 kB)
+Collecting tokenizers==0.20.3 (from -r /opt/requirements-vision.lock (line 17))
+  Downloading tokenizers-0.20.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.7 kB)
+Collecting transformers==4.46.0 (from -r /opt/requirements-vision.lock (line 18))
+  Downloading transformers-4.46.0-py3-none-any.whl.metadata (44 kB)
+Collecting tzdata==2026.6 (from -r /opt/requirements-vision.lock (line 19))
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Requirement already satisfied: packaging>=20.0 in /opt/conda/lib/python3.11/site-packages (from accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (25.0)
+Requirement already satisfied: psutil in /opt/conda/lib/python3.11/site-packages (from accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (7.0.0)
+Requirement already satisfied: pyyaml in /opt/conda/lib/python3.11/site-packages (from accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (6.0.2)
+Requirement already satisfied: torch>=1.10.0 in /opt/conda/lib/python3.11/site-packages (from accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (2.7.1+cu128)
+Requirement already satisfied: filelock in /opt/conda/lib/python3.11/site-packages (from huggingface-hub==0.26.2->-r /opt/requirements-vision.lock (line 6)) (3.18.0)
+Requirement already satisfied: fsspec>=2023.5.0 in /opt/conda/lib/python3.11/site-packages (from huggingface-hub==0.26.2->-r /opt/requirements-vision.lock (line 6)) (2025.5.1)
+Requirement already satisfied: requests in /opt/conda/lib/python3.11/site-packages (from huggingface-hub==0.26.2->-r /opt/requirements-vision.lock (line 6)) (2.32.3)
+Requirement already satisfied: tqdm>=4.42.1 in /opt/conda/lib/python3.11/site-packages (from huggingface-hub==0.26.2->-r /opt/requirements-vision.lock (line 6)) (4.67.1)
+Requirement already satisfied: typing-extensions>=3.7.4.3 in /opt/conda/lib/python3.11/site-packages (from huggingface-hub==0.26.2->-r /opt/requirements-vision.lock (line 6)) (4.14.0)
+Requirement already satisfied: torchvision in /opt/conda/lib/python3.11/site-packages (from timm==0.9.12->-r /opt/requirements-vision.lock (line 16)) (0.22.1+cu128)
+Requirement already satisfied: sympy>=1.13.3 in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (1.14.0)
+Requirement already satisfied: networkx in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (3.5)
+Requirement already satisfied: jinja2 in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (3.1.6)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.8.61 in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (12.8.61)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.8.57 in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (12.8.57)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.8.57 in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (12.8.57)
+Requirement already satisfied: nvidia-cudnn-cu12==9.7.1.26 in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (9.7.1.26)
+Requirement already satisfied: nvidia-cublas-cu12==12.8.3.14 in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (12.8.3.14)
+Requirement already satisfied: nvidia-cufft-cu12==11.3.3.41 in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (11.3.3.41)
+Requirement already satisfied: nvidia-curand-cu12==10.3.9.55 in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (10.3.9.55)
+Requirement already satisfied: nvidia-cusolver-cu12==11.7.2.55 in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (11.7.2.55)
+Requirement already satisfied: nvidia-cusparse-cu12==12.5.7.53 in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (12.5.7.53)
+Requirement already satisfied: nvidia-cusparselt-cu12==0.6.3 in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (0.6.3)
+Requirement already satisfied: nvidia-nccl-cu12==2.26.2 in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (2.26.2)
+Requirement already satisfied: nvidia-nvtx-cu12==12.8.55 in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (12.8.55)
+Requirement already satisfied: nvidia-nvjitlink-cu12==12.8.61 in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (12.8.61)
+Requirement already satisfied: nvidia-cufile-cu12==1.13.0.11 in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (1.13.0.11)
+Requirement already satisfied: triton==3.3.1 in /opt/conda/lib/python3.11/site-packages (from torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (3.3.1)
+Requirement already satisfied: setuptools>=40.8.0 in /opt/conda/lib/python3.11/site-packages (from triton==3.3.1->torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (75.8.2)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /opt/conda/lib/python3.11/site-packages (from sympy>=1.13.3->torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in /opt/conda/lib/python3.11/site-packages (from jinja2->torch>=1.10.0->accelerate==0.34.2->-r /opt/requirements-vision.lock (line 1)) (3.0.2)
+Requirement already satisfied: charset_normalizer<4,>=2 in /opt/conda/lib/python3.11/site-packages (from requests->huggingface-hub==0.26.2->-r /opt/requirements-vision.lock (line 6)) (3.4.2)
+Requirement already satisfied: idna<4,>=2.5 in /opt/conda/lib/python3.11/site-packages (from requests->huggingface-hub==0.26.2->-r /opt/requirements-vision.lock (line 6)) (3.10)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /opt/conda/lib/python3.11/site-packages (from requests->huggingface-hub==0.26.2->-r /opt/requirements-vision.lock (line 6)) (2.4.0)
+Requirement already satisfied: certifi>=2017.4.17 in /opt/conda/lib/python3.11/site-packages (from requests->huggingface-hub==0.26.2->-r /opt/requirements-vision.lock (line 6)) (2025.4.26)
+[91mWARNING: The candidate selected for download or install is a yanked version: 'transformers' candidate (version 4.46.0 at https://files.pythonhosted.org/packages/db/88/1ef8a624a33d7fe460a686b9e0194a7916320fc0d67d4e38e570beeac039/transformers-4.46.0-py3-none-any.whl (from https://pypi.org/simple/transformers/) (requires-python:>=3.8.0))
+Reason for being yanked: This version unfortunately does not work with 3.8 but we did not drop the support yet
+[0mDownloading accelerate-0.34.2-py3-none-any.whl (324 kB)
+Downloading numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.3/18.3 MB 51.5 MB/s eta 0:00:00
+Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (355 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading einops-0.8.1-py3-none-any.whl (64 kB)
+Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 47.3 MB/s eta 0:00:00
+Downloading huggingface_hub-0.26.2-py3-none-any.whl (447 kB)
+Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 44.2 MB/s eta 0:00:00
+Downloading matplotlib-3.9.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (8.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.3/8.3 MB 49.0 MB/s eta 0:00:00
+Downloading pillow-11.1.0-cp311-cp311-manylinux_2_28_x86_64.whl (4.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 50.4 MB/s eta 0:00:00
+Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading regex-2026.11.25-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (812 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 813.0/813.0 kB 27.6 MB/s eta 0:00:00
+Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (516 kB)
+Downloading scipy-1.14.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (41.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 41.2/41.2 MB 28.5 MB/s eta 0:00:00
+Downloading timm-0.9.12-py3-none-any.whl (2.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 33.1 MB/s eta 0:00:00
+Downloading tokenizers-0.20.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 33.2 MB/s eta 0:00:00
+Downloading transformers-4.46.0-py3-none-any.whl (10.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.0/10.0 MB 34.1 MB/s eta 0:00:00
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: tzdata, safetensors, regex, pyparsing, pillow, numpy, kiwisolver, fonttools, einops, cycler, scipy, python-dateutil, huggingface-hub, contourpy, tokenizers, matplotlib, transformers, accelerate, timm
+  Attempting uninstall: pillow
+    Found existing installation: pillow 11.0.0
+    Uninstalling pillow-11.0.0:
+      Successfully uninstalled pillow-11.0.0
+  Attempting uninstall: numpy
+    Found existing installation: numpy 2.2.6
+    Uninstalling numpy-2.2.6:
+      Successfully uninstalled numpy-2.2.6
+
+Successfully installed accelerate-0.34.2 contourpy-1.3.3 cycler-0.12.1 einops-0.8.1 fonttools-4.69.1 huggingface-hub-0.26.2 kiwisolver-1.5.1 matplotlib-3.9.2 numpy-1.26.4 pillow-11.1.0 pyparsing-3.3.3 python-dateutil-4.0.0 regex-2026.11.25 safetensors-0.8.0 scipy-1.14.1 timm-0.9.12 tokenizers-0.20.3 transformers-4.46.0 tzdata-2026.6
+[91mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+[0m ---> Removed intermediate container 1905b41c4818
+ ---> 731c7f565c07
+Step 4/4 : ENV PYTHONUNBUFFERED=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 MPLCONFIGDIR=/tmp/mpl
+ ---> Running in f06a3d089c8b
+ ---> Removed intermediate container f06a3d089c8b
+ ---> adae3923f336
+Successfully built adae3923f336
+Successfully tagged lilocbench-florence:20261126

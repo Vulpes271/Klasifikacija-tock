@@ -1,0 +1,19 @@
+{
+  "model": "gemma3:27b-it-q4_K_M",
+  "digest": "6be2e2ba6843b9255820e2de2cbbe75cfdef0294ac7a531572e654d6e0eefe7d",
+  "frames": 6565,
+  "valid_frames": 6247,
+  "invalid_frames": 318,
+  "labels": {
+    "fixed": 38110,
+    "movable": 20034,
+    "uncertain": 14725
+  },
+  "wall_s": 21703.686108362162,
+  "exact_shared_inputs": true,
+  "parallel_independent_requests": 4,
+  "new_pending_at_start": 6501,
+  "new_qwen_calls": 0,
+  "new_florence_calls": 0,
+  "phase1_commit": "693c8b0b8f3ba7ec9d145128c51d29a913e3164d"
+}

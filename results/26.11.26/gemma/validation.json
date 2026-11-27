@@ -1,0 +1,124 @@
+{
+  "passed": true,
+  "configurations": 22,
+  "same_evaluation_mask_sha256": "e3634627fefbe98c0c2dbd45674198fe7079827fffb6587f08482173a3af5dad",
+  "N": 6748,
+  "all_continuous_8982_scans": true,
+  "new_configuration_audits": [
+    {
+      "case": "empty-adaptive_objects-front_1hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    },
+    {
+      "case": "empty-adaptive_objects_bonus-front_1hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    },
+    {
+      "case": "front-adaptive_lidar-front_1hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    },
+    {
+      "case": "front-adaptive_objects-front_1hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    },
+    {
+      "case": "front-adaptive_objects_bonus-front_1hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    },
+    {
+      "case": "front-baseline-front_1hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    },
+    {
+      "case": "original-adaptive_objects-front_1hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    },
+    {
+      "case": "original-adaptive_objects_bonus-front_1hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    },
+    {
+      "case": "three-adaptive_lidar-front_1hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    },
+    {
+      "case": "three-adaptive_objects-front_1hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    },
+    {
+      "case": "three-adaptive_objects_bonus-front_1hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    },
+    {
+      "case": "three-adaptive_objects_bonus-three_1hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    },
+    {
+      "case": "three-adaptive_objects_bonus-three_5hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    },
+    {
+      "case": "three-baseline-front_1hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    },
+    {
+      "case": "tracked-adaptive_lidar-front_1hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    },
+    {
+      "case": "tracked-adaptive_objects-front_1hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    },
+    {
+      "case": "tracked-adaptive_objects_bonus-front_1hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    },
+    {
+      "case": "tracked-baseline-front_1hz",
+      "scans": 8982,
+      "same_odometry": true,
+      "no_resets": true
+    }
+  ],
+  "query_gt_only_for_evaluation": true,
+  "threshold_position_m": 0.1,
+  "threshold_yaw_deg": 4.0,
+  "color_scale_cm": [
+    0,
+    30
+  ]
+}

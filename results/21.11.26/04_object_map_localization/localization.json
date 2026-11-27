@@ -1,0 +1,24 @@
+[
+  {
+    "variant": "A",
+    "n": 141,
+    "N": 478,
+    "missing": 0,
+    "rmse_position_cm": 550.4239171278307,
+    "p95_position_cm": 766.9850319665574,
+    "rmse_yaw_deg": 72.20458826452386,
+    "p95_yaw_deg": 96.51612967685045,
+    "processing_sum_s": 169.59559249388985
+  },
+  {
+    "variant": "B",
+    "n": 141,
+    "N": 478,
+    "missing": 0,
+    "rmse_position_cm": 550.4239171278307,
+    "p95_position_cm": 766.9850319665574,
+    "rmse_yaw_deg": 72.20458826452386,
+    "p95_yaw_deg": 96.51612967685045,
+    "processing_sum_s": 160.88589557819068
+  }
+]

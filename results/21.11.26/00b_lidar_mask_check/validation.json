@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "samples": 10,
+  "camera_scan_pairs": 30,
+  "unique_original_beam_ids": 8110,
+  "fused_counts_reconstructed_from_beam_bits": true,
+  "invalid_beams_never_removed": true,
+  "missing_and_uncertain_depth_keeps_hits": true,
+  "no_depth_claims_without_rgbd": true,
+  "models_run": 0,
+  "localization_runs": 0
+}

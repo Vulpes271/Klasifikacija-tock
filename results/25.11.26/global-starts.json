@@ -1,0 +1,52 @@
+[
+  {
+    "episode": 0,
+    "start_scan": 732,
+    "start_timestamp": 1733376750.004244
+  },
+  {
+    "episode": 1,
+    "start_scan": 760,
+    "start_timestamp": 1733376751.871286
+  },
+  {
+    "episode": 2,
+    "start_scan": 803,
+    "start_timestamp": 1733376754.7383764
+  },
+  {
+    "episode": 3,
+    "start_scan": 1718,
+    "start_timestamp": 1733376815.7373285
+  },
+  {
+    "episode": 4,
+    "start_scan": 3691,
+    "start_timestamp": 1733376947.2700903
+  },
+  {
+    "episode": 5,
+    "start_scan": 3741,
+    "start_timestamp": 1733376950.6027963
+  },
+  {
+    "episode": 6,
+    "start_scan": 5579,
+    "start_timestamp": 1733377073.136495
+  },
+  {
+    "episode": 7,
+    "start_scan": 5947,
+    "start_timestamp": 1733377097.669327
+  },
+  {
+    "episode": 8,
+    "start_scan": 6596,
+    "start_timestamp": 1733377140.9359944
+  },
+  {
+    "episode": 9,
+    "start_scan": 7321,
+    "start_timestamp": 1733377189.269119
+  }
+]

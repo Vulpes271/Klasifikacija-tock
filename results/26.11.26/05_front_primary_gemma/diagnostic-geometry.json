@@ -1,0 +1,12 @@
+{
+  "radius_m": 3.0,
+  "center": [
+    7.288973270499259,
+    -2.573984349808588
+  ],
+  "side_added_removals_near_return": 7575,
+  "reference_matched_hits_lost": 6746,
+  "confirmed_free_excess_removed": 825,
+  "unobserved_hits_removed": 0,
+  "front_removals_vetoed_by_sides_near_return": 636
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "mode": "front",
+    "samples": 10,
+    "images": 10,
+    "objects": 32,
+    "nonempty_masks": 32,
+    "grounding_s_median": 0.18320734752342105,
+    "grounding_s_p95": 0.20718803431955163,
+    "segmentation_s_median": 0.0389501855825074,
+    "segmentation_s_p95": 0.08329376718611456,
+    "total_s_median": 0.24506849359022453,
+    "total_s_p95": 0.2616340960667003
+  },
+  {
+    "mode": "three",
+    "samples": 10,
+    "images": 30,
+    "objects": 94,
+    "nonempty_masks": 94,
+    "grounding_s_median": 0.5542839280096814,
+    "grounding_s_p95": 0.5753584104182664,
+    "segmentation_s_median": 0.1468729375046678,
+    "segmentation_s_p95": 0.19040585326729342,
+    "total_s_median": 0.700342912459746,
+    "total_s_p95": 0.7500833925092593
+  }
+]

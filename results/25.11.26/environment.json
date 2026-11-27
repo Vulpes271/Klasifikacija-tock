@@ -1,0 +1,11 @@
+{
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+  "workers": 4,
+  "blas_threads_per_worker": 1,
+  "global_initial_pose_provided": false,
+  "query_gt_used_by_algorithms": false,
+  "technical_correction": "technical-correction.json"
+}

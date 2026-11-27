@@ -1,0 +1,12 @@
+[
+  {
+    "sequence": "static_0",
+    "arrays_identical": true,
+    "archive_bytes_identical": true
+  },
+  {
+    "sequence": "lt_changes_0",
+    "arrays_identical": true,
+    "archive_bytes_identical": true
+  }
+]

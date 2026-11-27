@@ -1,0 +1,8 @@
+{
+  "initial_cpu_renderer_exit_code": 139,
+  "diagnostic_retry_exit_code": 0,
+  "cause": "not established",
+  "final_renderer": "Python 3.11 / Matplotlib 3.9.2 in pinned Florence image",
+  "final_renderer_exit_code": 0,
+  "numerical_localization_environment_unchanged": true
+}

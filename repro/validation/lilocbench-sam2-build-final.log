@@ -1,0 +1,24 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  13.31kB
+Step 1/6 : FROM lilocbench-florence:20261126
+ ---> adae3923f336
+Step 2/6 : ARG SAM2_REVISION=2b90b9f5ceec907a1c18123530e92e794ad901a4
+ ---> Using cache
+ ---> 03d1c0c9ebab
+Step 3/6 : ENV SAM2_BUILD_CUDA=0
+ ---> Using cache
+ ---> 3a491e2ca098
+Step 4/6 : COPY requirements-sam-extra.lock /opt/requirements-sam-extra.lock
+ ---> Using cache
+ ---> dda213c61137
+Step 5/6 : RUN pip install --no-cache-dir -r /opt/requirements-sam-extra.lock
+ ---> Using cache
+ ---> 5ef42c02b8cc
+Step 6/6 : RUN pip install --no-cache-dir --no-deps --no-build-isolation "https://github.com/facebookresearch/sam2/archive/${SAM2_REVISION}.zip"
+ ---> Using cache
+ ---> 714df41fbcbd
+Successfully built 714df41fbcbd
+Successfully tagged lilocbench-sam2:20261126

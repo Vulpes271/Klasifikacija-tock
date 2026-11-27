@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "scans_per_method": 120,
+  "methods": [
+    "baseline",
+    "adaptive_lidar",
+    "adaptive_objects"
+  ],
+  "expected_wheel_motion_sha256": "3cb3e20e63265064d14162337de283bfb6f6f557e30fdf95a7d6b4d37e8d41b8",
+  "cached_baseline_120th_estimate_identical": true
+}

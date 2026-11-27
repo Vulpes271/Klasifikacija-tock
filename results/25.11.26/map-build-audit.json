@@ -1,0 +1,17 @@
+{
+  "three_grid_rebuilt_identically": true,
+  "scans": 6540,
+  "observations": 69587,
+  "object_hypotheses": 3302,
+  "reliable_fixed": 477,
+  "conflicts": 57,
+  "new_qwen_calls": 0,
+  "map_sha256": {
+    "original": "2b199c2982fce8582686681867547e6916a9b8246b7fe3ce5d91f970fcb1e2c3",
+    "front": "a5cbdab871d4a48d12608c8b5879ede04a0f7a7e34f9425ed2db228e257f8ee5",
+    "three": "13993728a9dfae9082203431a4173234d49e72fd3a0934b5dff11ac63061db8b",
+    "tracked": "e2f5a99cbda75f84d9c31bab4681b5787623749d5f58b8fd487e6b44b0aceb49",
+    "empty": "0d61a43c8fa365492e1dd17d3ddb71d79342d27b06c8403329b8d877a272d291"
+  },
+  "wall_s": 3.827862778212875
+}
