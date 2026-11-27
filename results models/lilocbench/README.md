@@ -64,10 +64,11 @@ Completed positions, including errors/skips, are preserved on continuation.
 
 ## Review
 
-The archived `index.html` shows each pair side by side, the predicted regions, every model's
-classification, full reason and complete raw response. `region-classes.csv`
-contains per-region output with whole-response validity flags. `summary.json`
-counts calls, schema/API errors, skips and times; it is not content accuracy.
+[Selected images](images/), [paired-view provenance](pairs.json) and
+[region classifications](region-classes.csv) are available locally.
+`region-classes.csv` contains per-region output with whole-response validity flags.
+[summary.json](summary.json) counts calls, schema/API errors, skips and times;
+it is not content accuracy.
 
 `pair-review-empty.csv` is intentionally blank except for known pair IDs. Fill
 region IDs yourself and confirm the same identity before marking movement.
@@ -75,10 +76,8 @@ Local region IDs across images do **not** establish object identity. Unchanged
 does not mean fixed; disappearance can reflect occlusion or changed viewpoint.
 No localization performance or accuracy is reported without manual references.
 
-The retired static gallery is preserved on
-[the pre-cleanup archive branch](https://github.com/Vulpes271/Klasifikacija-to-k/blob/archive/before-cleanup-relocalization-2026-11-18/results%20models/lilocbench/index.html).
-The source images, masks, frozen inputs and classifications remain here for the
-active pipeline. For single-region blind reference review:
+The [localization reports](../../results/26.11.26/README.md) link to the saved
+comparisons and figures. For single-region blind reference review:
 
 ```bash
 python3 -m llm_object_classifier.review_viewer --results-dir "results models/lilocbench" --db reviews/lilocbench.sqlite3
@@ -90,14 +89,13 @@ Private ratings and backups stay excluded from Git.
 
 ## Reproduction and active pipeline
 
-The original five-model experiment is a frozen result set. Its original runners,
-selection adapter and settings are retained on the published branch
-`archive/experiments-before-prune-2026-11-05` (commit
-`04eed71ac18d3684c094e4fe9f8449283171addd`). They are not active commands on this branch.
-All selected images, poses, calibrations, raw answers, prompts and provenance in
-this directory are preserved. No experiment was repeated during cleanup.
+The original five-model experiment is a frozen result set. The selected images,
+poses, calibrations, prompts, provenance and retained Qwen/Gemma 27B outputs in
+this directory support the localization experiments. See the
+[reproduction instructions](../../README.md) and
+[validation results](../../VALIDATION.md).
 
 To use the current Florence → Qwen pipeline on these saved RGB files, use the
 active CLI documented in the root README with `--input "results models/lilocbench/images"`
 and a new output directory. This creates a separate run only when explicitly invoked.
-The Python viewer remains available without inference; the old HTML is in the archive.
+The [Python viewer](../../README_REVIEW_VIEWER.md) remains available without inference.

@@ -1,4 +1,4 @@
-# Florence-2 grounding → SAM 2: izpis za mentorja
+# Časi izvajanja Florence‑2 in SAM 2
 
 Na **NVIDIA GeForce RTX 5090** smo obdelali **10 časovno usklajenih vzorcev** iz problematične sobe `static_0` (ROI `[5.0, -10.8, 13.8, -5.0]` m). Iste sprednje slike so najprej obdelane samostojno, nato skupaj s pripadajočima stranskima slikama. Tri kamere se izvajajo **zaporedno na enem GPU**, brez paketne ali vzporedne obdelave. Največji razmik kamer je 44,17 ms.
 

@@ -54,6 +54,6 @@ Modro: ohranjeni projicirani zadetki; rdeče: odstranjeni. Rumeno so native okvi
 
 [Protokol s hashi mask in drugih vhodov](protocol.json) · [Preverjanje](validation.json) · [Povzetek JSON](summary.json) · [Koda](check_lidar.py). Vse maske so preverjene glede števila, dimenzij in površine v shranjenih rezultatih ter popisane s SHA256.
 
-**Sklep:** primerjava pokaže razlike v izločanju po okvirju in maski na teh desetih skenih. RGB-D del ostane nepreizkušen zaradi manjkajočih podatkov; izveden in preverjen je le varni fallback. To je **preizkus filtriranja, brez ocene izboljšanja lokalizacije**. [Izpis časov za mentorja](../00_florence_sam_timing/SUMMARY_SL.md) ostane že objavljen v ločenem commitu.
+**Sklep:** primerjava pokaže razlike v izločanju po okvirju in maski na teh desetih skenih. RGB-D del ostane nepreizkušen zaradi manjkajočih podatkov; izveden in preverjen je le varni fallback. To je **preizkus filtriranja, brez ocene izboljšanja lokalizacije**. [Časi izvajanja Florence‑2 in SAM 2](../00_florence_sam_timing/SUMMARY_SL.md) so objavljeni v ločenem povzetku.
 
 Izvedba: `OPENBLAS_NUM_THREADS=1 python3 results/21.11.26/00b_lidar_mask_check/check_lidar.py`. Zaključenega merjenega prehoda ne ponavlja. Vhodne slike in maske ostanejo v lokalnih mapah časovnega testa.

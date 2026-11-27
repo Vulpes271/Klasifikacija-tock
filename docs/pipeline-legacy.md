@@ -23,13 +23,13 @@ Nadaljnje ukaze lahko izvedete z `.venv/bin/python` namesto `python3`.
 Če projektno Ollamo ustavite, jo ponovno vključite z
 `docker compose -f compose.yaml -f compose.gpu.yaml up -d ollama`.
 Na drugem računalniku je treba najprej pripraviti iste lokalne uteži in okolje;
-[Florence Dockerfile](docker/thud-florence.Dockerfile) ohranja različice CUDA/PyTorch.
+[Florence Dockerfile](../docker/thud-florence.Dockerfile) ohranja različice CUDA/PyTorch.
 Slika se po potrebi zgradi z `docker build -f docker/thud-florence.Dockerfile -t thud-florence:local .`.
 Za nov projekt izberite veljavno pot uteži v konfiguraciji.
 
 ## Konfiguracija in en zagon
 
-Vse aktivne nastavitve so v **[configs/pipeline.json](configs/pipeline.json)**.
+Vse aktivne nastavitve so v **[configs/pipeline.json](../configs/pipeline.json)**.
 Poti v JSON so glede na koren projekta; `--input` in `--output` sta glede na trenutni imenik.
 Spreminjate model, poti, prompt, temperaturo, seme, kontekst, izhodni proračun in
 Florence nastavitve. `llm.selected` je `qwen` ali `gemma`. Privzeti evidence-based
@@ -69,25 +69,25 @@ podvojitve, razredi in neprazen `reason` se preverijo s skupnim validatorjem.
 ## Izbirna segmentacija in lokalizacijski pilot
 
 `--stage segment` filtrira shranjene okvirje in izdela SAM 2 maske; glejte
-[navodila za segmentacijo](docs/box-segmentation.md).
+[navodila za segmentacijo](box-segmentation.md).
 `--stage localize` primerja originalne in z maskami filtrirane sprednje skene
-z AMCL na kratkem odseku LILocBench; [ukaz in rezultati A/B](docs/lilocbench-pilot.md).
+z AMCL na kratkem odseku LILocBench; [ukaz in rezultati A/B](lilocbench-pilot.md).
 Oba koraka sta izbirna in ne ponavljata Florence/LLM inferenc.
 Primerjava z vožnjo `static_0` ter slika in tabela treh zagonov A/B/C sta
-v [objavljenem poročilu](docs/lilocbench-abc/README.md).
+v [objavljenem poročilu](lilocbench-abc/README.md).
 Celotni vožnji z RGB pri približno 1 Hz, skupnim prostorskim območjem in primerjavo
-s tabelo III sta v [poročilu celotnega testa](docs/lilocbench-full/README.md).
+s tabelo III sta v [poročilu celotnega testa](lilocbench-full/README.md).
 Zamenjava samo klasifikatorja Qwen → Gemma na spodnji desni sobi je v
-[primerjavi Qwen/Gemma](docs/lilocbench-qwen-gemma/README.md).
+[primerjavi Qwen/Gemma](lilocbench-qwen-gemma/README.md).
 Vpliv približno 1 Hz in 5 Hz pri istem oknu maske je v
-[primerjavi gostote RGB](docs/lilocbench-rgb-rate/README.md).
+[primerjavi gostote RGB](lilocbench-rgb-rate/README.md).
 
 Primerjava filtriranja med izdelavo zemljevida (10 parov AMCL na vsaki od štirih
-sekvenc) je v [poročilu filtriranega zemljevida](docs/lilocbench-filtered-map/README.md).
+sekvenc) je v [poročilu filtriranega zemljevida](lilocbench-filtered-map/README.md).
 
 Zaključen obratni preizkus s tremi kamerami, primerjavo osnovnega in spremenjenih
-zemljevidov ter lokalizacijo je v [prečiščenem poročilu](docs/lilocbench-reverse/README.md)
-in [PDF](docs/lilocbench-reverse/porocilo.pdf). Glavni pregled najprej obravnava
+zemljevidov ter lokalizacijo je v [prečiščenem poročilu](lilocbench-reverse/README.md).
+Glavni pregled najprej obravnava
 običajni AMCL brez dodatne odometrijske premostitve; ta še vedno uporablja
 kolesno odometrijo. Premostitev je obravnavana v ločenem dodatku.
 
@@ -112,27 +112,15 @@ Privzeto dobi vsak nov nabor svojo bazo `reviews/pipeline/<ID-nabora>.sqlite3`.
 Ena referenca velja za vse povezane odgovore; pregled razlogov je neobvezen.
 Stari nabori, njihove anonimne preslikave, reference, baze in varnostne kopije so
 združljivi in nedotaknjeni. Ocene ostajajo izključene iz Gita; podrobnosti so v
-[README_REVIEW_VIEWER.md](README_REVIEW_VIEWER.md).
+[README_REVIEW_VIEWER.md](../README_REVIEW_VIEWER.md).
 
-## Arhiv in preverjanje
+## Lokalni rezultati in preverjanje
 
-Celoten arhiv starih poskusov, podatkov, navodil, skript in testov je objavljen
-na veji [`archive/experiments-before-prune-2026-11-05`](https://github.com/Vulpes271/Klasifikacija-to-k/tree/archive/experiments-before-prune-2026-11-05).
-[Arhivska navodila](docs/ARCHIVE.md) pojasnijo dostop brez vračanja starih izvajalnikov v aktivno pot.
-
-Na aktivni veji ostajajo izvorni LILocBench podatki v `results models/lilocbench/`,
-aktivni Florence–Qwen–SAM pipeline, Gemma, Docker, pregledovalnik, predstavitev,
-končna poročila in aktivni testi. Stare pregledne nabore, začetne podatke in
-lokalne opuščene rezultate smo z manifesti in ocenami arhivirali zunaj projekta.
-Privzeti pregledovalnik zdaj odpre LILocBench; stare preglede je mogoče odpreti iz
-lokalnega arhiva z nespremenjenimi identitetami ocen.
-
-Arhiv trenutnega stanja pred tem čiščenjem je na veji
-[`archive/before-cleanup-relocalization-2026-11-18`](https://github.com/Vulpes271/Klasifikacija-to-k/tree/archive/before-cleanup-relocalization-2026-11-18).
-[Odstranjene poti, preverjanje in prostor](docs/cleanup-2026-11-18/README.md).
-Zasebni `reviews/`, Florence in SAM uteži ter vsi LILocBench skeni, maske,
-kalibracije in mreže ostajajo ohranjeni. Docker volumni in modeli Qwen/Gemma
-niso bili odstranjeni.
+Izbrani LILocBench vhodi, oznake in provenienca so v
+[lokalnem naboru](../results%20models/lilocbench/README.md).
+Navodila za samostojno okolje in ponovitve poskusov so v
+[glavnem README](../README.md), izidi preverjanja pa v
+[VALIDATION.md](../VALIDATION.md).
 
 Testi brez inferenc in brez dejanskih baz ocen:
 
