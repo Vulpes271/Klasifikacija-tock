@@ -1,0 +1,29 @@
+{
+  "numerical_passed": true,
+  "valid_hit_ids": 5282883,
+  "scans": 6540,
+  "cameras": [
+    {
+      "camera": "camera_front",
+      "associated_scans": 2979,
+      "projected_hits": 812275
+    },
+    {
+      "camera": "camera_left",
+      "associated_scans": 3142,
+      "projected_hits": 492650
+    },
+    {
+      "camera": "camera_right",
+      "associated_scans": 3183,
+      "projected_hits": 499577
+    }
+  ],
+  "original_occupancy_mismatches": 0,
+  "projection_mismatches": 0,
+  "cell_export_byte_identical": true,
+  "cell_export_sha256": "df2c20933107541bebc5bb1c9fdca213033e37d65a1b9aceabe739ab05389d9d",
+  "independent_visual_acceptance": "unavailable: Assay OCR/image tools absent; not counted as pass",
+  "labels_are": "stored Qwen/SAM evidence, not independent static ground truth",
+  "localization_runs": 0
+}

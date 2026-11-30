@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "sequence": "lt_changes_0",
+  "map": {
+    "resolution": 0.05,
+    "width": 1000,
+    "height": 1000,
+    "origin": [
+      -25,
+      -25,
+      0
+    ],
+    "log_hit": 0.85,
+    "log_free": -0.4,
+    "log_limit": 5,
+    "occupied_thresh": 0.65,
+    "free_thresh": 0.196,
+    "negate": 0
+  },
+  "class_codes": {
+    "uncertain": 0,
+    "fixed": 1,
+    "movable": 2
+  },
+  "cell_id": "row * width + column; row=floor((y-origin_y)/resolution), column=floor((x-origin_x)/resolution); -1 when unavailable/outside",
+  "cell_label": "all endpoint hits must agree and be confident, otherwise uncertain; cell_touched distinguishes no hits from uncertain",
+  "coordinate_system": "official mapping GT frame, metres; x right, y up; GT per-beam deskew; no alignment",
+  "arrays": [
+    "cell_fixed_support.npy",
+    "cell_hit_counts.npy",
+    "cell_labels.npy",
+    "cell_movable_support.npy",
+    "cell_touched.npy",
+    "filtered_known.npy",
+    "filtered_log_odds.npy",
+    "filtered_occupancy.npy",
+    "original_known.npy",
+    "original_log_odds.npy",
+    "original_occupancy.npy"
+  ],
+  "array_order": "C; [row,column], y increases with row; labels are meaningful only where cell_touched=1",
+  "cell_hit_counts_order": [
+    "uncertain",
+    "fixed",
+    "movable"
+  ],
+  "support": "number of distinct (camera,image timestamp) class observations per 5 cm endpoint cell",
+  "occupancy_values": {
+    "unknown_or_undetermined": -1,
+    "free": 0,
+    "occupied": 100
+  },
+  "archive_sha256": "df2c20933107541bebc5bb1c9fdca213033e37d65a1b9aceabe739ab05389d9d"
+}
