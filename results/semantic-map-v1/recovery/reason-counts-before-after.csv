@@ -1,0 +1,8 @@
+reason,hits_before,hits_after,delta
+outside_camera,1589425,1589425,0
+insufficient_support,4132774,4053225,-79549
+explicit_uncertain,168599,180211,11612
+conflict,3848118,3917947,69829
+no_mask_support,493404,531131,37727
+missing_mask,1997214,1872501,-124713
+missing_geometry,4388,4388,0

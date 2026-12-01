@@ -1,0 +1,4 @@
+class,hits_before,hits_after,hits_delta,cells_before,cells_after,cells_delta
+uncertain,4994697,4985264,-9433,40852,40823,-29
+fixed,259190,267687,8497,165,190,25
+movable,28996,29932,936,40,44,4

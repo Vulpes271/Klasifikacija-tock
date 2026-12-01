@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "original_occupancy_byte_identical": true,
+  "hit_ids_byte_identical": true,
+  "identical_render_frame": true,
+  "before": {
+    "uncertain": 4994697,
+    "fixed": 259190,
+    "movable": 28996
+  },
+  "after": {
+    "uncertain": 4985264,
+    "fixed": 267687,
+    "movable": 29932
+  },
+  "cell_counts_before": {
+    "uncertain": 40852,
+    "fixed": 165,
+    "movable": 40
+  },
+  "cell_counts_after": {
+    "uncertain": 40823,
+    "fixed": 190,
+    "movable": 44
+  },
+  "hit_class_transitions": [
+    [
+      4975172,
+      16648,
+      2877
+    ],
+    [
+      8151,
+      251039,
+      0
+    ],
+    [
+      1941,
+      0,
+      27055
+    ]
+  ],
+  "noise_proxy": [
+    {
+      "version": "before",
+      "occupied_cells": 9983,
+      "occupied_components_8_connected": 417,
+      "components_at_most_3_cells": 257,
+      "cells_in_components_at_most_3": 372,
+      "components_at_most_10_cells": 332
+    },
+    {
+      "version": "after",
+      "occupied_cells": 9970,
+      "occupied_components_8_connected": 417,
+      "components_at_most_3_cells": 256,
+      "cells_in_components_at_most_3": 370,
+      "components_at_most_10_cells": 332
+    }
+  ],
+  "changed_occupancy_cells": 56,
+  "lost_occupied_cells": 23,
+  "gained_occupied_cells": 10,
+  "old_missing_mask_hits": 1997214,
+  "new_missing_mask_hits": 1872501,
+  "source_sha256": "2b410537b1b138ef1a2a52fcc5eda0cc9ac747f03fa67e676ab58a68fd845b76",
+  "interpretation": "8-connected tiny occupied components are a reproducible noise proxy; they can be real objects and do not establish true map accuracy. Updated localization and replacement video are verified in video-refresh-validation.json.",
+  "video_refresh_verified": true,
+  "postprocessing_source_sha256": "17e844d19ca524fa90235f8b43b3ee1dcd39417fcf60b20340e55562fdc2981c"
+}

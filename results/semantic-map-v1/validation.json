@@ -1,29 +1,20 @@
 {
-  "numerical_passed": true,
-  "valid_hit_ids": 5282883,
-  "scans": 6540,
-  "cameras": [
-    {
-      "camera": "camera_front",
-      "associated_scans": 2979,
-      "projected_hits": 812275
-    },
-    {
-      "camera": "camera_left",
-      "associated_scans": 3142,
-      "projected_hits": 492650
-    },
-    {
-      "camera": "camera_right",
-      "associated_scans": 3183,
-      "projected_hits": 499577
-    }
+  "passed": true,
+  "all_raw_valid_ids_conserved": true,
+  "class_reason_invariants": true,
+  "three_camera_explicit_cache_equal": true,
+  "all_associated_visibility_equal": true,
+  "baseline_occupancy_identical": true,
+  "removed_rays_have_no_fixed_cell_evidence": true,
+  "numeric_readback_counts": [
+    4985264,
+    267687,
+    29932
   ],
-  "original_occupancy_mismatches": 0,
-  "projection_mismatches": 0,
-  "cell_export_byte_identical": true,
-  "cell_export_sha256": "df2c20933107541bebc5bb1c9fdca213033e37d65a1b9aceabe739ab05389d9d",
-  "independent_visual_acceptance": "unavailable: Assay OCR/image tools absent; not counted as pass",
-  "labels_are": "stored Qwen/SAM evidence, not independent static ground truth",
-  "localization_runs": 0
+  "all_six_png_dimensions": "1358x1004",
+  "photographic_examples_coordinate_links_checked": 3,
+  "input_hashes_verified": 17,
+  "mask_hashes_verified_during_build": 69631,
+  "visual_review": "pending; deterministic checks do not establish semantic ground truth",
+  "generated_utc": "2026-12-01T18:22:06.089Z"
 }

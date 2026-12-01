@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "video_path": "results/semantic-localization-v1/lt_changes_0/driving-three-cameras.mp4",
+  "video_sha256": "30fe676e589e770e689a0ecafba87c0e69295e086fcfffdc538095cb51c13dad",
+  "previous_video_sha256": "7ef5da35f3e5cb6ffff8763cea5fe9571a4dcf4506d894ee001f87d5d1015d9a",
+  "replaced_in_place": true,
+  "encoded_frames": 2180,
+  "duration_s": 436,
+  "all_camera_views": 6540,
+  "valid_camera_views": 6540,
+  "missing_masks": 0,
+  "map_sha256": "24adc411b1f44701b00a7219918334a60f1cc2f229244f95a5e9b85afd5354d2",
+  "reported_frame_342": {
+    "camera": "camera_front",
+    "image_timestamp": 1733413918.072885,
+    "image_delta_s": 0.021074533462524414,
+    "frame_id": "image-171191ec3b8b8544",
+    "image_path": "data/lilocbench-pilot/lt_changes_0/camera_front/color/images/1733413918.072885036.png",
+    "image_sha256": "171191ec3b8b85448dcec6b9eaf5b1e5c4ca5de12178f36ec3ca98e8b68e3578",
+    "response_sha256": "c5662328af33a91f3a9389f834c1178b0b935b4c969be63da3d46d755045e7e5",
+    "classification_valid": true,
+    "classes": {
+      "fixed": 6,
+      "movable": 5,
+      "uncertain": 4
+    },
+    "mask_digest": "7cb4b2baa0e7f78158271487756bac7dfb1a2a762f58900caf8ff10aa92d8298",
+    "missing_masks": 0,
+    "projected_lidar_hits": 275,
+    "projection_scan_index": 1026,
+    "projection_scan_timestamp": 1733413918.0515208
+  },
+  "decoded_sample_frames": [
+    0,
+    342,
+    1090,
+    2179
+  ],
+  "source_sha256": "17e844d19ca524fa90235f8b43b3ee1dcd39417fcf60b20340e55562fdc2981c"
+}

@@ -1,0 +1,13 @@
+{
+  "reason_bits": {
+    "outside_camera": 1,
+    "missing_mask": 2,
+    "no_mask_support": 4,
+    "explicit_uncertain": 8,
+    "conflict": 16,
+    "insufficient_support": 32,
+    "missing_geometry": 64,
+    "outside_grid": 128
+  },
+  "interpretation": "Bitwise OR; multiple uncertainty reasons can apply to the same hit. Values are decoded with (reason_bits & bit) != 0."
+}

@@ -1,0 +1,4 @@
+label,file,center_x_m,center_y_m,column_start,row_start,width_cells,height_cells,occupied_before,occupied_after,camera,scan
+office chair,zoom-1-before-after.png,-7.754740519062996,2.3986538110751296,304,507,80,80,415,412,camera_left,3462
+The box,zoom-2-before-after.png,-0.7375821150914862,-3.3306839013671943,445,393,80,80,448,447,camera_front,3018
+The wall,zoom-3-before-after.png,3.765643707061784,-4.914649054446516,535,361,80,80,275,275,camera_front,5799

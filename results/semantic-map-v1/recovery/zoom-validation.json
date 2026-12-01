@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "coordinate_frame": {
+    "resolution": 0.05,
+    "width": 1000,
+    "height": 1000,
+    "origin": [
+      -25,
+      -25,
+      0
+    ],
+    "log_hit": 0.85,
+    "log_free": -0.4,
+    "log_limit": 5,
+    "occupied_thresh": 0.65,
+    "free_thresh": 0.196,
+    "negate": 0
+  },
+  "areas": [
+    {
+      "label": "office chair",
+      "file": "zoom-1-before-after.png",
+      "center_x_m": -7.754740519062996,
+      "center_y_m": 2.3986538110751296,
+      "column_start": 304,
+      "row_start": 507,
+      "width_cells": 80,
+      "height_cells": 80,
+      "occupied_before": 415,
+      "occupied_after": 412,
+      "camera": "camera_left",
+      "scan": 3462
+    },
+    {
+      "label": "The box",
+      "file": "zoom-2-before-after.png",
+      "center_x_m": -0.7375821150914862,
+      "center_y_m": -3.3306839013671943,
+      "column_start": 445,
+      "row_start": 393,
+      "width_cells": 80,
+      "height_cells": 80,
+      "occupied_before": 448,
+      "occupied_after": 447,
+      "camera": "camera_front",
+      "scan": 3018
+    },
+    {
+      "label": "The wall",
+      "file": "zoom-3-before-after.png",
+      "center_x_m": 3.765643707061784,
+      "center_y_m": -4.914649054446516,
+      "column_start": 535,
+      "row_start": 361,
+      "width_cells": 80,
+      "height_cells": 80,
+      "occupied_before": 275,
+      "occupied_after": 275,
+      "camera": "camera_front",
+      "scan": 5799
+    }
+  ],
+  "source_sha256": "2b410537b1b138ef1a2a52fcc5eda0cc9ac747f03fa67e676ab58a68fd845b76"
+}
