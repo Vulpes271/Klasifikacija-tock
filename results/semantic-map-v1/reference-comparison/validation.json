@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "sequence_names": [
+    "mapping",
+    "static_0",
+    "lt_changes_0"
+  ],
+  "reference_policy": "ordinary/static environment; neither drive certified furniture-free",
+  "same_origin_resolution_dimensions": true,
+  "same_crop_scale_orientation_all_panels": true,
+  "coordinate_system": "official shared GT frame, metres",
+  "alignment_performed": false,
+  "map": {
+    "resolution": 0.05,
+    "width": 1000,
+    "height": 1000,
+    "origin": [
+      -25,
+      -25,
+      0
+    ],
+    "log_hit": 0.85,
+    "log_free": -0.4,
+    "log_limit": 5,
+    "occupied_thresh": 0.65,
+    "free_thresh": 0.196,
+    "negate": 0
+  },
+  "crop_cells": [
+    210,
+    155,
+    861,
+    571
+  ],
+  "bounds_xyxy_m": [
+    -14.5,
+    -17.25,
+    18.050000000000004,
+    3.5500000000000007
+  ],
+  "pixels_per_cell": 2,
+  "panel_pixels": [
+    1400,
+    1032
+  ],
+  "combined_pixels": [
+    4200,
+    2064
+  ],
+  "inputs": {
+    "results/lilocbench-reverse/maps/empty/occupancy.npy": "0d61a43c8fa365492e1dd17d3ddb71d79342d27b06c8403329b8d877a272d291",
+    "results/lilocbench-reverse/maps/geometry-reference/occupancy.npy": "6fdfee9d2360bcb1200d7b753bb61ba4a07b78cf543116ada7267e5dded922af",
+    "results/semantic-map-v1/numeric/original_occupancy.npy": "2b199c2982fce8582686681867547e6916a9b8246b7fe3ce5d91f970fcb1e2c3",
+    "results/semantic-recovery-v1/before/maps/numeric/filtered_occupancy.npy": "0c74ff5567fd8e0fb0493af6deebf2cdcf862af8ca68fdbf3679ba659b57b68c",
+    "results/semantic-map-v1/numeric/filtered_occupancy.npy": "24adc411b1f44701b00a7219918334a60f1cc2f229244f95a5e9b85afd5354d2"
+  },
+  "inputs_unchanged_after_render": true,
+  "overlay_reference": "static_0",
+  "overlay_rule": "exact-cell occupancy; only-after requires reference=free, only-reference requires after=free; uncertain/unknown occupancy never treated as free",
+  "overlay_counts": {
+    "both_occupied": 3796,
+    "only_after_reference_free": 4855,
+    "only_reference_after_free": 3222,
+    "occupied_without_common_known_coverage": 8443
+  },
+  "output_sha256": "80531b33abfd819390647aef71898713135c5e4e58393f9d65dbe7a435bd3db0",
+  "source_sha256": "8a1863d6502a230511f66bad68e7b8a9c87e7c71863ff12cb43a6c4e1647d835",
+  "independent_visual_acceptance": {
+    "status": "unavailable",
+    "counts": {
+      "passed": 0,
+      "code_fail": 0,
+      "earned_fail": 0,
+      "flags": 0,
+      "unavailable": 7,
+      "safety_passed": 0
+    },
+    "artifact_sha256": "80531b33abfd819390647aef71898713135c5e4e58393f9d65dbe7a435bd3db0"
+  }
+}

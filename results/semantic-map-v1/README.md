@@ -53,3 +53,7 @@ Novi filter izgubi 0 prej zasedenih celic s fixed dokazom; zgodovinski trikamern
 [Pred/po, iste tri povečave in popravljen primer pri 1:08,4](recovery/README.md). Majhne komponente so le približek šuma. Lokalni video je zamenjan z novo različico na obnovljenem zemljevidu. [Preverjena sličica pri 1:08,4](recovery/video-frame-68.4.png) · [dokaz zamenjave](recovery/video-refresh-validation.json). Neodvisni slikovni Assay ni na voljo in ni štet kot uspešen.
 
 Vir podatkov: LILocBench, Trekel et al., IROS 2025; CC BY-NC-SA 4.0, kot je navedeno v obstoječi dokumentaciji projekta.
+
+## Primerjava z osnovnim okoljem
+
+[Skupna slika: lt_changes_0, static_0 in mapping](reference-comparison/README.md). Isti izrez, merilo in koordinatni okvir.
