@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": 538,
+  "maximum_cdf_absolute_error": 1.8252066524837574e-13,
+  "independent_reference": "Beta integer-parameter CDF = binomial upper tail; not the production continued fraction",
+  "conserved_source_hit_ids": 5282883,
+  "source_hit_geometry_and_labels_unchanged": true,
+  "source_hit_sha256": {
+    "hit_ids": "f734e317923053669110ee0093779a3ed2267ace669c189cfef614966067f459",
+    "hit_xy": "122ea7ae36f3422ef4b3f8ede87d377f42edbe50b09ce857b92fae95dce87973",
+    "hit_labels": "052583fbdf2c6f372ebfe30c4aeb05054bed4db874286f3b5cf29133c5dbf9a4"
+  },
+  "source_sha256": "eb2078b070870b76ff9e615fb43623cbbd86e510f50102bdf58459eb9b572085"
+}

@@ -1,0 +1,40 @@
+{
+  "model": "Beta(1 + effective movable observations, 1 + effective fixed observations)",
+  "prior_alpha": 1,
+  "prior_beta": 1,
+  "maximum_effective_observations_per_cell": 64,
+  "credible_interval": 0.95,
+  "unknown_evidence": "No vote; posterior remains Beta(1,1), mean 0.5, 95% interval [0.025,0.975]",
+  "interpretation": "Model-based probability of the movable semantic class, not calibrated physical motion likelihood; correlated observations and Qwen/SAM errors remain limitations",
+  "weighted_log_odds": "0.85 * (1 - posterior_mean_movable) * hit_scans - 0.4 * free_scans; clip only after summing; no query data",
+  "candidate_geometry": "Only V2 occupied cells may remain occupied; rejected occupied cells become unknown; V2 measured-free cells stay free",
+  "tiny_components": "8-connected components of <=3 cells become unknown, including semantic fixed; a label alone does not protect isolated geometry",
+  "localization": "Unchanged existing matcher on the thresholded probability-weighted occupancy grid; no claim that its score consumes continuous semantic weights",
+  "map": {
+    "resolution": 0.05,
+    "width": 1000,
+    "height": 1000,
+    "origin": [
+      -25,
+      -25,
+      0
+    ],
+    "log_hit": 0.85,
+    "log_free": -0.4,
+    "log_limit": 5,
+    "occupied_thresh": 0.65,
+    "free_thresh": 0.196,
+    "negate": 0
+  },
+  "build_sequence": "lt_changes_0",
+  "query_or_reference_used": false,
+  "source_sha256": "eb2078b070870b76ff9e615fb43623cbbd86e510f50102bdf58459eb9b572085",
+  "input_sha256": {
+    "results/semantic-map-v1/numeric/cell_fixed_support.npy": "5d62065fefb2c22bb42553c47d78d65ccabe0c8871f6744221aba437aec0d27f",
+    "results/semantic-map-v1/numeric/cell_movable_support.npy": "dfe992861e4bc6a78f3a47c822eed1109bb17e3df1a5bc0967484bc532e3566a",
+    "results/semantic-map-v1/numeric/cell_touched.npy": "13523016d68d436cb7a161e7b3ed1ede8cf0429b5fcade8e47173f9888d68659",
+    "results/semantic-map-v2/numeric/cell_hit_scans.npy": "8d33cae7c23b6ff9b2fe37bc0e270382a13facb855fdfd4c61e61593cfbd2b28",
+    "results/semantic-map-v2/numeric/cell_free_scans.npy": "87b4a2225221c04fd8395bf4730d6f752a7bfca24bf4f6b119095623767c81aa",
+    "results/semantic-map-v2/maps/cleaned/occupancy.npy": "b6ce720d82db2bf0581dfa5f8d6161bba355936dfaa8a46df801ce743ecf0018"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "semantic_cells": 30690,
+  "touched_cells": 41057,
+  "posterior_interval_crosses_half": 29178,
+  "occupied_cleaned": 9248,
+  "occupied_probability": 6376,
+  "removed_occupied_to_unknown": 2872,
+  "components": 116,
+  "tiny_components": 0,
+  "only_occupied_to_unknown_changes": true,
+  "query_or_reference_used": false,
+  "original_semantic_ID_labels_and_coordinates_unchanged": true,
+  "analytic_beta_probes_passed": true,
+  "input_sha256": {
+    "results/semantic-map-v1/numeric/cell_fixed_support.npy": "5d62065fefb2c22bb42553c47d78d65ccabe0c8871f6744221aba437aec0d27f",
+    "results/semantic-map-v1/numeric/cell_movable_support.npy": "dfe992861e4bc6a78f3a47c822eed1109bb17e3df1a5bc0967484bc532e3566a",
+    "results/semantic-map-v1/numeric/cell_touched.npy": "13523016d68d436cb7a161e7b3ed1ede8cf0429b5fcade8e47173f9888d68659",
+    "results/semantic-map-v2/numeric/cell_hit_scans.npy": "8d33cae7c23b6ff9b2fe37bc0e270382a13facb855fdfd4c61e61593cfbd2b28",
+    "results/semantic-map-v2/numeric/cell_free_scans.npy": "87b4a2225221c04fd8395bf4730d6f752a7bfca24bf4f6b119095623767c81aa",
+    "results/semantic-map-v2/maps/cleaned/occupancy.npy": "b6ce720d82db2bf0581dfa5f8d6161bba355936dfaa8a46df801ce743ecf0018"
+  },
+  "occupancy_sha256": "c1b1a58b64c6d80a185ad65c2f1302e49571c2fe98dd411e5cda11bc030094d4",
+  "calibrated_physical_movement_probability": false
+}
