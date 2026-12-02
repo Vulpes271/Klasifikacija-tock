@@ -1,0 +1,5 @@
+variant,occupied_cells,components,tiny_components,tiny_component_cells,free_cells,unknown_cells
+v1,9970,417,256,370,77216,912814
+batch,10281,313,194,296,77884,911835
+temporal,9539,236,139,220,77884,912577
+cleaned,9248,89,6,7,77884,912868

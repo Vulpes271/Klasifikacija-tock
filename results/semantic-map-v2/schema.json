@@ -1,0 +1,49 @@
+{
+  "map": {
+    "resolution": 0.05,
+    "width": 1000,
+    "height": 1000,
+    "origin": [
+      -25,
+      -25,
+      0
+    ],
+    "log_hit": 0.85,
+    "log_free": -0.4,
+    "log_limit": 5,
+    "occupied_thresh": 0.65,
+    "free_thresh": 0.196,
+    "negate": 0
+  },
+  "cell_id": "row * width + column; row increases with world y; centre = origin + (column/row + 0.5) * resolution",
+  "hit_id": "scan_index * 811 + beam_index; join to semantic-map-v1 numeric export for unchanged xy, semantic label and semantic uncertainty reason",
+  "labels": {
+    "0": "uncertain",
+    "1": "fixed",
+    "2": "movable"
+  },
+  "cell_archive": "cells.npz",
+  "hit_archive": "https://github.com/Vulpes271/Klasifikacija-to-k/blob/lilocbench-filtered-map/results/semantic-map-v2/hit-geometry.npz",
+  "hit_endpoint_supported": "1 iff non-movable valid hit endpoint cell is occupied in v2; this is geometry support, not an additional semantic classification",
+  "geometry_reason_bits": {
+    "weak_temporal_support": 1,
+    "tiny_island": 2,
+    "short_weak_fragment": 4,
+    "free_consensus_replaces_old_occupied": 8,
+    "unknown_replaces_old_occupied": 16,
+    "prior_movable": 32,
+    "missing_geometry": 64,
+    "outside_grid": 128,
+    "endpoint_not_occupied": 256
+  },
+  "unknown_is_not_free": true,
+  "cell_hit_counts_axes": [
+    "class",
+    "row",
+    "column"
+  ],
+  "localization_success": "position < 0.10 m AND absolute wrapped yaw < 4 degrees; global additionally requires matcher acceptance; missing pose is failure",
+  "primary_coverage": "static_0 frozen v1 visited-area mask (6748 GT scans); lt_changes_0 all valid GT (same-drive replay); global only its sampled subset",
+  "percentiles": "Linear interpolation on available estimates, including wrong/rejected candidates; missing estimates separately counted",
+  "hit_archive_destination": "private repository only"
+}

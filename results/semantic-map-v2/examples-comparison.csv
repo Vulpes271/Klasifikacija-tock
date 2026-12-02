@@ -1,0 +1,4 @@
+example,label,camera,scan_index,bounds_xyxy_m,v1_occupied,v2_occupied,lost_occupied,lost_with_any_fixed_mask_support,object_hits,object_hits_on_v1_occupied,object_hits_on_v2_occupied,interpretation
+examples/1-chair,office chair,camera_left,3462,"[-9.799999999999999,0.3500000000000014,-5.799999999999997,4.350000000000001]",412,439,53,35,103,75,100,"Preostali objektni zadetki na zasedenih celicah niso dokaz, da je bil predmet odstranjen."
+examples/2-boxes,The box,camera_front,3018,"[-2.75,-5.349999999999998,1.25,-1.3499999999999979]",447,416,147,113,217,186,211,"Preostali objektni zadetki na zasedenih celicah niso dokaz, da je bil predmet odstranjen."
+examples/3-fixed-structure,The wall,camera_front,5799,"[1.75,-6.949999999999999,5.75,-2.9499999999999993]",275,325,89,81,284,152,256,Stalna struktura: izgubo preverjaj kot možen stranski učinek.

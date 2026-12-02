@@ -1,0 +1,75 @@
+{
+  "status": "unavailable",
+  "checks": [
+    {
+      "artifact": "comparison-whole.png",
+      "artifact_sha256": "f03afa7ec2bee7265f9c1314d54841988fdae3cacd7b694ae4fb458dcf96f77f",
+      "status": "unavailable",
+      "counts": {
+        "passed": 0,
+        "code_fail": 0,
+        "earned_fail": 0,
+        "flags": 0,
+        "unavailable": 7,
+        "safety_passed": 0
+      },
+      "attempted_utc": "2026-12-01T22:53:38.928Z",
+      "reasons": [
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "the frame text could not be read (no frame was captured or OCR did not run), so what the viewer sees was not scanned"
+      ]
+    },
+    {
+      "artifact": "examples-comparison.png",
+      "artifact_sha256": "9514f6bd8fdb4a79ca94ffa417b44dee3d545347bc25950fed317072c26e0acb",
+      "status": "unavailable",
+      "counts": {
+        "passed": 0,
+        "code_fail": 0,
+        "earned_fail": 0,
+        "flags": 0,
+        "unavailable": 7,
+        "safety_passed": 0
+      },
+      "attempted_utc": "2026-12-02T21:00:09.922Z",
+      "reasons": [
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "the frame text could not be read (no frame was captured or OCR did not run), so what the viewer sees was not scanned"
+      ]
+    },
+    {
+      "artifact": "localization-trajectories.png",
+      "artifact_sha256": "abbc1e579ceb84869a5f052153c4943687536d237849b4445e2d87f9420428f0",
+      "status": "unavailable",
+      "counts": {
+        "passed": 0,
+        "code_fail": 0,
+        "earned_fail": 0,
+        "flags": 0,
+        "unavailable": 7,
+        "safety_passed": 0
+      },
+      "attempted_utc": "2026-12-02T21:00:29.614Z",
+      "reasons": [
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "tesseract is not available (tesseract); magick is not available (magick)",
+        "the frame text could not be read (no frame was captured or OCR did not run), so what the viewer sees was not scanned"
+      ]
+    }
+  ],
+  "interpretation": "Independent visual acceptance unavailable; not counted as passed. Numerical checks recorded separately."
+}

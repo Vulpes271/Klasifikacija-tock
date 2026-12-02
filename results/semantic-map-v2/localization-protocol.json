@@ -1,0 +1,192 @@
+{
+  "sequences": [
+    "static_0",
+    "lt_changes_0"
+  ],
+  "primary_map": "cleaned",
+  "baseline_map": "three = repaired semantic-map-v1",
+  "global_aliases": {
+    "front": "v1",
+    "three": "v2"
+  },
+  "methods": [
+    "independent_global_scans",
+    "wheel_odometry_tracking",
+    "zero_motion_tracking",
+    "confirmed_relocalization"
+  ],
+  "matcher": {
+    "source_commit": "86f7c5759579e3fdc0772ae355f37adb74a26ae9",
+    "maps": "results/lilocbench-reverse/maps",
+    "raw": "data/lilocbench-filtered-map/static_0",
+    "calibration": "data/lilocbench-pilot/static_0/transformations.yaml",
+    "output": "docs/lilocbench-scan-to-map",
+    "cache": "data/lilocbench-scan-to-map",
+    "variants": [
+      "original",
+      "front",
+      "three",
+      "empty"
+    ],
+    "map": {
+      "resolution": 0.05,
+      "origin": [
+        -25,
+        -25,
+        0
+      ],
+      "width": 1000,
+      "height": 1000
+    },
+    "allowed_xyxy": [
+      -13,
+      -14,
+      18,
+      15
+    ],
+    "room_xyxy": [
+      5,
+      -10.8,
+      13.8,
+      -5
+    ],
+    "route_samples": 80,
+    "add_room_if_fewer_than": 12,
+    "additional_room_samples": 20,
+    "coarse": {
+      "xy_step_m": 0.5,
+      "yaw_step_deg": 6,
+      "sigma_m": 0.35,
+      "beams": 96,
+      "keep": 48,
+      "separation_m": 0.6,
+      "separation_deg": 18
+    },
+    "middle": {
+      "xy_radius_m": 0.5,
+      "xy_step_m": 0.1,
+      "yaw_radius_deg": 6,
+      "yaw_step_deg": 1,
+      "sigma_m": 0.16,
+      "beams": 192,
+      "keep": 16,
+      "separation_m": 0.5,
+      "separation_deg": 15
+    },
+    "fine": {
+      "xy_radius_m": 0.1,
+      "xy_step_m": 0.025,
+      "yaw_radius_deg": 1,
+      "yaw_step_deg": 0.25,
+      "sigma_m": 0.1
+    },
+    "free_penalty": 0.15,
+    "free_penalty_saturation_m": 0.3,
+    "match_tolerance_m": 0.1,
+    "alternative_separation_m": 0.5,
+    "alternative_separation_deg": 15,
+    "acceptance": {
+      "minimum_valid_hits": 100,
+      "minimum_match_fraction": 0.35,
+      "minimum_known_fraction": 0.6,
+      "minimum_score": 0.2,
+      "minimum_distinct_margin": 0.01
+    },
+    "success": {
+      "position_m": 0.1,
+      "yaw_deg": 4
+    },
+    "seed": 42,
+    "backend": "numpy-scipy-cpu",
+    "initialization": "Fixed rectangle from the earlier whole-map display; all its positions and all orientations. No map, including control mapping, restricts this common prior."
+  },
+  "tracking": {
+    "base_config": "configs/lilocbench-scan-to-map.json",
+    "source_commit": "ba62e13edc2d02090e2da5e0e5e46054a143973c",
+    "output": "docs/lilocbench-tracking",
+    "cache": "data/lilocbench-tracking",
+    "variants": [
+      "three",
+      "empty"
+    ],
+    "modes": [
+      "wheel_odometry",
+      "zero_motion"
+    ],
+    "workers": 4,
+    "smoke_scans": 120,
+    "global_retry_s": 3,
+    "lost_after_s": 3,
+    "global_acceptance": {
+      "minimum_valid_hits": 100,
+      "minimum_match_fraction": 0.45,
+      "minimum_known_fraction": 0.7,
+      "minimum_score": 0.35,
+      "minimum_distinct_margin": 0.03
+    },
+    "local": {
+      "xy_radius_m": 0.24,
+      "xy_step_m": 0.08,
+      "yaw_radius_deg": 6,
+      "yaw_step_deg": 2,
+      "coarse_beams": 192,
+      "fine_beams": 256,
+      "keep": 3,
+      "fine_xy_radius_m": 0.04,
+      "fine_xy_step_m": 0.02,
+      "fine_yaw_radius_deg": 1,
+      "fine_yaw_step_deg": 0.5,
+      "alternative_separation_m": 0.12,
+      "alternative_separation_deg": 3,
+      "minimum_valid_hits": 100,
+      "minimum_match_fraction": 0.4,
+      "minimum_known_fraction": 0.6,
+      "minimum_score": 0.25,
+      "minimum_distinct_margin": 0.01
+    }
+  },
+  "confirmation": {
+    "consecutive_scans": 5,
+    "minimum_span_s": 0.2,
+    "distant_position_m": 1,
+    "distant_yaw_deg": 15,
+    "maximum_odometry_residual_m": 0.12,
+    "maximum_odometry_residual_deg": 4
+  },
+  "source_hashes": {
+    "run_sequential_scan_to_map.py": "3032d81e5b85c2f662eb13be94ae1ae183d956064006110334ad28a66388fa36",
+    "run_scan_to_map.py": "99634afa2566694b166089414064d19eab88a4286257f082cfeb70e3e5162475",
+    "run_confirmed_relocalization.py": "c9d161f220979c5e7c9293b1de58d2b3835d6716184b4f167182ca650d119d77",
+    "run_reverse_short.py": "31f3e453fba6f5212351ef2143abd3deb2a8aebd86041883ffd60b52392def41"
+  },
+  "build_protocol_sha256": "39da4fdc4e134c1e7e18e5b921576b01d704b504c2c46c5a50f347cc8df88059",
+  "map_hashes": {
+    "original": "2b199c2982fce8582686681867547e6916a9b8246b7fe3ce5d91f970fcb1e2c3",
+    "empty": "0d61a43c8fa365492e1dd17d3ddb71d79342d27b06c8403329b8d877a272d291",
+    "three": "24adc411b1f44701b00a7219918334a60f1cc2f229244f95a5e9b85afd5354d2",
+    "cleaned": "b6ce720d82db2bf0581dfa5f8d6161bba355936dfaa8a46df801ce743ecf0018"
+  },
+  "raw_query_filtered": false,
+  "query_GT_only_for_evaluation": true,
+  "coverage": "static_0: same frozen 6748 visited-area indices as v1; lt_changes_0: all valid GT; also report all GT and room subsets",
+  "cases": {
+    "static_0": {
+      "scans": 8982,
+      "raw_sha256": "a198298de610bd1a0db940ea734ce97617b5bdf9f5aa3b08e45e69de3d09f4a3",
+      "isolated_root": "/home/student/jakob/Klasifikacija-to-k/results/semantic-map-v2/legacy-host/static_0",
+      "baseline_wheel_reused": true,
+      "baseline_source": "/home/student/jakob/Klasifikacija-to-k/results/semantic-localization-v1/static_0/cache/smoke/semantic_filtered-wheel_odometry.csv",
+      "baseline_source_sha256": "440ed0c08a1dece99cb6890e164b6c31d47ef2c8310dc1b349adb7d36fdd2c71",
+      "copied_python_sources_byte_identical": true
+    },
+    "lt_changes_0": {
+      "scans": 6540,
+      "raw_sha256": "aa9e22d278a7067fa0c65a9bf5a0025839b65d636492b274a4eeeab19132a1a4",
+      "isolated_root": "/home/student/jakob/Klasifikacija-to-k/results/semantic-map-v2/legacy-host/lt_changes_0",
+      "baseline_wheel_reused": true,
+      "baseline_source": "/home/student/jakob/Klasifikacija-to-k/results/semantic-localization-v1/lt_changes_0/cache/smoke/semantic_filtered-wheel_odometry.csv",
+      "baseline_source_sha256": "cdf853e8e6424d37f88f72898981d0704b659a92e0696f5e84b94bee4d763132",
+      "copied_python_sources_byte_identical": true
+    }
+  }
+}

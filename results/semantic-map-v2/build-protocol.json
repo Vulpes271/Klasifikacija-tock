@@ -1,0 +1,49 @@
+{
+  "rule": {
+    "hit_log": 0.85,
+    "free_log": -0.4,
+    "limit": 5,
+    "minimum_hit_scans": 3,
+    "minimum_hit_epochs": 2,
+    "epoch_gap_s": 0.5,
+    "minimum_hit_span_s": 0.5,
+    "small_component_cells": 3,
+    "short_component_cells": 12,
+    "short_component_max_span_m": 0.4,
+    "short_component_free_hit_ratio": 1.5,
+    "protect_confident_fixed_cells": true
+  },
+  "map": {
+    "resolution": 0.05,
+    "width": 1000,
+    "height": 1000,
+    "origin": [
+      -25,
+      -25,
+      0
+    ],
+    "log_hit": 0.85,
+    "log_free": -0.4,
+    "log_limit": 5,
+    "occupied_thresh": 0.65,
+    "free_thresh": 0.196,
+    "negate": 0
+  },
+  "input_sha256": {
+    "results/semantic-map-v1/schema.json": "67e38ca2112673c9d03cde93e53ab684d0973e3ebf874655e86a984c39ab7df1",
+    "results/semantic-map-v1/numeric/hit_ids.npy": "f734e317923053669110ee0093779a3ed2267ace669c189cfef614966067f459",
+    "results/semantic-map-v1/numeric/hit_xy.npy": "122ea7ae36f3422ef4b3f8ede87d377f42edbe50b09ce857b92fae95dce87973",
+    "results/semantic-map-v1/numeric/hit_labels.npy": "052583fbdf2c6f372ebfe30c4aeb05054bed4db874286f3b5cf29133c5dbf9a4",
+    "results/semantic-map-v1/numeric/cell_labels.npy": "3d0cc1dfcb36f24cf701dd097345001c6a825f052ce24ea1e97a16ecde17247e",
+    "results/semantic-map-v1/numeric/scan_times.npy": "802d64ae89603570b2400089ddf0a4e90dfb5e45cff92940ff55b2555e6f895e",
+    "results/semantic-map-v1/numeric/filtered_log_odds.npy": "2b474402d769c2e181338936e7116b2e0b80fca0586ad1a3ff30460173d44d4f",
+    "results/semantic-map-v1/numeric/filtered_known.npy": "c15a51547441a883cf632d8073c1732f5074304bc90f5183edb46c51f48800c9",
+    "results/semantic-map-v1/numeric/filtered_occupancy.npy": "24adc411b1f44701b00a7219918334a60f1cc2f229244f95a5e9b85afd5354d2",
+    "data/lilocbench-pilot/lt_changes_0/gt_poses.txt": "32c1f451eced24dbd4891771c113aaf2dccfb9d67abf54036c3a2b0f42bcb461",
+    "data/lilocbench-pilot/lt_changes_0/transformations.yaml": "bdcbf7255bc1a04b8987210361462f21f7ccd9b199818257dcff165d05b8209e"
+  },
+  "source_sha256": "5c5245443dd61ca4b2e09bb1e144fecb660d7d5a1c81454eac0976e81ef1260d",
+  "build_sequence": "lt_changes_0",
+  "reference_or_query_read": false,
+  "selection_policy": "thresholds frozen before any new localization result; primary variant cleaned"
+}

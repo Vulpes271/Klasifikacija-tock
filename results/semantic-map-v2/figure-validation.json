@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "source_sha256": "25dfb83b8f309bc6f493e8457a1461e4b8416ac2f1f66715b50c8effed8e0fa2",
+  "build_protocol_sha256": "39da4fdc4e134c1e7e18e5b921576b01d704b504c2c46c5a50f347cc8df88059",
+  "inputs": {
+    "/home/student/jakob/Klasifikacija-to-k/results/semantic-map-v2/maps/v1/occupancy.npy": "24adc411b1f44701b00a7219918334a60f1cc2f229244f95a5e9b85afd5354d2",
+    "/home/student/jakob/Klasifikacija-to-k/results/semantic-map-v2/maps/batch/occupancy.npy": "c7f6435462311dc35e848fd554419e609f64c6aee456b230f7e2a4f494b8c6ab",
+    "/home/student/jakob/Klasifikacija-to-k/results/semantic-map-v2/maps/temporal/occupancy.npy": "2ac71a02b8a44e7e2ab5e380c854d3619b8a3a444efb86ccf526e313492a015b",
+    "/home/student/jakob/Klasifikacija-to-k/results/semantic-map-v2/maps/cleaned/occupancy.npy": "b6ce720d82db2bf0581dfa5f8d6161bba355936dfaa8a46df801ce743ecf0018",
+    "results/lilocbench-reverse/maps/geometry-reference/occupancy.npy": "6fdfee9d2360bcb1200d7b753bb61ba4a07b78cf543116ada7267e5dded922af"
+  },
+  "all_panels_same_crop_scale_orientation": true,
+  "crop_cells": [
+    210,
+    155,
+    861,
+    571
+  ],
+  "pixels": [
+    4200,
+    2064
+  ],
+  "reference_read_only_after_build": true,
+  "output_sha256": "f03afa7ec2bee7265f9c1314d54841988fdae3cacd7b694ae4fb458dcf96f77f",
+  "reference_is_not_certified_empty_or_ground_truth_of_immutability": true
+}

@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "source_ids_conserved": 5282883,
+  "retained_rays": 5248563,
+  "missing_geometry": 4388,
+  "per_scan_C_parity_mismatches": 0,
+  "variants": {
+    "v1": {
+      "occupied_cells": 9970,
+      "components": 417,
+      "tiny_components": 256,
+      "tiny_component_cells": 370
+    },
+    "batch": {
+      "occupied_cells": 10281,
+      "components": 313,
+      "tiny_components": 194,
+      "tiny_component_cells": 296
+    },
+    "temporal": {
+      "occupied_cells": 9539,
+      "components": 236,
+      "tiny_components": 139,
+      "tiny_component_cells": 220
+    },
+    "cleaned": {
+      "occupied_cells": 9248,
+      "components": 89,
+      "tiny_components": 6,
+      "tiny_component_cells": 7
+    }
+  },
+  "lost_v1_occupied": 2879,
+  "newly_occupied": 2157,
+  "confident_fixed_cells_protected": 10,
+  "lost_confident_fixed_cells": 0,
+  "changed_cells": 5922,
+  "noise_reason_bits": {
+    "weak_temporal_support": 1,
+    "tiny_island": 2,
+    "short_weak_fragment": 4,
+    "free_consensus_replaces_old_occupied": 8,
+    "unknown_replaces_old_occupied": 16,
+    "prior_movable": 32,
+    "missing_geometry": 64,
+    "outside_grid": 128,
+    "endpoint_not_occupied": 256
+  },
+  "primary_map": "maps/cleaned/occupancy.npy",
+  "query_or_reference_used_for_build": false,
+  "policy": "Order-independent sum of one hit/free vote per cell per scan, occupied wins within scan; weak occupied evidence becomes unknown; confident fixed cells protected; morphology only deletes occupied support to unknown. Existing movable rays remain omitted. Additional rejected endpoints may still supply physically observed free space BEFORE their return, never behind it."
+}
