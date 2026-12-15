@@ -1,0 +1,28 @@
+{
+  "mapping_sequence": "lt_changes_0",
+  "query_sequence": "static_0",
+  "input_scans": 8982,
+  "full_drive_required": true,
+  "initial_reference_pose": false,
+  "query_gt_input": false,
+  "alignment": false,
+  "global": {
+    "position_std_m": 0.2,
+    "yaw_std_deg": 10,
+    "position_error_m": 0.6,
+    "yaw_error_deg": 30,
+    "first_covariance_event": true,
+    "stop_after_convergence": false,
+    "convergence_clock": "sensor elapsed time",
+    "sd": "sample n-1 across all converged trials, including wrong convergences"
+  },
+  "covariance": "AMCL/SRRG native; neural weighted particle population covariance with wrapped yaw residual",
+  "mask": {
+    "N": 6748,
+    "position_m": 0.1,
+    "yaw_deg": 4,
+    "strict": true,
+    "logical": "AND",
+    "missing_is_failure": true
+  }
+}

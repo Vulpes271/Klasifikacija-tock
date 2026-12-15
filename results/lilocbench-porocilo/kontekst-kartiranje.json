@@ -1,0 +1,13 @@
+{
+  "mapping_sequence": "lt_changes_0",
+  "scans": 6540,
+  "total_scans": 6540,
+  "valid_raw_hits": 5282883,
+  "mapped_hits": 5278495,
+  "missing_pose_hits": 4388,
+  "removed_hits": 1664,
+  "objects": 65568,
+  "cross_camera_objects": 488,
+  "protected_fixed_cells": 25502,
+  "full_drive": true
+}

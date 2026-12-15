@@ -1,0 +1,3 @@
+sequence,N,baseline_n,contextual_n,baseline_percent,contextual_percent,delta_percentage_points,gained_positions,lost_positions,independent
+static_0,6748,4817,4307,71.3841138114997,63.82631890930646,-7.557794902193244,522,1032,true
+lt_changes_0,6534,5050,4971,77.28803183348639,76.07897153351699,-1.2090602999693942,276,355,false

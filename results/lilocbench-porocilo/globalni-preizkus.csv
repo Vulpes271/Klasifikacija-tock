@@ -1,0 +1,8 @@
+mapping_sequence,query_sequence,method,map,global_success_percent,convergence_mean_s,convergence_sd_s
+lt_changes_0,lt_changes_0,AMCL,original,50.0,5.2068147420883175,2.0486583737202215
+lt_changes_0,lt_changes_0,AMCL,gemma_front,60.0,4.166711759567261,1.5724135832325459
+lt_changes_0,lt_changes_0,AMCL,three,80.0,4.813457942008972,1.3313330301041666
+lt_changes_0,lt_changes_0,AMCL,contextual,50.0,5.14004487991333,1.9109723793590665
+lt_changes_0,lt_changes_0,SRRG-Loc,srrg,100.0,6.240135836601257,0.8728221823010323
+lt_changes_0,lt_changes_0,LocNDF,locndf,60.0,1.5470003843307496,1.415456076430281
+lt_changes_0,lt_changes_0,ENM-MCL,enm,80.0,1.093540620803833,0.9657545859118725
