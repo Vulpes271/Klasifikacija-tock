@@ -1,0 +1,4 @@
+name,nFrames,validFrames,totalReference,correct,commonReference,commonCorrect,labeled,changed,added,unsupported
+baseline,24,18,141,83,110,83,180394,0,0,93
+outdoor,24,24,141,112,110,85,221213,92900,40819,70
+conservative,24,24,141,128,110,100,221213,49557,40819,70

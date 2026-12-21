@@ -1,0 +1,96 @@
+{
+  "mapSequence": "boreas-2020-11-26-13-58",
+  "testSequence": "boreas-2021-01-26-11-22",
+  "mapSources": 714,
+  "mapPoints": 1579152,
+  "routeM": 7934.269679,
+  "spanS": 1412.77063,
+  "nativeScans": 13624,
+  "oneHz": {
+    "n": 1364,
+    "emitted": 1357,
+    "success": 1293,
+    "within1m5deg": 1298,
+    "rmseM": 1.9211817274648226,
+    "medianM": 0.12163375713014045,
+    "p95M": 0.436602993084755,
+    "maxM": 21.717629510858668,
+    "counts": {
+      "map_start": 1,
+      "map_local": 1330,
+      "map_global": 3,
+      "odometry_fallback": 23,
+      "lost": 7
+    },
+    "successesByState": {
+      "map_start": 1,
+      "map_local": 1288,
+      "map_global": 1,
+      "odometry_fallback": 3,
+      "lost": 0
+    }
+  },
+  "twoHz": {
+    "n": 2727,
+    "emitted": 2727,
+    "success": 2727,
+    "within1m5deg": 2727,
+    "rmseM": 0.1763885709465712,
+    "medianM": 0.11488987441173275,
+    "p95M": 0.4279157221455768,
+    "maxM": 0.45863725780427095,
+    "counts": {
+      "map_start": 1,
+      "map_local": 2719,
+      "map_global": 0,
+      "odometry_fallback": 7,
+      "lost": 0
+    },
+    "successesByState": {
+      "map_start": 1,
+      "map_local": 2719,
+      "map_global": 0,
+      "odometry_fallback": 7,
+      "lost": 0
+    }
+  },
+  "paired": {
+    "n": 1364,
+    "oldSuccess": 1293,
+    "newSuccess": 1364,
+    "recovered": 71,
+    "worsened": 0
+  },
+  "maxGapS": 0.522278,
+  "camera": {
+    "frames": 500,
+    "valid": 483,
+    "reused": 184,
+    "masks": 3643,
+    "unsupported": 1619,
+    "status": "pass",
+    "scope": "Raw index, owner and label hashes; independent depth and mask interior checks on every assigned point; source and video timestamps",
+    "videoSHA": "c7f2365b88fba874fa19e10c45874820e800e00e280932f8f7c546832addc746",
+    "displayTrackingSHA": "7948c01ebbd2c882be1d1b31ee135617ebaaf96e71b1abcab7a0a6705be0a772",
+    "encodedFrames": 501,
+    "reusedOriginalFrames": 184,
+    "totalProjected": 23278575,
+    "totalVisible": 10284938,
+    "totalLabeled": 3225518,
+    "counts": [
+      7059420,
+      2719071,
+      253924,
+      252523
+    ],
+    "checkedSkyMasks": 510,
+    "maxOffsetMs": 49.883
+  },
+  "oracle": {
+    "n": 71,
+    "success": 71
+  },
+  "mapSHA": "abf33ff0779fd72446c1a41fe0cbae057d001c22de878f5a53ee4fa018d9cbb1",
+  "oneHzTrackingSHA": "e3eceaec46e7773959989254df2ed011895a0b86d10cb1179006fd825b4b6f28",
+  "twoHzTrackingSHA": "7948c01ebbd2c882be1d1b31ee135617ebaaf96e71b1abcab7a0a6705be0a772"
+}
